@@ -1,0 +1,56 @@
+# Fehlerhilfe
+
+Lies zuerst die Meldung im Editor oder Turtle-Terminal. Sie nennt häufig die betroffene Position oder das fehlende Material. Bei einem unterbrochenen Bau bleiben fertige Blöcke erhalten. Behebe die Ursache, wähle am Architektentisch **Weiter** und starte `architect AUFTRAGS-ID` erneut. Der vollständige Ablauf steht unter [Turtle-Bau](https://github.com/TeutonStudio/copycat-architect/wiki/Turtle-Bau).
+
+## Turtle und Bauaufträge
+
+Die folgenden englischen Meldungen stammen aus dem Bauprogramm beziehungsweise seiner Schnittstelle.
+
+| Problem oder Meldung | Ursache | Lösung |
+|---|---|---|
+| `Equip a Copycat Architect block printer upgrade` | Die Turtle findet das Drucker-Peripheral nicht. | [Blockdrucker](https://github.com/TeutonStudio/copycat-architect/wiki/Blockdrucker) im Inventar auswählen und mit `turtle.equipLeft()` oder `turtle.equipRight()` ausrüsten. |
+| `First claim requires the turtle at its configured dock` | Die erste automatische Zuweisung erfolgt außerhalb des Depots. | Turtle genau auf die eingetragene Depotposition setzen. Die Kiste gehört darunter. |
+| `Job already assigned` oder `Job is assigned to a different turtle` | Der Auftrag ist an eine andere Computer-ID gebunden. | Die bereits zugewiesene Turtle verwenden und die ID prüfen. |
+| `Job not found` oder `Job unavailable to this turtle` | ID, Besitzer oder Dimension passen nicht. | `architect list` auf der vorgesehenen Turtle ausführen und den passenden Auftrag verwenden. |
+| `Put a chest or barrel directly below the dock` | Unter dem Depot fehlt ein unterstützter Materialbehälter. | Kiste oder Fass unmittelbar unter der Turtle-Standposition aufstellen. |
+| `Work space blocked` | Ein Block belegt Baufläche, Freiraum oder Flugweg. | Angegebene Position freiräumen. Passende, bereits gebaute Zielblöcke dürfen bleiben. |
+| `Movement blocked` | Eine tatsächliche Bewegung ist gescheitert. | Flugweg prüfen und Hindernis entfernen; die Turtle gräbt niemals. |
+| `Work space chunk unloaded` oder `Target chunk is not loaded` | Ein benötigter Bereich ist nicht geladen. | Arbeitsbereich laden, dann am Tisch **Weiter** wählen. |
+| `Missing surface material` | Ein benötigter Verkleidungsblock fehlt. | Das genannte Item im Depot nachlegen; Gruppenpalette und Materialbedarf prüfen. |
+| `Missing zinc` | Rohmaterial reicht nicht aus. | Zinkbarren oder gefüllte Kartuschen nachlegen. Bedarf und Einheiten erklärt [Kartuschen und Materialien](https://github.com/TeutonStudio/copycat-architect/wiki/Kartuschen-und-Materialien). |
+| `No inventory slot for remaining zinc` | Für die Restkartusche fehlt Platz. | Turtle-Inventar aufräumen und mindestens einen Platz freimachen. |
+| `Missing fuel` | Treibstoff oder Rückwegreserve reicht nicht. | Kohle, Holzkohle oder Kohleblöcke nachlegen; bei einer leergefahrenen Turtle direkt in deren Inventar. |
+| `Placement denied` oder `Placement denied by protection` | Der Bereich erlaubt die Platzierung nicht. | Baurechte und Gebietsschutz prüfen. |
+| `Target occupied by an entity` | Ein Spieler oder anderes Wesen steht im Zielfeld. | Zielfeld räumen und erneut starten. |
+
+Bei einer ungültigen Depotposition wähle 2–8 Blöcke Abstand nordwestlich außerhalb der tatsächlichen Gebäudefläche und setze Depot-Y auf Bauursprung-Y plus eins. Prüfe auch die Drehung. Für große Entwürfe gilt ein Limit von 200.000 Zellen im Arbeitsraum; die [Gebäudeplanung](https://github.com/TeutonStudio/copycat-architect/wiki/Gebaeudeplanung) hilft beim Verkleinern und Positionieren.
+
+## Einzeldruck und Inventar
+
+`architect print` benötigt neben dem ausgerüsteten Upgrade ein **zusätzliches Druckergerät im Turtle-Inventar**. Das Zielfeld muss leer sein. Vor dem Drucken oder Abholen muss außerdem ein Inventarplatz für das zurückgegebene Gerät frei bleiben.
+
+Scheitert ein Druck, versucht das Programm den gesetzten Drucker zurückzuholen. Falls auch das scheitert, meldet es `Printer remains` samt Richtung und Sitzung. Gerät und Inhalt bleiben in der Welt. Schaffe Inventarplatz oder behebe die Zugriffsursache. Behalte die angegebene Sitzung für die Wiederaufnahme über die [Lua-API](https://github.com/TeutonStudio/copycat-architect/wiki/Lua-API); bewege oder drehe die Turtle dabei nur, wenn die verwendete Richtung weiterhin auf denselben Drucker zeigt.
+
+Ein leeres Rohmaterialreservoir und fehlende Verkleidungsblöcke sind unterschiedliche Ursachen. Eine kreative Kartusche ersetzt im Überlebensmodus weiterhin keine ausgewählten Verkleidungsblöcke.
+
+## Formen, Graphen und Import
+
+**Dach im neuen Gebäudegraphen:** Eine angeschlossene neue Dachanordnung verhindert derzeit die Berechnung. Lass ihren Dachzweig unverbunden; die oberste Decke schließt das Gebäude ab. Bestehende klassische und ältere Graphentwürfe besitzen weiterhin ihre bisherigen Dächer.
+
+**Falsche Segmentmaße:** Wandsegmente müssen zur angezeigten Wandbreite und Raumhöhe passen. Boden und Decke brauchen das Außenmaß samt Wandhülle: Bei 3 × 3 Innenzellen sind das 5 × 5. Nach einer Grundrissänderung gegebenenfalls die Segmentanordnungen anpassen.
+
+**Fehlende Raumgeometrie:** Verbinde am Raum eine Raumgeometrie-Quelle und belege dort mindestens eine zusammenhängende Innenfläche. Beim aktuellen Graphen wird die Kontur an dieser Quelle bearbeitet.
+
+Ein Graph braucht ein verbundenes, nicht leeres Ergebnis, bevor er als Formversion gespeichert werden kann. Prüfe bei einem leeren Ergebnis zuerst Verbindungen und die gewählte Mengenoperation. Ein Ergebnis-Gruppenfilter verändert lediglich die Editoransicht; er reduziert weder Materialbedarf noch gebaute Geometrie.
+
+Bei unbekannten Formschlüsseln die aktuelle Liste mit `forms()` aus der Lua-API lesen. Importierte Formen erhalten eine neue ID; Beispielschlüssel müssen daher nicht zu deiner Bibliothek passen. Prüfe bei Palettenfehlern, ob jede Gruppen-ID tatsächlich zur gewählten Formversion gehört.
+
+Anleitungen und geprüfte Beispieldateien findest du unter [Formeditor](https://github.com/TeutonStudio/copycat-architect/wiki/Formeditor) und [Beispiele und Import](https://github.com/TeutonStudio/copycat-architect/wiki/Beispiele-und-Import). Wenn schon der Spielstart oder das Laden des Mods scheitert, beginne mit der [Installation](https://github.com/TeutonStudio/copycat-architect/wiki/Installation).
+
+## Spielstart und Bedienoberfläche
+
+Prüfe bei einer Meldung über fehlende Mods zunächst die [Versionsliste](https://github.com/TeutonStudio/copycat-architect/wiki/Installation): Molten Metals gehört auf Client und Server; KilaGraph und LDLib2 werden zusätzlich auf dem Client benötigt. Java 21 und NeoForge für Minecraft 1.21.1 müssen zum Modpack passen.
+
+Fehlt der Drucken-Reiter, klicke im Formgraphen ins Leere, um die Karte auszuwählen. In kleinen Fenstern den Drucken-Bereich nach unten scrollen, um alle Kartuschen- und Inventarplätze zu erreichen. Bei abweichenden Menüs vergleiche den verwendeten Build mit dem dokumentierten Entwicklungsstand.
+
+[Zur Wiki-Startseite](https://github.com/TeutonStudio/copycat-architect/wiki/Home)
