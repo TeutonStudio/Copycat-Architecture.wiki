@@ -17,6 +17,7 @@ Diese Wiki beschreibt den **Entwicklungsstand 0.5.1 vom 2. November 2026** für 
 | Formen ausschneiden, drehen oder kombinieren | [Formeditor](https://github.com/TeutonStudio/copycat-architect/wiki/Formeditor) |
 | Zink herstellen und mehrere Oberflächen verwenden | [Kartuschen und Materialien](https://github.com/TeutonStudio/copycat-architect/wiki/Kartuschen-und-Materialien) |
 | Räume und Stockwerke entwerfen | [Gebäudeplanung](https://github.com/TeutonStudio/copycat-architect/wiki/Gebaeudeplanung) |
+| Form- und Gebäudegraphen im Browser bearbeiten | [Graphstudio](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio) |
 | ein Gebäude automatisch errichten | [Turtle-Bau](https://github.com/TeutonStudio/copycat-architect/wiki/Turtle-Bau) |
 | Vorlagen laden oder Entwürfe austauschen | [Beispiele und Import](https://github.com/TeutonStudio/copycat-architect/wiki/Beispiele-und-Import) |
 | ein Problem beheben | [Fehlerhilfe](https://github.com/TeutonStudio/copycat-architect/wiki/Fehlerhilfe) |

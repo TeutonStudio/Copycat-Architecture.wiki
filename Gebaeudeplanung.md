@@ -1,5 +1,7 @@
 # Gebäude am Architektentisch planen
 
+[**Gebäudegraph im Browser öffnen**](https://teutonstudio.github.io/copycat-architect/?editor=building) · [Graphstudio-Anleitung und unterstützter Spielstand](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio)
+
 [Wiki-Start](https://github.com/TeutonStudio/copycat-architect/wiki/Home) · [Formeditor](https://github.com/TeutonStudio/copycat-architect/wiki/Formeditor) · [Beispiele und Import](https://github.com/TeutonStudio/copycat-architect/wiki/Beispiele-und-Import) · [Turtle-Bau](https://github.com/TeutonStudio/copycat-architect/wiki/Turtle-Bau) · [Fehlerhilfe](https://github.com/TeutonStudio/copycat-architect/wiki/Fehlerhilfe)
 
 Am **Architektentisch** setzt du gespeicherte Copycat-Formen zu Wänden, Räumen und Stockwerken zusammen. Der fertige Entwurf enthält die Baupositionen und den Materialbedarf für einen Turtle-Auftrag. Diese Seite beschreibt den lokalen Entwicklungsstand **0.5.1** und verwendet den aktuellen Graphentwurf als Einstieg.

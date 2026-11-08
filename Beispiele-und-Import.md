@@ -1,5 +1,7 @@
 # Beispiele und Import
 
+Du kannst die älteren Form- und Gebäudegraph-Beispiele auch im [**Graphstudio im Browser**](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio) öffnen, bearbeiten und wieder als Minecraft-JSON herunterladen. Dort ist der unterstützte Spielstand beschrieben.
+
 Mit JSON kannst du Formen, Module und Gebäude austauschen. Die Beispiele zeigen unterschiedliche Werkzeuge; insbesondere verwenden die älteren Gebäudeentwürfe noch ihren bestehenden, weiterhin unterstützten Graph- oder Modulaufbau. Sie werden beim Öffnen nicht automatisch in den neuen expliziten Gebäudegraphen umgewandelt.
 
 ## Einen Entwurf importieren

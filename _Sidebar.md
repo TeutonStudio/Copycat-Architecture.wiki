@@ -6,6 +6,7 @@
 - [Formeditor](https://github.com/TeutonStudio/copycat-architect/wiki/Formeditor)
 - [Kartuschen und Materialien](https://github.com/TeutonStudio/copycat-architect/wiki/Kartuschen-und-Materialien)
 - [Gebäudeplanung](https://github.com/TeutonStudio/copycat-architect/wiki/Gebaeudeplanung)
+- [Graphstudio im Browser](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio)
 - [Turtle-Bau](https://github.com/TeutonStudio/copycat-architect/wiki/Turtle-Bau)
 - [Beispiele und Import](https://github.com/TeutonStudio/copycat-architect/wiki/Beispiele-und-Import)
 - [Fehlerhilfe](https://github.com/TeutonStudio/copycat-architect/wiki/Fehlerhilfe)

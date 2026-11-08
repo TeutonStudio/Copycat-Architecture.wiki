@@ -1,5 +1,7 @@
 # Formeditor
 
+[**Formgraph im Browser öffnen**](https://teutonstudio.github.io/copycat-architect/?editor=form) · [Graphstudio-Anleitung und unterstützter Spielstand](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio)
+
 [Wiki-Start](https://github.com/TeutonStudio/copycat-architect/wiki/Home) · [Blockdrucker](https://github.com/TeutonStudio/copycat-architect/wiki/Blockdrucker) · [Kartuschen und Materialien](https://github.com/TeutonStudio/copycat-architect/wiki/Kartuschen-und-Materialien)
 
 Im Formeditor setzt du geometrische Copycat-Quellen zu einer eigenen Form zusammen. Jede fertige Form bleibt innerhalb **einer Blockposition** und wird in einem Raster von **16 × 16 × 16** kleinen Würfeln berechnet. Sichtbare Form und Kollision folgen derselben Geometrie. Für mehrere Blockpositionen verwendest du die [Gebäudeplanung](https://github.com/TeutonStudio/copycat-architect/wiki/Gebaeudeplanung).
