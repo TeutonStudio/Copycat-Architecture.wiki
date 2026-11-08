@@ -1,5 +1,7 @@
 # Lua-API (Entwicklungsstand 0.5.1)
 
+> Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der kleinere Funktionsumfang des **Graphstudio 0.2** ist im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) getrennt ausgewiesen.
+
 Die Rückgabefelder `units` bezeichnen im aktuellen Stand **mB Zink**. Ein Zinkbarren liefert 144 mB, ein vollständig gefüllter Copycat-Block kostet 256 mB. Historische Feldnamen bleiben für bestehende Programme erhalten. Eine geführte Anleitung bietet die [Turtle-Wiki](https://github.com/TeutonStudio/copycat-architect/wiki/Turtle-Bau).
 
 Drucker wie ein normales Turtle-Upgrade ausrüsten: Drucker in ausgewähltem Slot, dann `turtle.equipLeft()` oder `turtle.equipRight()`. Die bestehende Datapack-Upgrade-ID `copycat_architect:extrusion_gun` und der Peripheralname bleiben erhalten. Für die physische Druckersteuerung benötigt die Turtle zusätzlich einen Drucker in ihrem Inventar; das ausgerüstete Upgrade wird dabei weder verbraucht noch dupliziert.
@@ -131,10 +133,10 @@ if not ok then print(result) end
 
 Neue Bibliotheken enthalten `multi_material@1`. Bei einer älteren Bibliothek die Beispieldatei `examples/multi-material-form.json` im Formeditor importieren und speichern; beim Import wird eine neue ID vergeben. In diesem Fall den tatsächlichen Schlüssel aus `forms()` übernehmen. In Bauaufträgen sind Gruppen und Materialzuordnungen bereits eingefroren; das unveränderte `architect`-Bauprogramm verarbeitet sie mit `next`/`build`.
 
-
 Graphformen benötigen keine zusätzliche Turtle-Methode: Der Server berechnet und speichert das Ergebnis beim Speichern der Vorlage. `place`, `placeGrouped`, `requirements` sowie das Auftragsprogramm verwenden denselben eingefrorenen Geometrieschnappschuss, einschließlich Differenz-/Schnittmasken und Materialgruppen. Ein Graph kann unter `examples/nodegraph-form.json` importiert werden. Unverbundene oder leere Ergebnisse können nicht als Formversion gespeichert werden.
 
 Die Knotenschalter „Gruppiert / Separiert“ werden vor dem Speichern ausgewertet; die gewählten Gruppen erreichen die Turtle unverändert. Der Ergebnis-Gruppenfilter begrenzt ausschließlich die Editoransicht. Er ändert weder `requirements` noch den gebauten Block.
 
-
 Gebäudegraphen verwenden dieselben Aufträge und dasselbe `architect`-Programm. Wandmuster, Raumgeometrien, Raumversätze, Schichten und Geschosslagen werden vor Auftragserzeugung zu vollständigen Platzierungen/Freiraumanforderungen berechnet. Der laufende Auftrag benötigt anschließend keine bearbeitbaren Raum- oder Formvorlagen mehr. Bei Untergeschossen ist der gewählte Bauursprung die tiefste konstruktive Lage; Depot und Startorientierung werden wie bisher relativ dazu eingestellt. Teppichbeläge erscheinen als normale benötigte Items, beispielsweise `minecraft:white_carpet`, und werden mit realem Verbrauch auf ihre bereits gebaute Tragschicht gesetzt.
+
+[Entwicklungsstand und Kompatibilität](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) · [Knotenreferenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knotenreferenz) · [Einheiten](https://github.com/TeutonStudio/copycat-architect/wiki/Einheiten-und-Ausrichtung)

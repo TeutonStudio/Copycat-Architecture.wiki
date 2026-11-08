@@ -1,41 +1,40 @@
 # Create: Copycat Architect
 
-**Eigene Copycat-Formen entwerfen, Gebäude planen und mit einer Turtle bauen.** Copycat Architect ergänzt Create, Copycats+ und CC:Tweaked um einen Blockdrucker und einen Architektentisch. Der Drucker erzeugt einzelne geometrische Blöcke; der Tisch verbindet Bauteile zu Räumen, Stockwerken und vollständigen Bauaufträgen.
+> Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der kleinere Funktionsumfang des **Graphstudio 0.2** ist im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) getrennt ausgewiesen.
 
-Diese Wiki beschreibt den **Entwicklungsstand 0.5.1 vom 2. November 2026** für Minecraft 1.21.1. Sie wurde mit der aktuellen Arbeitskopie abgeglichen. Der öffentliche Quellstand und ältere Builds können davon abweichen; eine fertige Release-JAR ist auf GitHub derzeit noch nicht veröffentlicht.
+**Copycat-Formen entwerfen, Gebäude aus Bauteilen zusammensetzen und mit einer Turtle bauen.**
 
-![Panelgebäude mit Schichtfenstern und Eckleisten](https://raw.githubusercontent.com/wiki/TeutonStudio/copycat-architect/images/panel-building-exterior-35.png)
-
-*Ein Beispielgebäude mit dünnen Panelwänden, Glasfenstern und Leisten. Seine Vorlagen gehören zum bestehenden modulbasierten Gebäudeaufbau.*
+Die Wiki trennt die aktuelle lokale Mod, das veröffentlichte Graphstudio und geplante Funktionen. Eine identische Mod-Versionsnummer bedeutet noch keinen identischen Quellstand. Beginne bei [Entwicklungsstand und Kompatibilität](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand), wenn Menüs oder Knotentypen bei dir abweichen.
 
 ## Dein Einstieg
 
-| Du möchtest … | Hier geht es weiter |
+| Du möchtest … | Anleitung |
 | --- | --- |
-| die Mod installieren oder Gegenstände herstellen | [Installation und Rezepte](https://github.com/TeutonStudio/copycat-architect/wiki/Installation) |
-| deinen ersten eigenen Block drucken | [Blockdrucker](https://github.com/TeutonStudio/copycat-architect/wiki/Blockdrucker) |
-| Formen ausschneiden, drehen oder kombinieren | [Formeditor](https://github.com/TeutonStudio/copycat-architect/wiki/Formeditor) |
-| Zink herstellen und mehrere Oberflächen verwenden | [Kartuschen und Materialien](https://github.com/TeutonStudio/copycat-architect/wiki/Kartuschen-und-Materialien) |
-| Räume und Stockwerke entwerfen | [Gebäudeplanung](https://github.com/TeutonStudio/copycat-architect/wiki/Gebaeudeplanung) |
-| Form- und Gebäudegraphen im Browser bearbeiten | [Graphstudio](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio) |
-| ein Gebäude automatisch errichten | [Turtle-Bau](https://github.com/TeutonStudio/copycat-architect/wiki/Turtle-Bau) |
-| Vorlagen laden oder Entwürfe austauschen | [Beispiele und Import](https://github.com/TeutonStudio/copycat-architect/wiki/Beispiele-und-Import) |
-| ein Problem beheben | [Fehlerhilfe](https://github.com/TeutonStudio/copycat-architect/wiki/Fehlerhilfe) |
+| Die Mod installieren | [Installation und Rezepte](https://github.com/TeutonStudio/copycat-architect/wiki/Installation) |
+| Einen eigenen Block drucken | [Blockdrucker](https://github.com/TeutonStudio/copycat-architect/wiki/Blockdrucker) |
+| Formen vereinigen, schneiden, drehen oder spiegeln | [Formeditor](https://github.com/TeutonStudio/copycat-architect/wiki/Formeditor) |
+| Zink und Oberflächen bereitstellen | [Kartuschen und Materialien](https://github.com/TeutonStudio/copycat-architect/wiki/Kartuschen-und-Materialien) |
+| Segmente, Räume, Fassaden, Stockwerke und Dächer planen | [Gebäudeplanung](https://github.com/TeutonStudio/copycat-architect/wiki/Gebaeudeplanung) |
+| Raumgrenzen, Fensterdurchbrüche und Wandanschlüsse verstehen | [Raumaufbau und Fassaden](https://github.com/TeutonStudio/copycat-architect/wiki/Raumaufbau-und-Fassaden) |
+| Graphen im Browser bearbeiten | [Graphstudio](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio) |
+| Einen Knoten, Anschluss oder Inspektorwert nachschlagen | [Knotenreferenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knotenreferenz) |
+| Ein Gebäude in der Welt errichten | [Turtle-Bau](https://github.com/TeutonStudio/copycat-architect/wiki/Turtle-Bau) |
+| JSON-Entwürfe austauschen | [Beispiele und Import](https://github.com/TeutonStudio/copycat-architect/wiki/Beispiele-und-Import) |
+| Eine Meldung beheben | [Fehlerhilfe](https://github.com/TeutonStudio/copycat-architect/wiki/Fehlerhilfe) |
 
-## So hängen die Werkzeuge zusammen
+## Der Arbeitsablauf
 
-Im **Blockdrucker** verbindest du Grundformen mit Operationen wie Vereinigung oder Differenz. Das Ergebnis bleibt innerhalb einer Blockzelle. Bis zu acht Materialgruppen können unterschiedliche Oberflächen erhalten. Zink bezahlt die Geometrie, Verkleidungsblöcke bezahlen ihr Aussehen.
+1. Im **Formeditor** erzeugst du die Geometrie eines einzelnen Blocks. Standardquellen und gespeicherte Copycats lassen sich zu neuen Formen verbinden. Materialgruppen trennen ihre sichtbaren Oberflächen.
+2. Am **Architektentisch** werden Copycat-Quellen über Segmentanordnungen zu Bauteilen. Räume verwenden entweder einen Grundriss oder platzierte Segmente. Stockwerke verbinden Räume; Fassaden und gemeinsame Wände werden im Gebäudekontext ausgewertet.
+3. **Dachebenen** beschreiben Form, Neigung, Höhe und Bezugsgeschoss. Eine Dachanordnung sammelt sie; der Dachknoten wählt Deckung und Vorlagen. Treppenhäuser und Schächte werden als eigene Definitionen über konkrete Gebäudeinstanzen eingebaut.
+4. Der Bauplan enthält Geometrie, Materialbedarf und erforderliche Freiräume. Eine **CC:Tweaked-Turtle mit Drucker-Upgrade** setzt ihn in einem vorbereiteten, geladenen Arbeitsraum um.
 
-Am **Architektentisch** verwendest du gespeicherte Formen als Copycat-Quellen. Segmentanordnungen legen die Belegung von Wänden, Böden und Decken fest. Raumgeometrien bestimmen den Grundriss; Räume werden in Stockwerken angeordnet. Die Materialpalette übersetzt Rollen wie `wall` oder `frame` in konkrete Blöcke.
+## Vor dem ersten Bau
 
-Eine **CC:Tweaked-Turtle mit Drucker-Upgrade** setzt den fertigen Bauauftrag um. Sie fährt tatsächlich durch die Welt und versorgt sich am Depot mit Zink, Baublöcken und Brennstoff.
+- In der aktuellen lokalen Mod enthält eine Standardkartusche **256 mB** Zink; ein Barren liefert **144 mB**. Die Zinkanzeige des älteren Browser-Rechenkerns ist damit nicht gleichzusetzen.
+- Neue Dächer sind inzwischen implementiert. Eine leere Dachanordnung besitzt aber noch keine Dachebene. Ohne Dachverbindung bleibt die oberste Decke der Abschluss.
+- Der Drucker baut Geometrie und Oberflächen. Inventare, Maschinenfunktionen und ein beweglicher Aufzug entstehen dadurch nicht. Die Turtle entfernt keine Hindernisse.
 
-## Drei Dinge vor dem ersten Bau
+![Panelgebäude mit dünnen Wänden und Schichtfenstern](https://raw.githubusercontent.com/wiki/TeutonStudio/copycat-architect/images/panel-building-exterior-35.png)
 
-- **256 mB Zink** reichen für einen Vollblock. Ein Zinkbarren liefert **144 mB**; eine direkt hergestellte Kartusche ist deshalb noch nicht voll.
-- Der neue Gebäudegraph enthält vorbereitete **Dach-/Dachanordnungsknoten**, deren Anordnung noch nicht implementiert ist. Lass diesen Zweig unverbunden; die oberste Decke schließt das Gebäude ab. Bestehende klassische und ältere Graphentwürfe behalten ihre bisherigen Dächer.
-- Die Turtle benötigt einen **freien, geladenen Arbeitsraum**. Sie entfernt keine Hindernisse und schachtet keine Keller aus.
-
-Gedruckte Copycats übernehmen Geometrie und Oberflächen. Maschinenfunktionen, Inventare und funktionale Türen entstehen dadurch nicht. Native funktionale Copycats findest du weiterhin im Kreativreiter **CopyCats → Speziell**. Connected Textures zwischen benachbarten Kompositblöcken sind noch nicht umgesetzt.
-
-Weiter mit [Installation und Rezepten](https://github.com/TeutonStudio/copycat-architect/wiki/Installation) oder direkt zum [ersten Druck](https://github.com/TeutonStudio/copycat-architect/wiki/Blockdrucker).
+Das [Panelgebäude](https://github.com/TeutonStudio/copycat-architect/wiki/Panelgebaeude) bleibt als älteres Modulbeispiel dokumentiert. Seine feste Materialliste gilt nur für den unveränderten Entwurf und den dort genannten Spielstand.

@@ -1,12 +1,14 @@
 # Formeditor
 
-[**Formgraph im Browser öffnen**](https://teutonstudio.github.io/copycat-architect/?editor=form) · [Graphstudio-Anleitung und unterstützter Spielstand](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio)
+> Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der kleinere Funktionsumfang des **Graphstudio 0.2** ist im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) getrennt ausgewiesen.
 
 [Wiki-Start](https://github.com/TeutonStudio/copycat-architect/wiki/Home) · [Blockdrucker](https://github.com/TeutonStudio/copycat-architect/wiki/Blockdrucker) · [Kartuschen und Materialien](https://github.com/TeutonStudio/copycat-architect/wiki/Kartuschen-und-Materialien)
 
-Im Formeditor setzt du geometrische Copycat-Quellen zu einer eigenen Form zusammen. Jede fertige Form bleibt innerhalb **einer Blockposition** und wird in einem Raster von **16 × 16 × 16** kleinen Würfeln berechnet. Sichtbare Form und Kollision folgen derselben Geometrie. Für mehrere Blockpositionen verwendest du die [Gebäudeplanung](https://github.com/TeutonStudio/copycat-architect/wiki/Gebaeudeplanung).
+Im Formeditor setzt du geometrische Copycat-Quellen zu einer eigenen Form zusammen. Jede fertige Form bleibt innerhalb **einer Blockposition**; die üblichen Quellen nutzen **16 × 16 × 16** Teilzellen. Diagonale Spiegelungen können zusätzlich exakte rationale Schnittgeometrie verwenden. Sichtbare Form und Kollision folgen derselben Geometrie. Für mehrere Blockpositionen verwendest du die [Gebäudeplanung](https://github.com/TeutonStudio/copycat-architect/wiki/Gebaeudeplanung).
 
 Der aufgestellte [Blockdrucker](https://github.com/TeutonStudio/copycat-architect/wiki/Blockdrucker) öffnet den Formgraphen. Auch beim Bearbeiten einer Form aus einem Gebäude oder Modul begegnet dir derselbe Editor.
+
+[**Formgraph im Browser öffnen**](https://teutonstudio.github.io/copycat-architect/?editor=form) · [Browserumfang und Vorschau](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio) · [Alle Formknoten und Anschlüsse](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Formgraph)
 
 ![Grundformen, Rotation und symmetrische Differenz im Formgraphen](https://raw.githubusercontent.com/wiki/TeutonStudio/copycat-architect/images/printer-node-previews.png)
 
@@ -22,9 +24,21 @@ Der Button mit dem Item-Symbol einer Quelle öffnet den Grundformkatalog. Suche 
 
 Im eingebetteten Formeditor zeigen **Graph** und **Bedienfeld** denselben Entwurf: Der Graph bearbeitet Verbindungen räumlich, das Bedienfeld über Auswahllisten. Zahlenwerte öffnen Eingabefelder mit zulässigem Bereich. **Speichern** oder Eingabe übernimmt einen gültigen Wert; Abbruch oder Esc verwirft ihn.
 
-## Die 20 Grundformen
+## Gespeicherte Copycats weiterverwenden
 
-Zur Auswahl stehen 18 native Copycat-Quellen sowie zwei Scheibenanteile:
+Über **Rechtsklick → Knoten hinzufügen → Copycat-Bibliothek → Gespeicherter Copycat** fügst du eine gespeicherte Form als Quelle in den aktuellen Formgraphen ein. Im eingebetteten Editor ist sie auch unter **Knoten einfügen** verfügbar. Der Bibliotheksdialog bietet Ordner, Suche und eine 3D-Vorschau. Gleiche vollständige Namen erscheinen als ein Eintrag mit Versionsanzahl. Bei mehreren Versionen öffnet **Version wählen** einen eigenen Dialog, in dem die neuesten Versionen zuerst stehen. Eine bereits verwendete Version bleibt vorausgewählt; neue Quellen beginnen mit der neuesten Version. Jede Version besitzt ihre eigene Geometrie- und Materialvorschau. Suche nach einer exakten `ID@Version` ist weiterhin möglich. **Esc** im Versionsdialog kehrt zur Namensliste zurück und übernimmt keine Änderung. Formen mit gleichem Kurznamen in unterschiedlichen Ordnern bleiben getrennt; bei nur einer Version genügt die direkte Auswahl.
+
+![Separate Versionswahl mit Vorschau](https://raw.githubusercontent.com/wiki/TeutonStudio/copycat-architect/images/saved-copycat-versions-normal.png)
+
+Verbinde ihren Ausgang mit einer Operation oder direkt mit **Ergebnis-Copycat**. So kannst du gespeicherte Formen vereinigen, zuschneiden, drehen oder spiegeln und das Ergebnis als neue Form speichern. Der Quellenbutton zeigt Name und Version; über ihn wählst du eine andere gespeicherte Form. Verbindungen, Position und Quelldrehung bleiben beim Austausch erhalten.
+
+![Gespeicherter Copycat als Quelle einer neuen Form](https://raw.githubusercontent.com/wiki/TeutonStudio/copycat-architect/images/saved-copycat-source-normal.png)
+
+Die Quelle übernimmt die gewählte Version einschließlich ihrer Geometrie, Materialgruppen, Verkleidungen und gespeicherten Ausgabedrehung als unabhängige Kopie. Die Bibliotheksvorlage bleibt unverändert. Auch eine daraus gespeicherte Form lässt sich erneut als Quelle verwenden. Einfügen und Quellenwechsel lassen sich jeweils zusammen mit den übernommenen Materialien rückgängig machen. **Esc** im Auswahlfenster verwirft die Auswahl. Für den gesamten Entwurf gelten weiterhin höchstens acht Materialgruppen.
+
+## Grundformen und Dachquelle
+
+Der aktuelle Katalog enthält 18 native Copycat-Quellen, zwei Scheibenanteile und zusätzlich die eigene Dachquelle `copycat_architect:copycat_roof`:
 
 | Familie | Formen |
 |---|---|
@@ -35,7 +49,7 @@ Zur Auswahl stehen 18 native Copycat-Quellen sowie zwei Scheibenanteile:
 
 Einige Bezeichnungen ähneln sich: Die größenverstellbare **Gerade Leiste** und die feste **Leiste** sind unterschiedliche Quellen. Bei Unsicherheit helfen Item-Vorschau und Registry-ID im Katalog. Die mittige Scheibe ist 2/16 Block dick. Ihre halbe und Viertelvariante verkleinern die Fläche, nicht die Dicke.
 
-Schicht- und bestimmte Leistenformen besitzen acht Größenstufen. Versätze werden in Schritten von 1/16 Block angegeben. Kein Teil darf über die Blockgrenzen hinausragen. Welche räumlichen Drehungen zulässig sind, hängt von der Quelle ab.
+Schicht- und bestimmte Leistenformen besitzen acht Größenstufen. Versätze werden in **hB = 1/16 Block** angegeben. [Achsen und Enums](https://github.com/TeutonStudio/copycat-architect/wiki/Einheiten-und-Ausrichtung) erklären die Ausrichtung. Kein Teil darf über die Blockgrenzen hinausragen. Welche räumlichen Drehungen zulässig sind, hängt von der Quelle ab.
 
 ## Operationen verstehen
 
@@ -45,6 +59,8 @@ Schicht- und bestimmte Leistenformen besitzen acht Größenstufen. Versätze wer
 | Schnitt | Behält nur den Bereich, den alle Eingänge gemeinsam belegen. |
 | Differenz A − B | Entfernt die Geometrie von B aus A. Die Reihenfolge zählt. |
 | Symmetrische Differenz | Bei zwei Eingängen bleibt der jeweils allein belegte Bereich; ihre Überlappung verschwindet. |
+| Copycat spiegeln | Spiegelt an einer Ebene durch die Blockmitte; die lokale Mod bietet auch diagonale Ebenen. |
+| Gespeicherter Copycat | Verwendet eine unabhängige Momentaufnahme einer gespeicherten Formversion. |
 | Copycat rotieren | Dreht den angeschlossenen Geometriezweig. |
 | Rotation | Liefert Achse und Winkel an einen Rotationsanschluss. |
 
@@ -68,7 +84,15 @@ Beide Arme stammen aus derselben Quelle. Eine Änderung der Größe verändert d
 
 ## Materialien, Speichern und Fehler
 
+Im **Copycat-Graph am Architektentisch** erscheinen die Formen zunächst neutral und ohne Materialtexturen. Über den rechten Randreiter **V – Materialvorschau** blendest du die gewählten Materialien im Graph und im Inspektor ein oder aus. Das ist eine reine Ansichtseinstellung; Materialzuordnungen und Rückgängig-/Wiederholen-Historie bleiben erhalten.
+
 Über **Gruppen** legst du bis zu acht Materialgruppen an. Quellen erhalten ihre Gruppe im Inspektor. **Gruppiert** weist einer Operation eine gemeinsame Gruppe zu; **Separiert** erhält eingehende Zuordnungen. Vereinigung und symmetrische Differenz erlauben zusätzliche Gruppenzuweisungen je Eingang. Schnitt und Differenz behalten bei separierter Verarbeitung die Materialien von A. Bei überlappenden Gruppen gewinnt die höhere Vordergrundpriorität. Oberflächen und Kosten erklärt [Kartuschen und Materialien](https://github.com/TeutonStudio/copycat-architect/wiki/Kartuschen-und-Materialien).
+
+Am Architektentisch öffnet **Material** direkt am Copycat-Knoten den Blockkatalog für dessen Gruppen und Gebäude-Materialrollen. Im separaten Copycat-Formeditor am Tisch gibt es zusätzlich den rechten Randreiter **M – Material wählen**. Im Formeditor und im Drucker öffnest du den Katalog über die Materialschaltfläche der gewählten Gruppe. Suche nach Blocknamen oder Registry-ID und klicke auf einen Block: Links siehst du dessen echtes Blockmodell, rechts seine Anwendung auf den Copycat. **Nur gewählte Gruppe** isoliert den betroffenen Bereich unter Berücksichtigung der Vordergrundpriorität; **Gesamter Copycat** zeigt ihn mit den übrigen Materialien. Rechtsziehen dreht die Vorschauen. Im Drucker steht auch **Unverkleidet** zur Wahl.
+
+Du kannst mehrere Gruppen im selben Dialog ausprobieren. Erst **Übernehmen** oder **Enter** bestätigt alle Änderungen gemeinsam; **Abbruch** oder **Esc** verwirft sie. **Strg+Z/Y** nimmt die bestätigte Auswahl zurück bzw. stellt sie wieder her. Die gewählten Materialien werden mit der Formversion gespeichert. Auswahl und Vorschau bewegen keine Inventaritems; beim tatsächlichen Druck gelten die normalen Materialkosten.
+
+![Materialblock und Anwendung auf die ausgewählte Copycat-Gruppe bei kleiner GUI](https://raw.githubusercontent.com/wiki/TeutonStudio/copycat-architect/images/material-selection-compact.png)
 
 Klicke ins Leere und öffne den Karteninspektor zum Benennen, **Speichern**, **Laden** oder Erstellen einer **Kopie**. Speichern legt eine neue unveränderliche Formversion an. Vollständig verdeckte oder wirkungslose Teile werden dabei bereinigt. Mehrere Karten behalten ihre eigenen Einstellungen und ihren Undo-Verlauf. **Strg+Z** macht rückgängig, **Strg+Y** wiederholt.
 

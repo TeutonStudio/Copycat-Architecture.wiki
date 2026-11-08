@@ -1,5 +1,7 @@
 # Kartuschen und Materialien
 
+> Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der kleinere Funktionsumfang des **Graphstudio 0.2** ist im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) getrennt ausgewiesen.
+
 [Wiki-Start](https://github.com/TeutonStudio/copycat-architect/wiki/Home) · [Blockdrucker](https://github.com/TeutonStudio/copycat-architect/wiki/Blockdrucker) · [Formeditor](https://github.com/TeutonStudio/copycat-architect/wiki/Formeditor)
 
 Ein gedruckter Copycat benötigt **Zink für seine Geometrie** und auf Wunsch **Blockitems als Verkleidung**. Zink bestimmt die vorhandene Form; die Verkleidung bestimmt deren Aussehen. **Unverkleidet · Zink** benötigt ausschließlich Rohmaterial.
@@ -68,3 +70,5 @@ Zum Wechseln zuerst die alte Oberfläche mit dem **Create-Schraubenschlüssel** 
 Beim Abbau des Kompositblocks erhältst du die **bezahlte Zinkmenge als Kartusche** und die bezahlten Verkleidungsblöcke zurück. Mit kreativer Rohstoffversorgung gedruckte Geometrie erzeugt keine Zinkrückgabe. Vorhandene native Copycats lassen sich über zusätzliche Create-Schmelzrezepte recyceln; die jeweilige Menge findest du im Rezept. Andere Zutaten werden dabei verworfen.
 
 Bei fehlendem Material oder abgelehnter Verkleidung hilft die [Fehlerhilfe](https://github.com/TeutonStudio/copycat-architect/wiki/Fehlerhilfe). Vorgefertigte Formen findest du unter [Beispiele und Import](https://github.com/TeutonStudio/copycat-architect/wiki/Beispiele-und-Import).
+
+[Entwicklungsstand und Kompatibilität](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) · [Knotenreferenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knotenreferenz) · [Einheiten](https://github.com/TeutonStudio/copycat-architect/wiki/Einheiten-und-Ausrichtung)

@@ -1,5 +1,7 @@
 # Panelgebäude mit Schichtfenstern
 
+> Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der kleinere Funktionsumfang des **Graphstudio 0.2** ist im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) getrennt ausgewiesen.
+
 Dieses konkrete Prüfgebäude verwendet **Create-Copycat-Panels mit 3/16 Dicke als Wände**, **Copycat-Schichten mit 2/16 Dicke als Fenster** und **Leisten mit 2 × 2/16 Querschnitt**. Die Schichten liegen an der Blockkante und bündig zur inneren Paneloberfläche; sie verwenden keine mittige Scheibe. Hinter dem Glas bleibt kein opakes Panel stehen. Die Fenster erhalten vier Leisten als Holzrahmen. Zusätzlich laufen Leisten an den vier senkrechten Gebäudeecken sowie an den oberen und unteren Fassadenkanten.
 
 Die freie Innenfläche beträgt **4 × 4 Blöcke bei vier Blöcken Höhe**, also **64 vollständig bebaubare Blockzellen**. Boden und Decke liegen außerhalb dieser Zellen. Die Konstruktion umfasst 188 Copycat-Positionen und belegt mit ihrer äußeren Blockhülle 6 × 6 × 7 Zellen. Es ist ein geschlossenes Prüfgebäude; für einen Eingang können im Wandmodul freie Zellen anstelle der betreffenden Panels vorgesehen werden.
@@ -41,3 +43,5 @@ Der Welttest baut den Plan im Überlebensmodus mit genau diesen Vorräten, prüf
 - [modules/panel_window.json](https://raw.githubusercontent.com/wiki/TeutonStudio/copycat-architect/examples/panel-building/modules/panel_window.json)
 
 [Zur Anleitung für Import und Referenzen](https://github.com/TeutonStudio/copycat-architect/wiki/Beispiele-und-Import)
+
+[Entwicklungsstand und Kompatibilität](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) · [Knotenreferenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knotenreferenz) · [Einheiten](https://github.com/TeutonStudio/copycat-architect/wiki/Einheiten-und-Ausrichtung)

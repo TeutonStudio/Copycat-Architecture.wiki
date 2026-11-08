@@ -1,5 +1,7 @@
 # Bauen mit einer Turtle
 
+> Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der kleinere Funktionsumfang des **Graphstudio 0.2** ist im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) getrennt ausgewiesen.
+
 Eine CC:Tweaked-Turtle kann ein geplantes Gebäude selbstständig errichten. Sie fährt zu jeder Bauposition, setzt den Block unter sich und lädt Material am Depot nach. Der mitgelieferte Befehl `architect` benötigt kein GPS. Die Turtle gräbt keine Hindernisse weg; Baufläche und Flugwege müssen vorbereitet sein.
 
 Den Entwurf bereitest du am [Architektentisch](https://github.com/TeutonStudio/copycat-architect/wiki/Gebaeudeplanung) vor. Prüfe außerdem die [Installation](https://github.com/TeutonStudio/copycat-architect/wiki/Installation) und die benötigten [Kartuschen und Materialien](https://github.com/TeutonStudio/copycat-architect/wiki/Kartuschen-und-Materialien).
@@ -96,6 +98,8 @@ architect history
 architect save-print DRUCKVERLAUF-ID Meine Form
 ```
 
-`palette.json` kann beispielsweise `{"body":"minecraft:oak_planks"}` enthalten; die Gruppen-ID muss zur Form passen. `-` wählt eine unverkleidete Form. `front`, `up` und `down` beziehen sich auf die Turtle, die Drehung `0`–`3` auf absolute Vierteldrehungen um Y. Das Gerät wird nach dem Druck zurückgegeben. Weitere Dateien findest du unter [Beispiele und Import](https://github.com/TeutonStudio/copycat-architect/wiki/Beispiele-und-Import), die vollständigen Methoden in der [Lua-API](https://github.com/TeutonStudio/copycat-architect/wiki/Lua-API).
+`palette.json` kann beispielsweise `{"body":"minecraft:oak_planks"}` enthalten; die Gruppen-ID muss zur Form passen. `-` wählt eine unverkleidete Form. `front`, `up` und `down` beziehen sich auf die Turtle, die Drehung `0`–`3` auf absolute Vierteldrehungen um Y. Das Gerät wird nach dem Druck zurückgegeben. Weitere Dateien findest du unter [Beispiele und Import](https://github.com/TeutonStudio/copycat-architect/wiki/Beispiele-und-Import), die vollständigen Methoden in der [Lua-API](https://github.com/TeutonStudio/copycat-architect/blob/master/docs/../LUA_API.md).
 
 [Zur Wiki-Startseite](https://github.com/TeutonStudio/copycat-architect/wiki/Home)
+
+[Entwicklungsstand und Kompatibilität](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) · [Knotenreferenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knotenreferenz) · [Einheiten](https://github.com/TeutonStudio/copycat-architect/wiki/Einheiten-und-Ausrichtung)

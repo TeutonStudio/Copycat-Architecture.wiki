@@ -1,5 +1,7 @@
 # Installation und Rezepte
 
+> Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der kleinere Funktionsumfang des **Graphstudio 0.2** ist im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) getrennt ausgewiesen.
+
 Diese Anleitung gilt für den Entwicklungsstand **Copycat Architect 0.5.1**, **Minecraft 1.21.1**, **NeoForge 21.1.251** und **Java 21**. Alle beteiligten Mods müssen für Minecraft 1.21.1 und den passenden Loader bestimmt sein.
 
 ## Benötigte Mods
@@ -37,7 +39,7 @@ Die fertige Datei heißt im Stand 0.5.1 `build/libs/copycat_architect-0.5.1.jar`
 
 Für einen Entwicklungsclient dient `./gradlew runClient`. Dieser Lauf lädt zusätzlich die im Projekt gepinnten Versionen von JEI, Jade und Neat. Er ersetzt die Installation in einem eigenen Modpack nicht.
 
-Die Wiki beschreibt auch Änderungen der aktuellen Arbeitskopie, die im öffentlichen Repository noch fehlen können. Die Versionsnummer allein garantiert daher nicht, dass ein älterer 0.5.1-Build bereits dieselben Menüs enthält. Die exakten Projektkoordinaten stehen in der [Abhängigkeitsmatrix](https://github.com/TeutonStudio/copycat-architect/wiki/Versionsmatrix); maßgeblich sind die Builddatei und die Modmetadaten des verwendeten Quellstands.
+Die Wiki beschreibt auch Änderungen der aktuellen Arbeitskopie, die im öffentlichen Repository noch fehlen können. Die Versionsnummer allein garantiert daher nicht, dass ein älterer 0.5.1-Build bereits dieselben Menüs enthält. Die exakten Projektkoordinaten stehen in der [Abhängigkeitsmatrix](https://github.com/TeutonStudio/copycat-architect/blob/master/docs/../DEPENDENCIES.md); maßgeblich sind die Builddatei und die Modmetadaten des verwendeten Quellstands.
 
 ## Blockdrucker herstellen
 
@@ -76,3 +78,5 @@ Verwendet wird ausschließlich **`molten_metals:molten_zinc`**. Zum Schmelzen un
 Für das Turtle-Upgrade wird der Blockdrucker selbst ausgerüstet. Ein zusätzliches Spezialrezept ist dafür nicht nötig; die Schritte stehen unter [Turtle-Bau](https://github.com/TeutonStudio/copycat-architect/wiki/Turtle-Bau).
 
 Weiter zum [ersten Druck](https://github.com/TeutonStudio/copycat-architect/wiki/Blockdrucker). Bei Startproblemen hilft die [Fehlerhilfe](https://github.com/TeutonStudio/copycat-architect/wiki/Fehlerhilfe).
+
+[Entwicklungsstand und Kompatibilität](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) · [Knotenreferenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knotenreferenz) · [Einheiten](https://github.com/TeutonStudio/copycat-architect/wiki/Einheiten-und-Ausrichtung)

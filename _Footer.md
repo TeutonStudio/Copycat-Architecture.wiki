@@ -1,3 +1,3 @@
-[Startseite](https://github.com/TeutonStudio/copycat-architect/wiki/Home) · [Fehlerhilfe](https://github.com/TeutonStudio/copycat-architect/wiki/Fehlerhilfe) · [Quellcode](https://github.com/TeutonStudio/copycat-architect)
+[Startseite](https://github.com/TeutonStudio/copycat-architect/wiki/Home) · [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) · [Knotenreferenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knotenreferenz) · [Fehlerhilfe](https://github.com/TeutonStudio/copycat-architect/wiki/Fehlerhilfe)
 
-Dokumentiert: Entwicklungsstand 0.5.1 vom 2. November 2026 · Minecraft 1.21.1 / NeoForge · Ältere Builds können abweichen.
+Abgleich 08.11.2026 · lokale Mod 0.5.1 / Minecraft 1.21.1 · Graphstudio 0.2 besitzt einen kleineren Funktionsumfang. Geplante Funktionen sind ausdrücklich markiert.

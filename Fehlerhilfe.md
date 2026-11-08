@@ -1,5 +1,7 @@
 # Fehlerhilfe
 
+> Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der kleinere Funktionsumfang des **Graphstudio 0.2** ist im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) getrennt ausgewiesen.
+
 Lies zuerst die Meldung im Editor oder Turtle-Terminal. Sie nennt häufig die betroffene Position oder das fehlende Material. Bei einem unterbrochenen Bau bleiben fertige Blöcke erhalten. Behebe die Ursache, wähle am Architektentisch **Weiter** und starte `architect AUFTRAGS-ID` erneut. Der vollständige Ablauf steht unter [Turtle-Bau](https://github.com/TeutonStudio/copycat-architect/wiki/Turtle-Bau).
 
 ## Turtle und Bauaufträge
@@ -29,13 +31,13 @@ Bei einer ungültigen Depotposition wähle 2–8 Blöcke Abstand nordwestlich au
 
 `architect print` benötigt neben dem ausgerüsteten Upgrade ein **zusätzliches Druckergerät im Turtle-Inventar**. Das Zielfeld muss leer sein. Vor dem Drucken oder Abholen muss außerdem ein Inventarplatz für das zurückgegebene Gerät frei bleiben.
 
-Scheitert ein Druck, versucht das Programm den gesetzten Drucker zurückzuholen. Falls auch das scheitert, meldet es `Printer remains` samt Richtung und Sitzung. Gerät und Inhalt bleiben in der Welt. Schaffe Inventarplatz oder behebe die Zugriffsursache. Behalte die angegebene Sitzung für die Wiederaufnahme über die [Lua-API](https://github.com/TeutonStudio/copycat-architect/wiki/Lua-API); bewege oder drehe die Turtle dabei nur, wenn die verwendete Richtung weiterhin auf denselben Drucker zeigt.
+Scheitert ein Druck, versucht das Programm den gesetzten Drucker zurückzuholen. Falls auch das scheitert, meldet es `Printer remains` samt Richtung und Sitzung. Gerät und Inhalt bleiben in der Welt. Schaffe Inventarplatz oder behebe die Zugriffsursache. Behalte die angegebene Sitzung für die Wiederaufnahme über die [Lua-API](https://github.com/TeutonStudio/copycat-architect/blob/master/docs/../LUA_API.md); bewege oder drehe die Turtle dabei nur, wenn die verwendete Richtung weiterhin auf denselben Drucker zeigt.
 
 Ein leeres Rohmaterialreservoir und fehlende Verkleidungsblöcke sind unterschiedliche Ursachen. Eine kreative Kartusche ersetzt im Überlebensmodus weiterhin keine ausgewählten Verkleidungsblöcke.
 
 ## Formen, Graphen und Import
 
-**Dach im neuen Gebäudegraphen:** Eine angeschlossene neue Dachanordnung verhindert derzeit die Berechnung. Lass ihren Dachzweig unverbunden; die oberste Decke schließt das Gebäude ab. Bestehende klassische und ältere Graphentwürfe besitzen weiterhin ihre bisherigen Dächer.
+**Leere Dachanordnung:** Verbinde mindestens eine Dachebene mit der Dachanordnung und diese mit dem Dach. Ein angeschlossenes, aber unvollständiges Dach verhindert die vollständige Gebäudeberechnung. Die Dachfunktion selbst ist inzwischen implementiert.
 
 **Falsche Segmentmaße:** Wandsegmente müssen zur angezeigten Wandbreite und Raumhöhe passen. Boden und Decke brauchen das Außenmaß samt Wandhülle: Bei 3 × 3 Innenzellen sind das 5 × 5. Nach einer Grundrissänderung gegebenenfalls die Segmentanordnungen anpassen.
 
@@ -54,3 +56,18 @@ Prüfe bei einer Meldung über fehlende Mods zunächst die [Versionsliste](https
 Fehlt der Drucken-Reiter, klicke im Formgraphen ins Leere, um die Karte auszuwählen. In kleinen Fenstern den Drucken-Bereich nach unten scrollen, um alle Kartuschen- und Inventarplätze zu erreichen. Bei abweichenden Menüs vergleiche den verwendeten Build mit dem dokumentierten Entwicklungsstand.
 
 [Zur Wiki-Startseite](https://github.com/TeutonStudio/copycat-architect/wiki/Home)
+
+## Graphstudio und Versionsunterschiede
+
+| Meldung / Verhalten | Bedeutung und nächster Schritt |
+| --- | --- |
+| Unbekanntes Schema oder unbekannter Knotentyp | Die Datei stammt möglicherweise aus der neueren lokalen Mod. In der [Knotenreferenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knotenreferenz) Browserverfügbarkeit prüfen; die Datei nicht durch Löschen unbekannter Felder umdeuten. |
+| Selektiert ohne Knoten | Einen Knoten anklicken oder das Vorschauziel auf Graph stellen. |
+| Boden/Decke ohne Grundriss | Die Platte braucht einen angeschlossenen Raum oder ein direkt aus Wänden aufgebautes Stockwerk. |
+| Vorschau meldet einen fehlerhaften Ausgang, obwohl eine Quelle korrekt ist | Zum Prüfen der Quelle auf Selektiert wechseln. Das endgültige Graph-Ergebnis muss zum Export einer Form trotzdem verbunden und nicht leer sein. |
+| Neigungsoption ausgegraut | Die native Quelle des älteren Browserkerns unterstützt diese Orientierung nicht. Zulässige Quelle wählen; ihre Geometrie wird nicht automatisch ersetzt. |
+| JSON konnte nicht kopiert werden | Browserzugriff auf die Zwischenablage prüfen oder JSON exportieren im normalen Browser verwenden. |
+| WebGL 2 nicht verfügbar | Hardwarebeschleunigung beziehungsweise einen geeigneten Browser verwenden; die Graphdaten können trotzdem als JSON gesichert werden. |
+| Letzter gültiger Stand | Angezeigte Geometrie stammt aus der vorherigen gültigen Berechnung dieses Vorschauziels. Die aktuelle Meldung zuerst beheben. |
+
+[Einheiten und Ausrichtung](https://github.com/TeutonStudio/copycat-architect/wiki/Einheiten-und-Ausrichtung) · [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand)

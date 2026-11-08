@@ -1,5 +1,7 @@
 # Blockdrucker
 
+> Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der kleinere Funktionsumfang des **Graphstudio 0.2** ist im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) getrennt ausgewiesen.
+
 Der Blockdrucker erzeugt einen eigenen Copycat-Kompositblock **genau an seiner aufgestellten Position**. Entwurf, Materialzuordnung, Ausgabedrehung und sieben Kartuschenplätze reisen im Drucker mit. Nach dem Druck erhältst du das Gerät zurück.
 
 ## Dein erster Druck
@@ -53,3 +55,5 @@ Wähle einen Druck und dann **Als Karte öffnen**, um ihn erneut zu bearbeiten o
 Fehlendes Zink, fehlende Verkleidungen, eine ungültige Ergebnisverbindung oder eine verweigerte Platzierung lassen den Drucker stehen. Behebe die Ursache und versuche den Druck erneut. Zum Ziel dürfen keine Wesen oder andere Hindernisse kollidieren; der Drucker beachtet die Baurechte der Welt.
 
 Beim Abbau eines fertigen Kompositblocks erhältst du bezahltes Zink und bezahlte Verkleidungsblöcke zurück. Näheres zur nachträglichen Verkleidung und Rückgabe steht unter [Kartuschen und Materialien](https://github.com/TeutonStudio/copycat-architect/wiki/Kartuschen-und-Materialien). Weitere Problemlösungen findest du in der [Fehlerhilfe](https://github.com/TeutonStudio/copycat-architect/wiki/Fehlerhilfe).
+
+[Entwicklungsstand und Kompatibilität](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) · [Knotenreferenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knotenreferenz) · [Einheiten](https://github.com/TeutonStudio/copycat-architect/wiki/Einheiten-und-Ausrichtung)

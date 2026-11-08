@@ -1,8 +1,10 @@
 # Beispiele und Import
 
-Du kannst die älteren Form- und Gebäudegraph-Beispiele auch im [**Graphstudio im Browser**](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio) öffnen, bearbeiten und wieder als Minecraft-JSON herunterladen. Dort ist der unterstützte Spielstand beschrieben.
+> Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der kleinere Funktionsumfang des **Graphstudio 0.2** ist im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) getrennt ausgewiesen.
 
 Mit JSON kannst du Formen, Module und Gebäude austauschen. Die Beispiele zeigen unterschiedliche Werkzeuge; insbesondere verwenden die älteren Gebäudeentwürfe noch ihren bestehenden, weiterhin unterstützten Graph- oder Modulaufbau. Sie werden beim Öffnen nicht automatisch in den neuen expliziten Gebäudegraphen umgewandelt.
+
+Die älteren, unterstützten Graphbeispiele lassen sich auch im [Graphstudio](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio) öffnen. Neue lokale Raum-, Spiegel- und Dachlevelknoten werden dort noch nicht unterstützt. Vor einem Austausch den [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) prüfen.
 
 ## Einen Entwurf importieren
 
@@ -28,7 +30,7 @@ Mit JSON kannst du Formen, Module und Gebäude austauschen. Die Beispiele zeigen
 | [Klassisches L-Gebäude](https://raw.githubusercontent.com/wiki/TeutonStudio/copycat-architect/examples/l-building.json) | Einen klassischen Entwurf mit Modulwänden und Satteldach verwenden. |
 | [Panelgebäude](https://github.com/TeutonStudio/copycat-architect/wiki/Panelgebaeude) | Dünne Wände, Schichtfenster und Eckleisten aus mehreren Vorlagen zusammensetzen. |
 
-Die [gesamte Beispielübersicht](https://github.com/TeutonStudio/copycat-architect/wiki/Beispielverzeichnis) enthält weitere einzelne Formen und Module.
+Das [Beispielverzeichnis](https://github.com/TeutonStudio/copycat-architect/wiki/Beispielverzeichnis) unterscheidet ältere und aktuelle lokale Entwürfe.
 
 ## Referenzen richtig wiederverbinden
 
@@ -61,3 +63,9 @@ Der vollständige Entwurf umfasst **188 Copycat-Positionen** bei einer äußeren
 Die Summe der Oberflächenblöcke liegt über der Zahl der Druckpositionen, weil ein Block mehrere Materialarten verwenden kann. Brennstoff für die Turtle kommt hinzu. Die [ausführliche Panelhaus-Anleitung](https://github.com/TeutonStudio/copycat-architect/wiki/Panelgebaeude) beschreibt Formen, Module und Reihenfolge.
 
 Für einen neuen Entwurf mit getrennten Segmentanordnungen und Raumgeometrien folge der [Gebäudeplanung](https://github.com/TeutonStudio/copycat-architect/wiki/Gebaeudeplanung). Probleme beim Import oder bei fehlenden Referenzen behandelt die [Fehlerhilfe](https://github.com/TeutonStudio/copycat-architect/wiki/Fehlerhilfe).
+
+## Größere lokale Entwürfe
+
+Die aktuellen Spielbuilds können beim Zwischenablageexport außerdem ein komprimiertes Transportformat mit dem Präfix `CAA1:` verwenden. Dieser Text ist kein JSON: direkt im Spiel importieren. Graphstudio liest JSON und dekodiert dieses Spieltransportformat nicht. Für den Browser einen unkomprimierten, unterstützten Graphentwurf verwenden. Der lokale Transport begrenzt entpacktes JSON auf 250.000 und den Transporttext auf 30.000 Zeichen; der ältere öffentliche Spielkern besitzt andere Grenzen.
+
+Neue Beispiele und ihre Bibliotheken sind im [Beispielverzeichnis](https://github.com/TeutonStudio/copycat-architect/wiki/Beispielverzeichnis) mit ihrem benötigten Stand aufgeführt. `library.json` lässt sich im Browser als Referenzbibliothek laden; im Spiel ersetzt dies nicht die Einzelform-/Modulimporte.

@@ -1,6 +1,8 @@
 # Gepinnte Versionsmatrix
 
-Stand: 02.11.2026, Entwicklungsstand 0.5.1. Java-Ziel: 21; Eclipse Temurin 21.0.7 ist als Java-21-Toolchain vorhanden. Gradle-Wrapper: 9.8.0, ModDevGradle: 2.0.143. Kotlin-Compiler: 2.2.20. Kein Serialization-Plugin, kein geschattetes Kotlin, keine zweite eingebettete Standardbibliothek. Die tatsächlichen Prüfungen stehen in [VALIDATION.md](https://github.com/TeutonStudio/copycat-architect/blob/master/docs/VALIDATION.md).
+> Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der kleinere Funktionsumfang des **Graphstudio 0.2** ist im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) getrennt ausgewiesen.
+
+Stand: 08.11.2026, Entwicklungsstand 0.5.1. Java-Ziel: 21; Eclipse Temurin 21.0.7 ist als Java-21-Toolchain vorhanden. Gradle-Wrapper: 9.8.0, ModDevGradle: 2.0.143. Kotlin-Compiler: 2.2.20. Kein Serialization-Plugin, kein geschattetes Kotlin, keine zweite eingebettete Standardbibliothek. Die tatsächlichen Prüfungen stehen in [VALIDATION.md](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand).
 
 | Bestandteil | Exakte Version / Koordinate |
 | --- | --- |
@@ -46,3 +48,5 @@ Diese optionalen Mods werden nur im Gradle-Clientlauf geladen. Die Modrinth-Vers
 | [Jade](https://modrinth.com/mod/jade/version/eYz2YBGT) | 15.10.6+neoforge | `maven.modrinth:jade:eYz2YBGT` |
 
 JEI bringt MezzConfig bereits als eingebettete Abhängigkeit mit. Die Entwicklungsmods werden nicht in die Mod-JAR eingebettet und sind keine Installationsvoraussetzung für Copycat Architect.
+
+[Entwicklungsstand und Kompatibilität](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) · [Knotenreferenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knotenreferenz) · [Einheiten](https://github.com/TeutonStudio/copycat-architect/wiki/Einheiten-und-Ausrichtung)
