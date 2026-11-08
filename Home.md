@@ -1,6 +1,6 @@
 # Create: Copycat Architect
 
-> Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der kleinere Funktionsumfang des **Graphstudio 0.2** ist im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) getrennt ausgewiesen.
+> Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der kleinere Funktionsumfang des **Graphstudio 0.3** ist im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) getrennt ausgewiesen.
 
 **Copycat-Formen entwerfen, Gebäude aus Bauteilen zusammensetzen und mit einer Turtle bauen.**
 
@@ -38,3 +38,5 @@ Die Wiki trennt die aktuelle lokale Mod, das veröffentlichte Graphstudio und ge
 ![Panelgebäude mit dünnen Wänden und Schichtfenstern](https://raw.githubusercontent.com/wiki/TeutonStudio/copycat-architect/images/panel-building-exterior-35.png)
 
 Das [Panelgebäude](https://github.com/TeutonStudio/copycat-architect/wiki/Panelgebaeude) bleibt als älteres Modulbeispiel dokumentiert. Seine feste Materialliste gilt nur für den unveränderten Entwurf und den dort genannten Spielstand.
+
+[Materialbibliothek und persönliche Browserbibliotheken](https://github.com/TeutonStudio/copycat-architect/wiki/Materialbibliothek) · Faithful-Texturen, Mod-Repositories, gespeicherte Graphen und Knotengruppen.

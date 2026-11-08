@@ -1,6 +1,6 @@
 # Gebäude am Architektentisch planen
 
-> Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der kleinere Funktionsumfang des **Graphstudio 0.2** ist im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) getrennt ausgewiesen.
+> Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der kleinere Funktionsumfang des **Graphstudio 0.3** ist im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) getrennt ausgewiesen.
 
 [Knoten und Anschlüsse](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph) · [Raumaufbau, Fassaden und Anschlüsse](https://github.com/TeutonStudio/copycat-architect/wiki/Raumaufbau-und-Fassaden) · [Älteren Gebäudegraph im Browser öffnen](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio)
 [Wiki-Start](https://github.com/TeutonStudio/copycat-architect/wiki/Home) · [Formeditor](https://github.com/TeutonStudio/copycat-architect/wiki/Formeditor) · [Beispiele und Import](https://github.com/TeutonStudio/copycat-architect/wiki/Beispiele-und-Import) · [Turtle-Bau](https://github.com/TeutonStudio/copycat-architect/wiki/Turtle-Bau) · [Fehlerhilfe](https://github.com/TeutonStudio/copycat-architect/wiki/Fehlerhilfe)

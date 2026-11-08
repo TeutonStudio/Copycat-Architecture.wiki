@@ -8,6 +8,7 @@
 - [Kartuschen und Materialien](https://github.com/TeutonStudio/copycat-architect/wiki/Kartuschen-und-Materialien)
 - [Gebäudeplanung](https://github.com/TeutonStudio/copycat-architect/wiki/Gebaeudeplanung)
 - [Raumaufbau und Fassaden](https://github.com/TeutonStudio/copycat-architect/wiki/Raumaufbau-und-Fassaden)
+- [Materialbibliothek und gespeicherte Inhalte](https://github.com/TeutonStudio/copycat-architect/wiki/Materialbibliothek)
 - [Graphstudio im Browser](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio)
 - [Turtle-Bau](https://github.com/TeutonStudio/copycat-architect/wiki/Turtle-Bau)
 - [Beispiele und Import](https://github.com/TeutonStudio/copycat-architect/wiki/Beispiele-und-Import)
@@ -25,4 +26,4 @@
 - [Lua-API](https://github.com/TeutonStudio/copycat-architect/wiki/Lua-API)
 - [Versionsmatrix](https://github.com/TeutonStudio/copycat-architect/wiki/Versionsmatrix)
 
-Stand **08.11.2026** · lokale Mod **0.5.1** · Graphstudio **0.2**
+Stand **08.11.2026** · lokale Mod **0.5.1** · Graphstudio **0.3**
