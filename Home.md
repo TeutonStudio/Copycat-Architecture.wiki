@@ -1,10 +1,16 @@
 # Create: Copycat Architect
 
-> Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der kleinere Funktionsumfang des **Graphstudio 0.3** ist im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) getrennt ausgewiesen.
+> Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der Browserumfang von **Graphstudio 0.4** ist im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) getrennt ausgewiesen.
 
 **Copycat-Formen entwerfen, Gebäude aus Bauteilen zusammensetzen und mit einer Turtle bauen.**
 
 Die Wiki trennt die aktuelle lokale Mod, das veröffentlichte Graphstudio und geplante Funktionen. Eine identische Mod-Versionsnummer bedeutet noch keinen identischen Quellstand. Beginne bei [Entwicklungsstand und Kompatibilität](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand), wenn Menüs oder Knotentypen bei dir abweichen.
+
+## Graphstudio live öffnen
+
+[**Gebäudegraph öffnen**](https://teutonstudio.github.io/copycat-architect/?editor=building) · [**Formgraph öffnen**](https://teutonstudio.github.io/copycat-architect/?editor=form)
+
+Seit **9. November 2026** verfügbar: der Copycat-Auswahldialog mit 3D-Vorschauen und gespeicherten Formen, alle sechs Copycat- und Segmentoperationen sowie das 2D-Raster für Anordnungen. [Bedienung](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio) · [Veröffentlichungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand)
 
 ## Dein Einstieg
 
@@ -31,7 +37,7 @@ Die Wiki trennt die aktuelle lokale Mod, das veröffentlichte Graphstudio und ge
 
 ## Vor dem ersten Bau
 
-- In der aktuellen lokalen Mod enthält eine Standardkartusche **256 mB** Zink; ein Barren liefert **144 mB**. Die Zinkanzeige des älteren Browser-Rechenkerns ist damit nicht gleichzusetzen.
+- In der aktuellen lokalen Mod enthält eine Standardkartusche **256 mB** Zink; ein Barren liefert **144 mB**. Das aktuelle Graphstudio verwendet die gemeinsame Volumenberechnung des Fachkerns; für den Bau gilt der tatsächlich installierte Mod-Build.
 - Neue Dächer sind inzwischen implementiert. Eine leere Dachanordnung besitzt aber noch keine Dachebene. Ohne Dachverbindung bleibt die oberste Decke der Abschluss.
 - Der Drucker baut Geometrie und Oberflächen. Inventare, Maschinenfunktionen und ein beweglicher Aufzug entstehen dadurch nicht. Die Turtle entfernt keine Hindernisse.
 

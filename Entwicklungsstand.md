@@ -1,36 +1,33 @@
 # Entwicklungsstand und Kompatibilität
 
-Abgleich vom **9. November 2026**. Die vollständige Überarbeitung ist als Programmcode in [PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) veröffentlicht. Der Live-Browser und das Modrelease bleiben davon getrennte Veröffentlichungsstände.
+Abgleich vom **9. November 2026**. Die Überarbeitung aus [PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) ist in master integriert und im [Live-Graphstudio](https://teutonstudio.github.io/copycat-architect/) bereitgestellt. Nachweis: [Merge-Commit `2fbafbd`](https://github.com/TeutonStudio/copycat-architect/commit/2fbafbdc3fcead5dfc512ae94162630b4c7ebbba) und [erfolgreicher Pages-Prüf- und Deploymentlauf](https://github.com/TeutonStudio/copycat-architect/actions/runs/42626969242). Ein neues Modrelease wurde dabei nicht erstellt.
 
 | Stand | Vorhanden | Grenzen |
 | --- | --- | --- |
-| Veröffentlichtes Modrelease **0.6.0** | 10 Formknotentypen, 24 Gebäudeknotentypen; gespeicherte Quellen, Spiegelungen und Drehungen, räumliche Segmentanordnungen, semantische Räume, Fassaden, Dachebenen, Schächte und Außenanlagen | Enthält die neuen booleschen Gebäude-Knoten für Copycats und Segmente noch nicht. |
-| Öffentlicher Quellstand nach [PR #7](https://github.com/TeutonStudio/copycat-architect/pull/7), Commit [`db61243`](https://github.com/TeutonStudio/copycat-architect/commit/db61243c936ae155fda14bc55b85ec968df495ac) | Gemeinsamer Fachkern: 10 Formknotentypen und **28 Gebäudeknotentypen**; gespeicherte Quellen, Copycatrotation/-spiegelung und die vier booleschen Segmentknoten | Die vier booleschen Copycat-Gebäudeknoten und der neue Vorschau-Auswahldialog fehlen noch. Ein Quellcode-Merge ersetzt kein neues Modrelease. |
-| Veröffentlichtes **Graphstudio 0.4** nach PR #7 | **10 Formknotentypen und 15 Gebäudeknotentypen**; gespeicherte Formen und Einzeldatei-Import, Copycatrotation/-spiegelung und boolesche Segmentoperationen; Graph-/Selektionsvorschau und Browserbibliotheken | Der neue Auswahldialog mit Vorschaukarten, boolesche Copycat-Gebäudeoperationen und Segmentrotation/-spiegelung im Browser fehlen noch. Der [Deploymentlauf zu PR #7](https://github.com/TeutonStudio/copycat-architect/actions/runs/42511442551) war erfolgreich. |
-| **[Vollständige Überarbeitung in PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) – Programmcode veröffentlicht, noch nicht live** | Implementierter Auswahldialog mit Grundformen, gespeicherten Formen und 3D-Vorschauen; alle sechs Copycat- und Segmentoperationen; zusätzlich 2D-Anordnungsraster; **32 Gebäudeknotentypen im Fachkern, 21 im Browser** | Die nachfolgend dokumentierte Bedienung dieser Ergänzungen ist erst mit einem entsprechend veröffentlichten Browser-/Mod-Build verfügbar. Die Versionsbezeichnung „Graphstudio 0.4“ allein unterscheidet die Stände nicht. |
-
-Die Bedienungsanleitungen und Vertragsdatei dieses Wikis beschreiben den erweiterten Zielstand. Noch nicht im Live-Browser verfügbare Ergänzungen sind ausdrücklich gekennzeichnet. Segmentlayout-, Raumlayout-, Schacht- und Garten-/Wegknoten sowie native Gruppen und exakte Geometrieimporte bleiben außerhalb des Browserumfangs. Die Materialbibliothek zeigt Faithful-Texturen und verlinkbare Mod-Ressourcen; eigene Modell-Loader werden nicht ausgeführt.
+| Veröffentlichtes Modrelease **0.6.0** | 10 Formknotentypen, 24 Gebäudeknotentypen; gespeicherte Quellen, Spiegelungen und Drehungen, räumliche Segmentanordnungen, semantische Räume, Fassaden, Dachebenen, Schächte und Außenanlagen | Enthält die acht neuen booleschen Gebäude-Knoten für Copycats und Segmente noch nicht. |
+| Öffentlicher Fachkern in **master** nach PR #8 | **10 Formknotentypen und 32 Gebäudeknotentypen**; alle sechs Copycat- und Segmentoperationen | Für die neuen booleschen Operator-IDs ist im Spiel ein entsprechend aktualisierter Mod-Build erforderlich. Der Quellcode-Merge ersetzt kein Modrelease. |
+| **Graphstudio 0.4 – live** | **10 Formknotentypen und 21 Gebäudeknotentypen**; Copycat-Auswahldialog mit echten Geometrievorschauen für 19 Grundformen und gespeicherte Formen, alle sechs Operationen für beide Wertfamilien sowie das 2D-Anordnungsraster | Segmentlayout-, Raumlayout-, Schacht- und Garten-/Wegknoten, native Gruppen und exakte Geometrieimporte bleiben außerhalb des Browserumfangs. Die Vorschau bildet Minecraft-Spezialrenderer und Mod-Effekte nicht vollständig nach. |
 
 ## Operationen im Gebäudegraphen
 
-| Operation | Copycat-Wert | Segmentwert | Öffentlicher Browser nach PR #7 |
+| Operation | Copycat-Wert | Segmentwert | Graphstudio 0.4 live |
 | --- | --- | --- | --- |
-| Rotieren | `COPYCAT_ROTATE` | `SEGMENT_ROTATE` | Copycat live vorhanden; Segment-Code auf Entwicklungszweig, noch nicht live |
-| Spiegeln | `COPYCAT_MIRROR` | `SEGMENT_MIRROR` | Copycat live vorhanden; Segment-Code auf Entwicklungszweig, noch nicht live |
-| Vereinigung | `COPYCAT_UNION` | `SEGMENT_UNION` | Segment live vorhanden; Copycat-Code in PR #8, noch nicht live |
-| Schnitt | `COPYCAT_INTERSECTION` | `SEGMENT_INTERSECTION` | Segment live vorhanden; Copycat-Code in PR #8, noch nicht live |
-| Differenz A − B | `COPYCAT_DIFFERENCE` | `SEGMENT_DIFFERENCE` | Segment live vorhanden; Copycat-Code in PR #8, noch nicht live |
-| Symmetrische Differenz | `COPYCAT_SYMMETRIC_DIFFERENCE` | `SEGMENT_SYMMETRIC_DIFFERENCE` | Segment live vorhanden; Copycat-Code in PR #8, noch nicht live |
+| Rotieren | `COPYCAT_ROTATE` | `SEGMENT_ROTATE` | Beide vorhanden |
+| Spiegeln | `COPYCAT_MIRROR` | `SEGMENT_MIRROR` | Beide vorhanden |
+| Vereinigung | `COPYCAT_UNION` | `SEGMENT_UNION` | Beide vorhanden |
+| Schnitt | `COPYCAT_INTERSECTION` | `SEGMENT_INTERSECTION` | Beide vorhanden |
+| Differenz A − B | `COPYCAT_DIFFERENCE` | `SEGMENT_DIFFERENCE` | Beide vorhanden |
+| Symmetrische Differenz | `COPYCAT_SYMMETRIC_DIFFERENCE` | `SEGMENT_SYMMETRIC_DIFFERENCE` | Beide vorhanden |
 
-Alle zwölf Kombinationen sind im veröffentlichten Quellstand von PR #8 auswählbar; im öffentlichen Browser gilt die letzte Tabellenspalte. Segmentrotation und -spiegelung sind bereits im nativen Fachkern vorhanden, ihre Browserbedienung ist auf dem [Entwicklungszweig](https://github.com/TeutonStudio/copycat-architect/tree/codex/segment-transforms-arrangement-grid) veröffentlicht, aber noch nicht live bereitgestellt. Die Ausgänge bleiben mit ihrer jeweiligen Wertfamilie verbindbar. Rotation und Spiegelung verwenden im Browser X/Y/Z; diagonale Spiegelebenen benötigen den nativen Editor. Die [Graphstudio-Anleitung](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio) beschreibt gespeicherte Quellen, Eingänge und Materialmodi.
+Alle zwölf Kombinationen sind im Live-Browser auswählbar. Die Ausgänge behalten ihre jeweilige Wertfamilie und lassen sich weiter verbinden. Rotation und Spiegelung verwenden im Browser X/Y/Z; diagonale Spiegelebenen benötigen den nativen Editor. Die [Graphstudio-Anleitung](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio) beschreibt gespeicherte Quellen, Eingänge und Materialmodi.
+
+Das [2D-Anordnungsraster](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio#2d-raster-für-anordnungen) ist für Wandmuster und Rauminstanzen am Geschoss live verfügbar. Es speichert Versätze, Drehungen und die Zuordnung pro Eingang im bestehenden Minecraft-Format.
 
 Teilweise geschnittene normale Vollblöcke und semantische Segmentmetadaten werden bei booleschen Segmentoperationen ausdrücklich abgewiesen. Die [Operatorreferenz](https://github.com/TeutonStudio/copycat-architect/wiki/Geplante-Segmentoperatoren) erklärt diese Grenzen.
 
-**Auf dem [separaten Entwicklungszweig veröffentlicht](https://github.com/TeutonStudio/copycat-architect/tree/codex/segment-transforms-arrangement-grid), noch nicht in master oder live bereitgestellt:** ein [2D-Anordnungsraster](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio#2d-raster-für-anordnungen) für Wandmuster und Rauminstanzen am Geschoss. Der [veröffentlichte Commit 1896c21](https://github.com/TeutonStudio/copycat-architect/commit/1896c21b2ae6962fdf5791579efe064655d3a391) ergänzt die vollständige Überarbeitung auf PR #7 (21 Browser-Gebäudeknotentypen). Er enthält jetzt auch den Vorschau-Auswahldialog und die booleschen Copycat-Gebäudeknoten.
-
 ## Dateiformate
 
-| Bereich | Aktueller nativer Fachkern | Graphstudio 0.4 |
+| Bereich | Veröffentlichter nativer Fachkern | Graphstudio 0.4 |
 | --- | --- | --- |
 | Formdokument | Schema 1–4 | Schema 1–3, Export als Schema 3 |
 | Formgraph | Schema 1–3 | Schema 1–2 |
@@ -43,7 +40,7 @@ Eine im Copycat-Referenzknoten geladene Form wird als feste Version in der **Ref
 
 ## Gemeinsamer Vertrag und Prüfungen
 
-Der [veröffentlichte Knotenvertrag nach PR #7](https://github.com/TeutonStudio/copycat-architect/blob/db61243c936ae155fda14bc55b85ec968df495ac/src/main/resources/assets/copycat_architect/graph-models.json) legt die öffentlichen Knotentypen, Anschlüsse, Standardwerte und Felder fest. Der [Wiki-Snapshot der vorbereiteten Erweiterung](https://raw.githubusercontent.com/wiki/TeutonStudio/copycat-architect/reference/graph-models-2026-11-08.json) dokumentiert dagegen den lokalen Zielstand einschließlich der in PR #8 implementierten Copycat-Gebäudeknoten; er entspricht [dem Vertragsstand dieses Commits](https://github.com/TeutonStudio/copycat-architect/blob/1896c21b2ae6962fdf5791579efe064655d3a391/src/main/resources/assets/copycat_architect/graph-models.json). SHA-256: `87c757d9f628c2f9d1276f5a8a68fd7ce48dcd840e69c7e24b94e47581ffa4eb`. Er ist kein Nachweis, dass diese IDs im Live-Graphstudio oder im veröffentlichten Modrelease bereits unterstützt werden. Die Browseroberfläche gibt nur die Typen und Felder frei, die ihr Parser und Exporter vollständig unterstützen.
+Der [Knotenvertrag des veröffentlichten Merge-Commits](https://github.com/TeutonStudio/copycat-architect/blob/2fbafbdc3fcead5dfc512ae94162630b4c7ebbba/src/main/resources/assets/copycat_architect/graph-models.json) legt Knotentypen, Anschlüsse, Standardwerte und Felder fest. Der [Wiki-Snapshot](https://raw.githubusercontent.com/wiki/TeutonStudio/copycat-architect/reference/graph-models-2026-11-08.json) ist mit diesem Vertrag identisch. SHA-256: `87c757d9f628c2f9d1276f5a8a68fd7ce48dcd840e69c7e24b94e47581ffa4eb`. Die Browseroberfläche gibt nur die 21 vollständig unterstützten Gebäudeknotentypen und ihre Felder frei; der veröffentlichte Fachkern besitzt insgesamt 32 Gebäudeknotentypen.
 
 Die Knotenreferenz beschreibt auch native Funktionen, die im Browser fehlen. Ein implementierter Knoten kann unvollständige Eingänge besitzen oder im Gebäudekontext unzulässig sein. Ein gültiger Typvertrag ersetzt deshalb keine erfolgreiche Ergebnisberechnung.
 

@@ -1,8 +1,8 @@
 # Knotenreferenz: Gebäudegraph
 
-> **Veröffentlichungsstatus · 9. November 2026:** Die hier beschriebene vollständige Graphstudio-Überarbeitung ist als [Programmcode in PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) veröffentlicht: Copycat-Auswahldialog mit 3D-Vorschaukarten, gespeicherte Formen, alle sechs Operationen für Copycats und Segmente sowie das 2D-Anordnungsraster. Sie ist **noch nicht in master integriert oder im Live-Graphstudio bereitgestellt**. Das Modrelease 0.6.0 bleibt unverändert. [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand).
+> **Live verfügbar · 9. November 2026:** [Graphstudio öffnen](https://teutonstudio.github.io/copycat-architect/) · Copycat-Auswahldialog mit 3D-Vorschaukarten und gespeicherten Formen, alle sechs Operationen für Copycats und Segmente sowie das 2D-Anordnungsraster. Die Überarbeitung aus [PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) ist in master integriert und auf GitHub Pages bereitgestellt. Das Modrelease 0.6.0 bleibt unverändert; neue boolesche Gebäude-IDs erfordern im Spiel einen entsprechend aktualisierten Build.
 
-> Dokumentationsgrundlage: **8. November 2026**, Veröffentlichungsstatus geprüft am **9. November 2026**. Beschreibt den vorbereiteten erweiterten Knotenvertrag mit 32 Gebäudeknotentypen und 21 Browsertypen; öffentlich sind nach PR #7 28 beziehungsweise 15 Typen; neue boolesche Knoten benötigen im Spiel einen aktualisierten Build gegenüber dem Modrelease **0.6.0**. [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand)
+> Dokumentationsgrundlage: **8. November 2026**, Veröffentlichungsstatus geprüft am **9. November 2026**. Beschreibt den veröffentlichten Knotenvertrag mit 32 Gebäudeknotentypen, davon 21 im Live-Browser; neue boolesche Knoten benötigen im Spiel einen aktualisierten Build gegenüber dem Modrelease **0.6.0**. [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand)
 
 [Übersicht](https://github.com/TeutonStudio/copycat-architect/wiki/Knotenreferenz) · [Gemeinsame und verschachtelte Eigenschaften](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Eigenschaften) · [Einheiten](https://github.com/TeutonStudio/copycat-architect/wiki/Einheiten-und-Ausrichtung)
 
@@ -120,7 +120,7 @@ Zusätzliche Quellen aus Raum-, Fassaden-, Öffnungs- oder Säuleneinstellungen 
 
 ## PATTERN
 
-**2D-Anordnung im Browser:** [Auf dem Entwicklungszweig implementiert und veröffentlicht](https://github.com/TeutonStudio/copycat-architect/tree/codex/segment-transforms-arrangement-grid), noch nicht in master oder im Live-Graphstudio enthalten. Das Raster platziert Segmentinstanzen in X/Y, X/Z oder Z/Y. [Bedienung und Übernahme](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio#2d-raster-für-anordnungen)
+**2D-Anordnung im Browser:** Im Live-Graphstudio verfügbar. Das Raster platziert Segmentinstanzen in X/Y, X/Z oder Z/Y. [Bedienung und Übernahme](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio#2d-raster-für-anordnungen)
 
 **Segmente vereinigen.** Ordnet mehrere Segmente in Eingangsreihenfolge aneinander oder transformiert sie frei. Dies ist keine boolesche Vereinigung; überlappende Bauteile unterliegen den vorhandenen Zusammenführungsregeln.
 
@@ -257,7 +257,7 @@ Zusätzliche Quellen aus Raum-, Fassaden-, Öffnungs- oder Säuleneinstellungen 
 
 ## STOREY
 
-**2D-Anordnung im Browser:** [Auf dem Entwicklungszweig implementiert und veröffentlicht](https://github.com/TeutonStudio/copycat-architect/tree/codex/segment-transforms-arrangement-grid), noch nicht in master oder im Live-Graphstudio enthalten. Das Raster platziert Rauminstanzen in X/Z bei Zusammensetzung **Aus Räumen**. [Bedienung und Übernahme](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio#2d-raster-für-anordnungen)
+**2D-Anordnung im Browser:** Im Live-Graphstudio verfügbar. Das Raster platziert Rauminstanzen in X/Z bei Zusammensetzung **Aus Räumen**. [Bedienung und Übernahme](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio#2d-raster-für-anordnungen)
 
 **Stockwerk.** Platziert Raumquellen und löst gemeinsame Wände sowie Fassaden auf. Alternativ bleibt der ältere Direkt-Wandmodus verfügbar.
 
@@ -509,7 +509,7 @@ Zusätzliche Quellen aus Raum-, Fassaden-, Öffnungs- oder Säuleneinstellungen 
 
 **Segment spiegeln.** Spiegelt ein vollständiges Segment oder Muster, wahlweise nur dessen Zellpositionen.
 
-**Verfügbarkeit:** Nativer Fachkern: implementiert; **[Browsererweiterung auf dem Entwicklungszweig veröffentlicht](https://github.com/TeutonStudio/copycat-architect/tree/codex/segment-transforms-arrangement-grid), noch nicht in master oder im Live-Graphstudio enthalten**. Der Browser unterstützt X/Y/Z; native semantische Einstellungen benötigen weiterhin den Spiel-Editor.
+**Verfügbarkeit:** Nativer Fachkern und Live-Graphstudio: implementiert. Der Browser unterstützt X/Y/Z; native semantische Einstellungen benötigen weiterhin den Spiel-Editor.
 
 **Ausgang:** `SEGMENT_MIRROR`.
 
@@ -557,7 +557,7 @@ Der Browser bietet **X, Y und Z**. Die weiteren aufgeführten Spiegelebenen geh�
 
 **Segment rotieren.** Dreht Segmentpositionen und enthaltene Copycats gemeinsam um eine Weltachse.
 
-**Verfügbarkeit:** Nativer Fachkern: implementiert; **[Browsererweiterung auf dem Entwicklungszweig veröffentlicht](https://github.com/TeutonStudio/copycat-architect/tree/codex/segment-transforms-arrangement-grid), noch nicht in master oder im Live-Graphstudio enthalten**. Der Browser unterstützt X/Y/Z; native semantische Einstellungen benötigen weiterhin den Spiel-Editor.
+**Verfügbarkeit:** Nativer Fachkern und Live-Graphstudio: implementiert. Der Browser unterstützt X/Y/Z; native semantische Einstellungen benötigen weiterhin den Spiel-Editor.
 
 **Ausgang:** `SEGMENT_ROTATE`.
 
@@ -673,7 +673,7 @@ Zusätzliche Quellen aus Raum-, Fassaden-, Öffnungs- oder Säuleneinstellungen 
 
 **Copycat-Vereinigung.** Vereinigt die belegten Teilvolumen aller Eingänge innerhalb derselben Blockzelle. Überlappungen werden geometrisch einmal belegt; die Materialherkunft folgt dem gewählten Materialmodus.
 
-**Verfügbarkeit:** Im Fachkern und Browser von [PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) implementiert und als Programmcode veröffentlicht; noch nicht in master oder im Live-Graphstudio enthalten. Modrelease 0.6.0 enthält diese ID nicht.
+**Verfügbarkeit:** Im veröffentlichten Fachkern und im Live-Graphstudio implementiert. Modrelease 0.6.0 enthält diese ID nicht.
 
 **Ausgang:** `COPYCAT_UNION`, weiterverwendbarer Copycat-Wert.
 
@@ -687,7 +687,7 @@ Drehungen und Spiegelungen vor oder nach der Operation bleiben wirksam. Ein leer
 
 **Copycat-Schnitt.** Behält die gemeinsame Teilgeometrie aller Eingänge. Im separierten Materialmodus stammt die Materialherkunft vom ersten Eingang.
 
-**Verfügbarkeit:** Im Fachkern und Browser von [PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) implementiert und als Programmcode veröffentlicht; noch nicht in master oder im Live-Graphstudio enthalten. Modrelease 0.6.0 enthält diese ID nicht.
+**Verfügbarkeit:** Im veröffentlichten Fachkern und im Live-Graphstudio implementiert. Modrelease 0.6.0 enthält diese ID nicht.
 
 **Ausgang:** `COPYCAT_INTERSECTION`, weiterverwendbarer Copycat-Wert.
 
@@ -701,7 +701,7 @@ Drehungen und Spiegelungen vor oder nach der Operation bleiben wirksam. Ein leer
 
 **Copycat-Differenz A − B.** Schneidet die Geometrie des zweiten Eingangs B aus dem ersten Eingang A aus. Im separierten Materialmodus bleibt die Materialherkunft von A erhalten.
 
-**Verfügbarkeit:** Im Fachkern und Browser von [PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) implementiert und als Programmcode veröffentlicht; noch nicht in master oder im Live-Graphstudio enthalten. Modrelease 0.6.0 enthält diese ID nicht.
+**Verfügbarkeit:** Im veröffentlichten Fachkern und im Live-Graphstudio implementiert. Modrelease 0.6.0 enthält diese ID nicht.
 
 **Ausgang:** `COPYCAT_DIFFERENCE`, weiterverwendbarer Copycat-Wert.
 
@@ -715,7 +715,7 @@ Drehungen und Spiegelungen vor oder nach der Operation bleiben wirksam. Ein leer
 
 **Symmetrische Copycat-Differenz.** Behält Teilvolumen mit ungerader Überdeckungszahl. Zwei identische Eingänge ergeben ein leeres Ergebnis, drei identische Eingänge behalten die Form.
 
-**Verfügbarkeit:** Im Fachkern und Browser von [PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) implementiert und als Programmcode veröffentlicht; noch nicht in master oder im Live-Graphstudio enthalten. Modrelease 0.6.0 enthält diese ID nicht.
+**Verfügbarkeit:** Im veröffentlichten Fachkern und im Live-Graphstudio implementiert. Modrelease 0.6.0 enthält diese ID nicht.
 
 **Ausgang:** `COPYCAT_SYMMETRIC_DIFFERENCE`, weiterverwendbarer Copycat-Wert.
 

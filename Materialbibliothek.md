@@ -1,6 +1,6 @@
 # Materialbibliothek und persönliche Bibliotheken
 
-> **Veröffentlichungsstatus · 9. November 2026:** Die hier beschriebene vollständige Graphstudio-Überarbeitung ist als [Programmcode in PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) veröffentlicht: Copycat-Auswahldialog mit 3D-Vorschaukarten, gespeicherte Formen, alle sechs Operationen für Copycats und Segmente sowie das 2D-Anordnungsraster. Sie ist **noch nicht in master integriert oder im Live-Graphstudio bereitgestellt**. Das Modrelease 0.6.0 bleibt unverändert. [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand).
+> **Live verfügbar · 9. November 2026:** [Graphstudio öffnen](https://teutonstudio.github.io/copycat-architect/) · Copycat-Auswahldialog mit 3D-Vorschaukarten und gespeicherten Formen, alle sechs Operationen für Copycats und Segmente sowie das 2D-Anordnungsraster. Die Überarbeitung aus [PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) ist in master integriert und auf GitHub Pages bereitgestellt. Das Modrelease 0.6.0 bleibt unverändert; neue boolesche Gebäude-IDs erfordern im Spiel einen entsprechend aktualisierten Build.
 
 Graphstudio **0.4** speichert Entwürfe und Bibliotheken lokal in deinem Browser. Die Materialbibliothek ist über **Meine Bibliotheken** erreichbar.
 

@@ -1,15 +1,15 @@
 # Knotenreferenz
 
-> **Veröffentlichungsstatus · 9. November 2026:** Die hier beschriebene vollständige Graphstudio-Überarbeitung ist als [Programmcode in PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) veröffentlicht: Copycat-Auswahldialog mit 3D-Vorschaukarten, gespeicherte Formen, alle sechs Operationen für Copycats und Segmente sowie das 2D-Anordnungsraster. Sie ist **noch nicht in master integriert oder im Live-Graphstudio bereitgestellt**. Das Modrelease 0.6.0 bleibt unverändert. [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand).
+> **Live verfügbar · 9. November 2026:** [Graphstudio öffnen](https://teutonstudio.github.io/copycat-architect/) · Copycat-Auswahldialog mit 3D-Vorschaukarten und gespeicherten Formen, alle sechs Operationen für Copycats und Segmente sowie das 2D-Anordnungsraster. Die Überarbeitung aus [PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) ist in master integriert und auf GitHub Pages bereitgestellt. Das Modrelease 0.6.0 bleibt unverändert; neue boolesche Gebäude-IDs erfordern im Spiel einen entsprechend aktualisierten Build.
 
-> Dokumentationsgrundlage: **8. November 2026**, Veröffentlichungsstatus geprüft am **9. November 2026**. Diese Referenz beschreibt den vorbereiteten erweiterten Knotenvertrag und **Graphstudio 0.4 mit vorbereiteter Erweiterung**. Neue boolesche Gebäudeknoten sind im Modrelease **0.6.0** noch nicht enthalten. [Entwicklungsstand und Kompatibilität](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand)
+> Dokumentationsgrundlage: **8. November 2026**, Veröffentlichungsstatus geprüft am **9. November 2026**. Diese Referenz beschreibt den veröffentlichten erweiterten Knotenvertrag und **Graphstudio 0.4**. Neue boolesche Gebäudeknoten sind im Modrelease **0.6.0** noch nicht enthalten. [Entwicklungsstand und Kompatibilität](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand)
 
 Diese Referenz beschreibt **Anschlüsse**, **Ausgangstypen**, **Inspektoreigenschaften**, **Einheiten** und **Verfügbarkeit**. Sie ist nach Form- und Gebäudegraph getrennt, weil gleichnamige Rotations- oder Spiegelknoten unterschiedliche Porttypen besitzen.
 
 | Nachschlagen | Inhalt |
 | --- | --- |
 | [Formgraph](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Formgraph) | 10 aktuelle Typen: Quellen, vier Mengenoperationen, Rotation, Spiegelung und Ergebnis |
-| [Gebäudegraph](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph) | 32 Typen im vorbereiteten Zielstand, davon 21 im Browser (öffentlich nach PR #7: 28 und 15): Flächen, Copycats, Segmente, Räume, Stockwerke, Dächer, Schächte und Außenanlagen |
+| [Gebäudegraph](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph) | 32 Typen im veröffentlichten Fachkern, davon 21 im Live-Browser: Flächen, Copycats, Segmente, Räume, Stockwerke, Dächer, Schächte und Außenanlagen |
 | [Gemeinsame und verschachtelte Eigenschaften](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Eigenschaften) | Raum-/Dachkonfigurationen, Segmentmetadaten, Platzierungen und semantische Referenzen |
 | [Boolesche Segmentoperatoren](https://github.com/TeutonStudio/copycat-architect/wiki/Geplante-Segmentoperatoren) | Vier implementierte boolesche Segmentknoten mit Vertrag und Grenzen |
 | [Einheiten und Ausrichtung](https://github.com/TeutonStudio/copycat-architect/wiki/Einheiten-und-Ausrichtung) | hB, Weltachsen, Himmelsrichtungen, Montage und gespeicherte Werte |
@@ -17,7 +17,7 @@ Diese Referenz beschreibt **Anschlüsse**, **Ausgangstypen**, **Inspektoreigensc
 
 ## Formknoten
 
-| Knoten | ID | Ausgang | Öffentlicher Browser nach PR #7 |
+| Knoten | ID | Ausgang | Graphstudio 0.4 live |
 | --- | --- | --- | --- |
 | [Standard-Copycat](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Formgraph#input) | `INPUT` | `shape` | Älterer Aufbau vorhanden |
 | [Vereinigung](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Formgraph#union) | `UNION` | `shape` | Älterer Aufbau vorhanden |
@@ -32,7 +32,7 @@ Diese Referenz beschreibt **Anschlüsse**, **Ausgangstypen**, **Inspektoreigensc
 
 ## Gebäudeknoten
 
-| Knoten | ID | Ausgang | Öffentlicher Browser nach PR #7 |
+| Knoten | ID | Ausgang | Graphstudio 0.4 live |
 | --- | --- | --- | --- |
 | [Flächengebiet](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#area) | `AREA` | `AREA` | Noch nicht vorhanden |
 | [Copycat-Referenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#copycat) | `COPYCAT` | `COPYCAT` | Gespeicherte Form laden oder Form-JSON importieren |
@@ -53,21 +53,21 @@ Diese Referenz beschreibt **Anschlüsse**, **Ausgangstypen**, **Inspektoreigensc
 | [Gebäude](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#building) | `BUILDING` | Ergebnis | Älterer Aufbau vorhanden |
 | [Garten](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#garden) | `GARDEN` | `GARDEN` | Noch nicht vorhanden |
 | [Weg](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#path) | `PATH` | `PATH` | Noch nicht vorhanden |
-| [Segment spiegeln](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#segment_mirror) | `SEGMENT_MIRROR` | `SEGMENT_MIRROR` | [Code auf Entwicklungszweig](https://github.com/TeutonStudio/copycat-architect/tree/codex/segment-transforms-arrangement-grid); noch nicht live |
+| [Segment spiegeln](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#segment_mirror) | `SEGMENT_MIRROR` | `SEGMENT_MIRROR` | Vorhanden im Live-Graphstudio |
 | [Copycat spiegeln](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#copycat_mirror) | `COPYCAT_MIRROR` | `COPYCAT_MIRROR` | Vorhanden |
-| [Segment rotieren](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#segment_rotate) | `SEGMENT_ROTATE` | `SEGMENT_ROTATE` | [Code auf Entwicklungszweig](https://github.com/TeutonStudio/copycat-architect/tree/codex/segment-transforms-arrangement-grid); noch nicht live |
+| [Segment rotieren](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#segment_rotate) | `SEGMENT_ROTATE` | `SEGMENT_ROTATE` | Vorhanden im Live-Graphstudio |
 | [Copycat rotieren](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#copycat_rotate) | `COPYCAT_ROTATE` | `COPYCAT_ROTATE` | Vorhanden |
 | [Raumanordnung](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#room_layout) | `ROOM_LAYOUT` | `ROOM_LAYOUT` | Noch nicht vorhanden |
 | [Segment-Vereinigung](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#segment_union) | `SEGMENT_UNION` | Segment | Vorhanden |
 | [Segment-Schnitt](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#segment_intersection) | `SEGMENT_INTERSECTION` | Segment | Vorhanden |
 | [Segment-Differenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#segment_difference) | `SEGMENT_DIFFERENCE` | Segment | Vorhanden |
 | [Symmetrische Segment-Differenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#segment_symmetric_difference) | `SEGMENT_SYMMETRIC_DIFFERENCE` | Segment | Vorhanden |
-| [Copycat-Vereinigung](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#copycat_union) | `COPYCAT_UNION` | Copycat | [Code in PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8); noch nicht live |
-| [Copycat-Schnitt](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#copycat_intersection) | `COPYCAT_INTERSECTION` | Copycat | [Code in PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8); noch nicht live |
-| [Copycat-Differenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#copycat_difference) | `COPYCAT_DIFFERENCE` | Copycat | [Code in PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8); noch nicht live |
-| [Symmetrische Copycat-Differenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#copycat_symmetric_difference) | `COPYCAT_SYMMETRIC_DIFFERENCE` | Copycat | [Code in PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8); noch nicht live |
+| [Copycat-Vereinigung](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#copycat_union) | `COPYCAT_UNION` | Copycat | Vorhanden im Live-Graphstudio |
+| [Copycat-Schnitt](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#copycat_intersection) | `COPYCAT_INTERSECTION` | Copycat | Vorhanden im Live-Graphstudio |
+| [Copycat-Differenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#copycat_difference) | `COPYCAT_DIFFERENCE` | Copycat | Vorhanden im Live-Graphstudio |
+| [Symmetrische Copycat-Differenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#copycat_symmetric_difference) | `COPYCAT_SYMMETRIC_DIFFERENCE` | Copycat | Vorhanden im Live-Graphstudio |
 
-Der vorbereitete Zielstand bietet **Rotieren, Spiegeln, Vereinigung, Schnitt, Differenz und symmetrische Differenz** im Gebäudegraphen für beide Wertfamilien. Der öffentliche Browser unterstützt die oben als vorbereitet markierten Ergänzungen noch nicht. Die [Bedienungsanleitung](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio) zeigt die Zuordnung und den Ablauf.
+Das Live-Graphstudio bietet **Rotieren, Spiegeln, Vereinigung, Schnitt, Differenz und symmetrische Differenz** im Gebäudegraphen für beide Wertfamilien. Die [Bedienungsanleitung](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio) zeigt die Zuordnung und den Ablauf.
 
 ## Anschlussregeln
 

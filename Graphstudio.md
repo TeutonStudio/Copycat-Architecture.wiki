@@ -1,12 +1,12 @@
 # Graphstudio
 
-> **Veröffentlichungsstatus · 9. November 2026:** Die hier beschriebene vollständige Graphstudio-Überarbeitung ist als [Programmcode in PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) veröffentlicht: Copycat-Auswahldialog mit 3D-Vorschaukarten, gespeicherte Formen, alle sechs Operationen für Copycats und Segmente sowie das 2D-Anordnungsraster. Sie ist **noch nicht in master integriert oder im Live-Graphstudio bereitgestellt**. Das Modrelease 0.6.0 bleibt unverändert. [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand).
+> **Live verfügbar · 9. November 2026:** [Graphstudio öffnen](https://teutonstudio.github.io/copycat-architect/) · Copycat-Auswahldialog mit 3D-Vorschaukarten und gespeicherten Formen, alle sechs Operationen für Copycats und Segmente sowie das 2D-Anordnungsraster. Die Überarbeitung aus [PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) ist in master integriert und auf GitHub Pages bereitgestellt. Das Modrelease 0.6.0 bleibt unverändert; neue boolesche Gebäude-IDs erfordern im Spiel einen entsprechend aktualisierten Build.
 
-> Dokumentationsgrundlage: **8. November 2026**, Veröffentlichungsstatus geprüft am **9. November 2026**. Beschreibt **Graphstudio 0.4 mit vorbereiteter Erweiterung** und den zugehörigen Zielstand des gemeinsamen Fachkerns. Die neuen booleschen Gebäudeknoten benötigen im Spiel einen aktualisierten Mod-Build; das veröffentlichte Modrelease **0.6.0** enthält sie noch nicht. [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand)
+> Dokumentationsgrundlage: **8. November 2026**, Veröffentlichungsstatus geprüft am **9. November 2026**. Beschreibt **Graphstudio 0.4** und den veröffentlichten gemeinsamen Fachkern. Die neuen booleschen Gebäudeknoten benötigen im Spiel einen aktualisierten Mod-Build; das veröffentlichte Modrelease **0.6.0** enthält sie noch nicht. [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand)
 
 [**Gebäudegraph öffnen**](https://teutonstudio.github.io/copycat-architect/?editor=building) · [**Formgraph öffnen**](https://teutonstudio.github.io/copycat-architect/?editor=form)
 
-Graphstudio **0.4** ist der Browsereditor für Copycat-Formen und Gebäudegraphen. Der hier dokumentierte, lokal vorbereitete Zielstand bietet **10 Formknotentypen und 21 Gebäudeknotentypen**; veröffentlicht sind nach PR #7 **10 und 15**. Der Browser verwendet die gemeinsame Berechnungslogik des Mods. Die Links öffnen eine eigene interaktive Webseite. In der [Knotenreferenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knotenreferenz) steht für jeden Typ, ob er im Browser vorhanden ist; der native Editor besitzt zusätzliche Knoten und Einstellungen.
+Graphstudio **0.4** ist der Browsereditor für Copycat-Formen und Gebäudegraphen. Die veröffentlichte Fassung bietet **10 Formknotentypen und 21 Gebäudeknotentypen**. Der Browser verwendet die gemeinsame Berechnungslogik des Mods. Die Links öffnen eine eigene interaktive Webseite. In der [Knotenreferenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knotenreferenz) steht für jeden Typ, ob er im Browser vorhanden ist; der native Editor besitzt zusätzliche Knoten und Einstellungen.
 
 ## Einen Entwurf bearbeiten
 
@@ -20,7 +20,7 @@ Form- und Gebäudeansicht behalten getrennte Entwürfe und speichern ihren letzt
 
 ## Copycat auswählen: Grundformen und gespeicherte Formen
 
-**Status: [Programmcode in PR #8 veröffentlicht](https://github.com/TeutonStudio/copycat-architect/pull/8), noch nicht in master oder im Live-Graphstudio enthalten.** Die folgenden Schritte beschreiben den vorbereiteten Auswahldialog. Im veröffentlichten Browser nach PR #7 erfolgt die gespeicherte Auswahl noch über das vorhandene Auswahlfeld beziehungsweise den Einzeldatei-Import.
+**Status: im Live-Graphstudio verfügbar.** Die folgenden Schritte gelten für den veröffentlichten Auswahldialog; der Einzeldatei-Import bleibt zusätzlich verfügbar.
 
 **Copycat auswählen** öffnet im Browser einen Auswahldialog. Die Schaltfläche steht in der Werkzeugleiste und im Inspektor der Formquellen **Grundform** (`INPUT`) und **Gespeicherter Copycat** (`SAVED`) sowie der Gebäudequelle **Copycat-Referenz** (`COPYCAT`). Ist eine solche Quelle ausgewählt, ersetzt die Übernahme ihren Inhalt. Ohne ausgewählte Quelle legt **Copycat auswählen** in der Werkzeugleiste beim Bestätigen einen neuen Quellknoten an.
 
@@ -50,7 +50,7 @@ Für die Wiederaufnahme in einem anderen Browser die **Graphstudio-Sicherung** v
 
 ## Alle sechs Operationen für Copycats und Segmente
 
-Im vorbereiteten Zielstand gibt es je einen passenden Knotentyp für beide Wertarten. **Noch nicht im Live-Graphstudio verfügbar:** die vier booleschen Copycat-Gebäudeknoten sowie Segmentrotation und -spiegelung im Browser. Alle diese Ergänzungen sind als Programmcode in [PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) veröffentlicht. Copycatrotation/-spiegelung und die vier booleschen Segmentknoten sind bereits durch PR #7 veröffentlicht:
+Im veröffentlichten Gebäudegraphen stehen alle sechs Operationen für beide Wertarten bereit:
 
 | Operation | Copycat-Knoten | Segmentknoten |
 | --- | --- | --- |
@@ -71,7 +71,7 @@ Vereinigung, Schnitt und symmetrische Differenz erlauben **2–16 Eingänge**, d
 
 ## Segmente rotieren und spiegeln
 
-**Status:** Im nativen Fachkern vorhanden. Die Browserbedienung ist auf dem [Entwicklungszweig](https://github.com/TeutonStudio/copycat-architect/tree/codex/segment-transforms-arrangement-grid) implementiert und als [Commit 1896c21](https://github.com/TeutonStudio/copycat-architect/commit/1896c21b2ae6962fdf5791579efe064655d3a391) veröffentlicht; sie ist noch nicht in master integriert oder im Live-Graphstudio bereitgestellt. Die folgende Anleitung gilt für diesen erweiterten Browserstand.
+**Status: im nativen Fachkern und im Live-Graphstudio vorhanden.** Die folgenden Schritte gelten für den [veröffentlichten Stand](https://github.com/TeutonStudio/copycat-architect/commit/2fbafbdc3fcead5dfc512ae94162630b4c7ebbba).
 
 1. Ein **Wandsegment** (`SEGMENT`), **Wandmuster** (`PATTERN`) oder das Ergebnis einer booleschen Segmentoperation als Quelle verwenden.
 2. **Segment rotieren** (`SEGMENT_ROTATE`) oder **Segment spiegeln** (`SEGMENT_MIRROR`) einfügen und die Quelle mit `in:0` verbinden.
@@ -83,7 +83,7 @@ Beispiel: **Wandsegment → Segment rotieren (Y, 90°) → Segment spiegeln (X) 
 
 ## 2D-Raster für Anordnungen
 
-**Status: [Programmcode auf dem Entwicklungszweig veröffentlicht](https://github.com/TeutonStudio/copycat-architect/tree/codex/segment-transforms-arrangement-grid), noch nicht in master integriert oder im Live-Graphstudio bereitgestellt.** Diese Browserfunktion ergänzt die getrennten Raster im Minecraft-Editor.
+**Status: im Live-Graphstudio verfügbar.** Diese Browserfunktion ergänzt die getrennten Raster im Minecraft-Editor.
 
 | Knoten | Raster und Bearbeitung |
 | --- | --- |

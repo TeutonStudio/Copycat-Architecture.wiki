@@ -1,6 +1,6 @@
 # Blockdrucker
 
-> Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der kleinere Funktionsumfang des **Graphstudio 0.3** ist im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) getrennt ausgewiesen.
+> Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der Browserumfang von **Graphstudio 0.4** ist im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) getrennt ausgewiesen.
 
 Der Blockdrucker erzeugt einen eigenen Copycat-Kompositblock **genau an seiner aufgestellten Position**. Entwurf, Materialzuordnung, Ausgabedrehung und sieben Kartuschenplätze reisen im Drucker mit. Nach dem Druck erhältst du das Gerät zurück.
 
