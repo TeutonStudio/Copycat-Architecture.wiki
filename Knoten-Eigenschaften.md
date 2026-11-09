@@ -1,6 +1,8 @@
 # Gemeinsame und verschachtelte Inspektoreigenschaften
 
-> Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der kleinere Funktionsumfang des **Graphstudio 0.3** ist im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) getrennt ausgewiesen.
+> **Veröffentlichungsstatus · 9. November 2026:** Diese Seite beschreibt auch die vorbereitete Erweiterung. Der Copycat-Auswahldialog mit 3D-Vorschaukarten und die vier booleschen `COPYCAT_*`-Gebäudeknoten sind **lokal implementiert, ihr Programmcode ist noch nicht veröffentlicht**. Segmentrotation/-spiegelung und das 2D-Anordnungsraster sind als [Programmcode auf einem separaten Entwicklungszweig](https://github.com/TeutonStudio/copycat-architect/tree/codex/segment-transforms-arrangement-grid) veröffentlicht, aber **noch nicht in master integriert oder im Live-Graphstudio bereitgestellt**. Gespeicherte Quellen, Copycatrotation/-spiegelung und die vier booleschen Segmentknoten sind durch PR #7 veröffentlicht. Einzelheiten und Versionsgrenzen: [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand).
+
+> Dokumentationsgrundlage: **8. November 2026**, Veröffentlichungsstatus geprüft am **9. November 2026**. Beschreibt den vorbereiteten erweiterten Knotenvertrag; noch unveröffentlichte Copycat-Werttypen sind darin bereits enthalten. Die im Browser **Graphstudio 0.4** verfügbaren Knoten und Felder sind in der [Knotenreferenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knotenreferenz) und im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) ausgewiesen.
 
 [Knotenreferenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knotenreferenz) · [Einheiten](https://github.com/TeutonStudio/copycat-architect/wiki/Einheiten-und-Ausrichtung)
 
@@ -168,14 +170,14 @@ Diese Quellen werden aus den Inspektorstrukturen als zusätzliche Graphanschlüs
 
 | Anschluss | Quelle | Ursprung |
 | --- | --- | --- |
-| `semantic:room:filler` | `SEGMENT`, `PATTERN`, `SEGMENT_MIRROR`, `SEGMENT_ROTATE` | `roomLayout.filler` |
-| `semantic:room:interior` | `SEGMENT`, `PATTERN`, `SEGMENT_MIRROR`, `SEGMENT_ROTATE` | `roomConfig.interiorSource` |
-| `semantic:room:partition` | `SEGMENT`, `PATTERN`, `SEGMENT_MIRROR`, `SEGMENT_ROTATE` | `roomConfig.defaultPartition` |
-| `semantic:facade:source` | `SEGMENT`, `PATTERN`, `SEGMENT_MIRROR`, `SEGMENT_ROTATE` | `facade.source` |
-| `semantic:facade:filler` | `SEGMENT`, `PATTERN`, `SEGMENT_MIRROR`, `SEGMENT_ROTATE` | `facade.filler` |
-| `semantic:opening:*:mask` | `COPYCAT`, `COPYCAT_MIRROR`, `COPYCAT_ROTATE` | `features.openings.*.maskSource` |
-| `semantic:opening:*:inset` | `COPYCAT`, `COPYCAT_MIRROR`, `COPYCAT_ROTATE` | `features.openings.*.insetSource` |
-| `semantic:column:*:profile` | `SEGMENT`, `PATTERN`, `SEGMENT_MIRROR`, `SEGMENT_ROTATE` | `features.extensions.*.profileSource` |
+| `semantic:room:filler` | [Segmentwerte](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#wertfamilien) | `roomLayout.filler` |
+| `semantic:room:interior` | [Segmentwerte](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#wertfamilien) | `roomConfig.interiorSource` |
+| `semantic:room:partition` | [Segmentwerte](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#wertfamilien) | `roomConfig.defaultPartition` |
+| `semantic:facade:source` | [Segmentwerte](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#wertfamilien) | `facade.source` |
+| `semantic:facade:filler` | [Segmentwerte](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#wertfamilien) | `facade.filler` |
+| `semantic:opening:*:mask` | [Copycat-Werte](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#wertfamilien) | `features.openings.*.maskSource` |
+| `semantic:opening:*:inset` | [Copycat-Werte](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#wertfamilien) | `features.openings.*.insetSource` |
+| `semantic:column:*:profile` | [Segmentwerte](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#wertfamilien) | `features.extensions.*.profileSource` |
 
 Zielwände und Dachunterseiten sind spät gebundene Oberflächenreferenzen. Sie dürfen keine Raum→Dach→Raum-Auswertungszyklen erzeugen. Ein Schema-3-Dokument trägt diese Absichten weiter, bis der vollständige Gebäudekontext vorhanden ist. [Praktischer Ablauf](https://github.com/TeutonStudio/copycat-architect/wiki/Raumaufbau-und-Fassaden)
 
