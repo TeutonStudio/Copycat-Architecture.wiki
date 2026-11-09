@@ -1,6 +1,6 @@
 # Graphstudio
 
-> **Veröffentlichungsstatus · 9. November 2026:** Diese Seite beschreibt auch die vorbereitete Erweiterung. Der Copycat-Auswahldialog mit 3D-Vorschaukarten und die vier booleschen `COPYCAT_*`-Gebäudeknoten sind **lokal implementiert, ihr Programmcode ist noch nicht veröffentlicht**. Segmentrotation/-spiegelung und das 2D-Anordnungsraster sind als [Programmcode auf einem separaten Entwicklungszweig](https://github.com/TeutonStudio/copycat-architect/tree/codex/segment-transforms-arrangement-grid) veröffentlicht, aber **noch nicht in master integriert oder im Live-Graphstudio bereitgestellt**. Gespeicherte Quellen, Copycatrotation/-spiegelung und die vier booleschen Segmentknoten sind durch PR #7 veröffentlicht. Einzelheiten und Versionsgrenzen: [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand).
+> **Veröffentlichungsstatus · 9. November 2026:** Die hier beschriebene vollständige Graphstudio-Überarbeitung ist als [Programmcode in PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) veröffentlicht: Copycat-Auswahldialog mit 3D-Vorschaukarten, gespeicherte Formen, alle sechs Operationen für Copycats und Segmente sowie das 2D-Anordnungsraster. Sie ist **noch nicht in master integriert oder im Live-Graphstudio bereitgestellt**. Das Modrelease 0.6.0 bleibt unverändert. [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand).
 
 > Dokumentationsgrundlage: **8. November 2026**, Veröffentlichungsstatus geprüft am **9. November 2026**. Beschreibt **Graphstudio 0.4 mit vorbereiteter Erweiterung** und den zugehörigen Zielstand des gemeinsamen Fachkerns. Die neuen booleschen Gebäudeknoten benötigen im Spiel einen aktualisierten Mod-Build; das veröffentlichte Modrelease **0.6.0** enthält sie noch nicht. [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand)
 
@@ -20,7 +20,7 @@ Form- und Gebäudeansicht behalten getrennte Entwürfe und speichern ihren letzt
 
 ## Copycat auswählen: Grundformen und gespeicherte Formen
 
-**Status: lokal implementiert, Programmcode noch nicht veröffentlicht.** Die folgenden Schritte beschreiben den vorbereiteten Auswahldialog. Im veröffentlichten Browser nach PR #7 erfolgt die gespeicherte Auswahl noch über das vorhandene Auswahlfeld beziehungsweise den Einzeldatei-Import.
+**Status: [Programmcode in PR #8 veröffentlicht](https://github.com/TeutonStudio/copycat-architect/pull/8), noch nicht in master oder im Live-Graphstudio enthalten.** Die folgenden Schritte beschreiben den vorbereiteten Auswahldialog. Im veröffentlichten Browser nach PR #7 erfolgt die gespeicherte Auswahl noch über das vorhandene Auswahlfeld beziehungsweise den Einzeldatei-Import.
 
 **Copycat auswählen** öffnet im Browser einen Auswahldialog. Die Schaltfläche steht in der Werkzeugleiste und im Inspektor der Formquellen **Grundform** (`INPUT`) und **Gespeicherter Copycat** (`SAVED`) sowie der Gebäudequelle **Copycat-Referenz** (`COPYCAT`). Ist eine solche Quelle ausgewählt, ersetzt die Übernahme ihren Inhalt. Ohne ausgewählte Quelle legt **Copycat auswählen** in der Werkzeugleiste beim Bestätigen einen neuen Quellknoten an.
 
@@ -50,7 +50,7 @@ Für die Wiederaufnahme in einem anderen Browser die **Graphstudio-Sicherung** v
 
 ## Alle sechs Operationen für Copycats und Segmente
 
-Im vorbereiteten Zielstand gibt es je einen passenden Knotentyp für beide Wertarten. **Noch nicht im Live-Graphstudio verfügbar:** die vier booleschen Copycat-Gebäudeknoten sowie Segmentrotation und -spiegelung im Browser. Für Segmentrotation/-spiegelung ist der Programmcode auf dem unten verlinkten Entwicklungszweig veröffentlicht; die booleschen Copycat-Gebäudeknoten bleiben unveröffentlicht. Copycatrotation/-spiegelung und die vier booleschen Segmentknoten sind bereits durch PR #7 veröffentlicht:
+Im vorbereiteten Zielstand gibt es je einen passenden Knotentyp für beide Wertarten. **Noch nicht im Live-Graphstudio verfügbar:** die vier booleschen Copycat-Gebäudeknoten sowie Segmentrotation und -spiegelung im Browser. Alle diese Ergänzungen sind als Programmcode in [PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) veröffentlicht. Copycatrotation/-spiegelung und die vier booleschen Segmentknoten sind bereits durch PR #7 veröffentlicht:
 
 | Operation | Copycat-Knoten | Segmentknoten |
 | --- | --- | --- |
@@ -71,7 +71,7 @@ Vereinigung, Schnitt und symmetrische Differenz erlauben **2–16 Eingänge**, d
 
 ## Segmente rotieren und spiegeln
 
-**Status:** Im nativen Fachkern vorhanden. Die Browserbedienung ist auf dem [Entwicklungszweig](https://github.com/TeutonStudio/copycat-architect/tree/codex/segment-transforms-arrangement-grid) implementiert und als [Commit 10568e8](https://github.com/TeutonStudio/copycat-architect/commit/10568e86c9cdb0d22ca6de8dca557e7c92e6bf5e) veröffentlicht; sie ist noch nicht in master integriert oder im Live-Graphstudio bereitgestellt. Die folgende Anleitung gilt für diesen erweiterten Browserstand.
+**Status:** Im nativen Fachkern vorhanden. Die Browserbedienung ist auf dem [Entwicklungszweig](https://github.com/TeutonStudio/copycat-architect/tree/codex/segment-transforms-arrangement-grid) implementiert und als [Commit 1896c21](https://github.com/TeutonStudio/copycat-architect/commit/1896c21b2ae6962fdf5791579efe064655d3a391) veröffentlicht; sie ist noch nicht in master integriert oder im Live-Graphstudio bereitgestellt. Die folgende Anleitung gilt für diesen erweiterten Browserstand.
 
 1. Ein **Wandsegment** (`SEGMENT`), **Wandmuster** (`PATTERN`) oder das Ergebnis einer booleschen Segmentoperation als Quelle verwenden.
 2. **Segment rotieren** (`SEGMENT_ROTATE`) oder **Segment spiegeln** (`SEGMENT_MIRROR`) einfügen und die Quelle mit `in:0` verbinden.

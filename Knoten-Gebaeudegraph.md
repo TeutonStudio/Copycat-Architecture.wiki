@@ -1,6 +1,6 @@
 # Knotenreferenz: Gebäudegraph
 
-> **Veröffentlichungsstatus · 9. November 2026:** Diese Seite beschreibt auch die vorbereitete Erweiterung. Der Copycat-Auswahldialog mit 3D-Vorschaukarten und die vier booleschen `COPYCAT_*`-Gebäudeknoten sind **lokal implementiert, ihr Programmcode ist noch nicht veröffentlicht**. Segmentrotation/-spiegelung und das 2D-Anordnungsraster sind als [Programmcode auf einem separaten Entwicklungszweig](https://github.com/TeutonStudio/copycat-architect/tree/codex/segment-transforms-arrangement-grid) veröffentlicht, aber **noch nicht in master integriert oder im Live-Graphstudio bereitgestellt**. Gespeicherte Quellen, Copycatrotation/-spiegelung und die vier booleschen Segmentknoten sind durch PR #7 veröffentlicht. Einzelheiten und Versionsgrenzen: [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand).
+> **Veröffentlichungsstatus · 9. November 2026:** Die hier beschriebene vollständige Graphstudio-Überarbeitung ist als [Programmcode in PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) veröffentlicht: Copycat-Auswahldialog mit 3D-Vorschaukarten, gespeicherte Formen, alle sechs Operationen für Copycats und Segmente sowie das 2D-Anordnungsraster. Sie ist **noch nicht in master integriert oder im Live-Graphstudio bereitgestellt**. Das Modrelease 0.6.0 bleibt unverändert. [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand).
 
 > Dokumentationsgrundlage: **8. November 2026**, Veröffentlichungsstatus geprüft am **9. November 2026**. Beschreibt den vorbereiteten erweiterten Knotenvertrag mit 32 Gebäudeknotentypen und 21 Browsertypen; öffentlich sind nach PR #7 28 beziehungsweise 15 Typen; neue boolesche Knoten benötigen im Spiel einen aktualisierten Build gegenüber dem Modrelease **0.6.0**. [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand)
 
@@ -673,7 +673,7 @@ Zusätzliche Quellen aus Raum-, Fassaden-, Öffnungs- oder Säuleneinstellungen 
 
 **Copycat-Vereinigung.** Vereinigt die belegten Teilvolumen aller Eingänge innerhalb derselben Blockzelle. Überlappungen werden geometrisch einmal belegt; die Materialherkunft folgt dem gewählten Materialmodus.
 
-**Verfügbarkeit:** lokal implementiert; **Programmcode noch nicht veröffentlicht**, weder im öffentlichen Fachkern noch im Browser verfügbar. Modrelease 0.6.0 enthält diese ID ebenfalls nicht.
+**Verfügbarkeit:** Im Fachkern und Browser von [PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) implementiert und als Programmcode veröffentlicht; noch nicht in master oder im Live-Graphstudio enthalten. Modrelease 0.6.0 enthält diese ID nicht.
 
 **Ausgang:** `COPYCAT_UNION`, weiterverwendbarer Copycat-Wert.
 
@@ -687,7 +687,7 @@ Drehungen und Spiegelungen vor oder nach der Operation bleiben wirksam. Ein leer
 
 **Copycat-Schnitt.** Behält die gemeinsame Teilgeometrie aller Eingänge. Im separierten Materialmodus stammt die Materialherkunft vom ersten Eingang.
 
-**Verfügbarkeit:** lokal implementiert; **Programmcode noch nicht veröffentlicht**, weder im öffentlichen Fachkern noch im Browser verfügbar. Modrelease 0.6.0 enthält diese ID ebenfalls nicht.
+**Verfügbarkeit:** Im Fachkern und Browser von [PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) implementiert und als Programmcode veröffentlicht; noch nicht in master oder im Live-Graphstudio enthalten. Modrelease 0.6.0 enthält diese ID nicht.
 
 **Ausgang:** `COPYCAT_INTERSECTION`, weiterverwendbarer Copycat-Wert.
 
@@ -701,7 +701,7 @@ Drehungen und Spiegelungen vor oder nach der Operation bleiben wirksam. Ein leer
 
 **Copycat-Differenz A − B.** Schneidet die Geometrie des zweiten Eingangs B aus dem ersten Eingang A aus. Im separierten Materialmodus bleibt die Materialherkunft von A erhalten.
 
-**Verfügbarkeit:** lokal implementiert; **Programmcode noch nicht veröffentlicht**, weder im öffentlichen Fachkern noch im Browser verfügbar. Modrelease 0.6.0 enthält diese ID ebenfalls nicht.
+**Verfügbarkeit:** Im Fachkern und Browser von [PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) implementiert und als Programmcode veröffentlicht; noch nicht in master oder im Live-Graphstudio enthalten. Modrelease 0.6.0 enthält diese ID nicht.
 
 **Ausgang:** `COPYCAT_DIFFERENCE`, weiterverwendbarer Copycat-Wert.
 
@@ -715,7 +715,7 @@ Drehungen und Spiegelungen vor oder nach der Operation bleiben wirksam. Ein leer
 
 **Symmetrische Copycat-Differenz.** Behält Teilvolumen mit ungerader Überdeckungszahl. Zwei identische Eingänge ergeben ein leeres Ergebnis, drei identische Eingänge behalten die Form.
 
-**Verfügbarkeit:** lokal implementiert; **Programmcode noch nicht veröffentlicht**, weder im öffentlichen Fachkern noch im Browser verfügbar. Modrelease 0.6.0 enthält diese ID ebenfalls nicht.
+**Verfügbarkeit:** Im Fachkern und Browser von [PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) implementiert und als Programmcode veröffentlicht; noch nicht in master oder im Live-Graphstudio enthalten. Modrelease 0.6.0 enthält diese ID nicht.
 
 **Ausgang:** `COPYCAT_SYMMETRIC_DIFFERENCE`, weiterverwendbarer Copycat-Wert.
 
