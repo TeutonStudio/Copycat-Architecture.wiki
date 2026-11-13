@@ -8,7 +8,7 @@ Die Wiki trennt die aktuelle lokale Mod, das veröffentlichte Graphstudio und ge
 
 ## Graphstudio live öffnen
 
-[**Gebäudegraph öffnen**](https://teutonstudio.github.io/copycat-architect/?editor=building) · [**Formgraph öffnen**](https://teutonstudio.github.io/copycat-architect/?editor=form)
+[**Gebäudegraph öffnen**](https://teutonstudio.github.io/Copycat-Architecture/?editor=building) · [**Formgraph öffnen**](https://teutonstudio.github.io/Copycat-Architecture/?editor=form)
 
 Seit **9. November 2026** verfügbar: der Copycat-Auswahldialog mit 3D-Vorschauen und gespeicherten Formen, alle sechs Copycat- und Segmentoperationen sowie das 2D-Raster für Anordnungen. [Bedienung](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio) · [Veröffentlichungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand)
 

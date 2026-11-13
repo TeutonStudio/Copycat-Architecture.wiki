@@ -1,6 +1,6 @@
 # Entwicklungsstand und Kompatibilität
 
-Abgleich vom **9. November 2026**. Die Überarbeitung aus [PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) ist in master integriert und im [Live-Graphstudio](https://teutonstudio.github.io/copycat-architect/) bereitgestellt. Nachweis: [Merge-Commit `2fbafbd`](https://github.com/TeutonStudio/copycat-architect/commit/2fbafbdc3fcead5dfc512ae94162630b4c7ebbba) und [erfolgreicher Pages-Prüf- und Deploymentlauf](https://github.com/TeutonStudio/copycat-architect/actions/runs/42626969242). Ein neues Modrelease wurde dabei nicht erstellt.
+Abgleich vom **9. November 2026**. Die Überarbeitung aus [PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) ist in master integriert und im [Live-Graphstudio](https://teutonstudio.github.io/Copycat-Architecture/) bereitgestellt. Nachweis: [Merge-Commit `2fbafbd`](https://github.com/TeutonStudio/copycat-architect/commit/2fbafbdc3fcead5dfc512ae94162630b4c7ebbba) und [erfolgreicher Pages-Prüf- und Deploymentlauf](https://github.com/TeutonStudio/copycat-architect/actions/runs/42626969242). Ein neues Modrelease wurde dabei nicht erstellt.
 
 | Stand | Vorhanden | Grenzen |
 | --- | --- | --- |

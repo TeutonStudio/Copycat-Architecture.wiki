@@ -1,10 +1,10 @@
 # Graphstudio
 
-> **Live verfügbar · 9. November 2026:** [Graphstudio öffnen](https://teutonstudio.github.io/copycat-architect/) · Copycat-Auswahldialog mit 3D-Vorschaukarten und gespeicherten Formen, alle sechs Operationen für Copycats und Segmente sowie das 2D-Anordnungsraster. Die Überarbeitung aus [PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) ist in master integriert und auf GitHub Pages bereitgestellt. Das Modrelease 0.6.0 bleibt unverändert; neue boolesche Gebäude-IDs erfordern im Spiel einen entsprechend aktualisierten Build.
+> **Live verfügbar · 9. November 2026:** [Graphstudio öffnen](https://teutonstudio.github.io/Copycat-Architecture/) · Copycat-Auswahldialog mit 3D-Vorschaukarten und gespeicherten Formen, alle sechs Operationen für Copycats und Segmente sowie das 2D-Anordnungsraster. Die Überarbeitung aus [PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) ist in master integriert und auf GitHub Pages bereitgestellt. Das Modrelease 0.6.0 bleibt unverändert; neue boolesche Gebäude-IDs erfordern im Spiel einen entsprechend aktualisierten Build.
 
 > Dokumentationsgrundlage: **8. November 2026**, Veröffentlichungsstatus geprüft am **9. November 2026**. Beschreibt **Graphstudio 0.4** und den veröffentlichten gemeinsamen Fachkern. Die neuen booleschen Gebäudeknoten benötigen im Spiel einen aktualisierten Mod-Build; das veröffentlichte Modrelease **0.6.0** enthält sie noch nicht. [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand)
 
-[**Gebäudegraph öffnen**](https://teutonstudio.github.io/copycat-architect/?editor=building) · [**Formgraph öffnen**](https://teutonstudio.github.io/copycat-architect/?editor=form)
+[**Gebäudegraph öffnen**](https://teutonstudio.github.io/Copycat-Architecture/?editor=building) · [**Formgraph öffnen**](https://teutonstudio.github.io/Copycat-Architecture/?editor=form)
 
 Graphstudio **0.4** ist der Browsereditor für Copycat-Formen und Gebäudegraphen. Die veröffentlichte Fassung bietet **10 Formknotentypen und 21 Gebäudeknotentypen**. Der Browser verwendet die gemeinsame Berechnungslogik des Mods. Die Links öffnen eine eigene interaktive Webseite. In der [Knotenreferenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knotenreferenz) steht für jeden Typ, ob er im Browser vorhanden ist; der native Editor besitzt zusätzliche Knoten und Einstellungen.
 
