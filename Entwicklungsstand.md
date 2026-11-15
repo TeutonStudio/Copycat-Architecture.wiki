@@ -1,5 +1,9 @@
 # Entwicklungsstand und Kompatibilität
 
+> **Neues Organisations-Graphstudio · 15. November 2026:** [Formgraph öffnen](https://teutonstudio.github.io/.github/copycat/?editor=form) · [Gebäudegraph öffnen](https://teutonstudio.github.io/.github/copycat/?graph=building) · [Startseite](https://teutonstudio.github.io/.github/). Die neue Arbeitsfläche mit Versionsbibliothek, Transformationen und JSON-Editor ist veröffentlicht und geprüft. [Prüfstand und Bedienung](https://github.com/TeutonStudio/.github/tree/main/graphstudio). Ein neues Modrelease wurde dabei nicht erstellt.
+
+Die nachfolgende Bestandsaufnahme vom 9. November dokumentiert den früheren Stand. Für den aktuellen Browsereditor gelten die oben verlinkte Organisationsadresse und deren Prüfmanifest.
+
 Abgleich vom **9. November 2026**. Die Überarbeitung aus [PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) ist in master integriert und im [Live-Graphstudio](https://teutonstudio.github.io/Copycat-Architecture/) bereitgestellt. Nachweis: [Merge-Commit `2fbafbd`](https://github.com/TeutonStudio/copycat-architect/commit/2fbafbdc3fcead5dfc512ae94162630b4c7ebbba) und [erfolgreicher Pages-Prüf- und Deploymentlauf](https://github.com/TeutonStudio/copycat-architect/actions/runs/42626969242). Ein neues Modrelease wurde dabei nicht erstellt.
 
 | Stand | Vorhanden | Grenzen |

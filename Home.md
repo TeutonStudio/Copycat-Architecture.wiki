@@ -1,6 +1,6 @@
 # Create: Copycat Architect
 
-> Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der Browserumfang von **Graphstudio 0.4** ist im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) getrennt ausgewiesen.
+> Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der aktuelle Browsereditor ist auf der Seite [Graphstudio](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio) verlinkt.
 
 **Copycat-Formen entwerfen, Gebäude aus Bauteilen zusammensetzen und mit einer Turtle bauen.**
 
@@ -8,9 +8,9 @@ Die Wiki trennt die aktuelle lokale Mod, das veröffentlichte Graphstudio und ge
 
 ## Graphstudio live öffnen
 
-[**Gebäudegraph öffnen**](https://teutonstudio.github.io/Copycat-Architecture/?editor=building) · [**Formgraph öffnen**](https://teutonstudio.github.io/Copycat-Architecture/?editor=form)
+[**Gebäudegraph öffnen**](https://teutonstudio.github.io/.github/copycat/?graph=building) · [**Formgraph öffnen**](https://teutonstudio.github.io/.github/copycat/?editor=form)
 
-Seit **9. November 2026** verfügbar: der Copycat-Auswahldialog mit 3D-Vorschauen und gespeicherten Formen, alle sechs Copycat- und Segmentoperationen sowie das 2D-Raster für Anordnungen. [Bedienung](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio) · [Veröffentlichungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand)
+Seit **15. November 2026** liegt der aktuelle Editor im Organisations-Graphstudio: neue Arbeitsfläche, Ordnerreiter und Vorschaukacheln, Versionsbibliothek, Transformationen und JSON-Editor. Die frühere Copycat-Adresse zeigt weiterhin den alten Stand. [Bedienung](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio) · [Veröffentlichungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand)
 
 ## Dein Einstieg
 

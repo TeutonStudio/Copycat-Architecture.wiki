@@ -1,3 +1,3 @@
 [Startseite](https://github.com/TeutonStudio/copycat-architect/wiki/Home) · [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) · [Knotenreferenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knotenreferenz) · [Fehlerhilfe](https://github.com/TeutonStudio/copycat-architect/wiki/Fehlerhilfe)
 
-Veröffentlichungsstatus 09.11.2026 · Minecraft 1.21.1 · Graphstudio 0.4 · Neue boolesche Gebäudeknoten erfordern einen aktualisierten Mod-Build gegenüber Release 0.6.0. Vorschau-Auswahldialog, alle Copycat-/Segmentoperationen und 2D-Raster: [im Live-Graphstudio verfügbar](https://teutonstudio.github.io/Copycat-Architecture/). Details im Entwicklungsstand.
+Graphstudio veröffentlicht am 15.11.2026 · [Aktuellen Editor öffnen](https://teutonstudio.github.io/.github/) · [Öffentliches Prüfmanifest](https://teutonstudio.github.io/.github/studio.json). Der Browserstand ist von installierten Mod-Releases getrennt.

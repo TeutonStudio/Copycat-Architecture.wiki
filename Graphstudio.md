@@ -1,12 +1,12 @@
 # Graphstudio
 
-> **Live verfügbar · 9. November 2026:** [Graphstudio öffnen](https://teutonstudio.github.io/Copycat-Architecture/) · Copycat-Auswahldialog mit 3D-Vorschaukarten und gespeicherten Formen, alle sechs Operationen für Copycats und Segmente sowie das 2D-Anordnungsraster. Die Überarbeitung aus [PR #8](https://github.com/TeutonStudio/copycat-architect/pull/8) ist in master integriert und auf GitHub Pages bereitgestellt. Das Modrelease 0.6.0 bleibt unverändert; neue boolesche Gebäude-IDs erfordern im Spiel einen entsprechend aktualisierten Build.
+> **Neues Organisations-Graphstudio · 15. November 2026:** [Formgraph öffnen](https://teutonstudio.github.io/.github/copycat/?editor=form) · [Gebäudegraph öffnen](https://teutonstudio.github.io/.github/copycat/?graph=building) · [Startseite](https://teutonstudio.github.io/.github/). Die neue Arbeitsfläche mit Versionsbibliothek, Transformationen und JSON-Editor ist veröffentlicht und geprüft. [Prüfstand und Bedienung](https://github.com/TeutonStudio/.github/tree/main/graphstudio). Ein neues Modrelease wurde dabei nicht erstellt.
 
-> Dokumentationsgrundlage: **8. November 2026**, Veröffentlichungsstatus geprüft am **9. November 2026**. Beschreibt **Graphstudio 0.4** und den veröffentlichten gemeinsamen Fachkern. Die neuen booleschen Gebäudeknoten benötigen im Spiel einen aktualisierten Mod-Build; das veröffentlichte Modrelease **0.6.0** enthält sie noch nicht. [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand)
+> **Hinweis zur Anleitung:** Die folgenden Fachbeschreibungen enthalten noch Bedienbezeichnungen der älteren Oberfläche. Dateiaktionen, Beispiele und JSON-Bearbeitung liegen im aktuellen Editor unter **Bibliothek** in der Graph-Kopfzeile. Der dort angezeigte Quellenstand und das [Prüfmanifest](https://teutonstudio.github.io/.github/studio.json) bestimmen die Browserkompatibilität.
 
-[**Gebäudegraph öffnen**](https://teutonstudio.github.io/Copycat-Architecture/?editor=building) · [**Formgraph öffnen**](https://teutonstudio.github.io/Copycat-Architecture/?editor=form)
+[**Gebäudegraph öffnen**](https://teutonstudio.github.io/.github/copycat/?graph=building) · [**Formgraph öffnen**](https://teutonstudio.github.io/.github/copycat/?editor=form)
 
-Graphstudio **0.4** ist der Browsereditor für Copycat-Formen und Gebäudegraphen. Die veröffentlichte Fassung bietet **10 Formknotentypen und 21 Gebäudeknotentypen**. Der Browser verwendet die gemeinsame Berechnungslogik des Mods. Die Links öffnen eine eigene interaktive Webseite. In der [Knotenreferenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knotenreferenz) steht für jeden Typ, ob er im Browser vorhanden ist; der native Editor besitzt zusätzliche Knoten und Einstellungen.
+Das Organisations-Graphstudio ist der aktuelle Browsereditor für Copycat-Formen und Gebäudegraphen. Der Browser verwendet die gemeinsame Berechnungslogik des Mods. Die Links öffnen eine eigene interaktive Webseite. In der [Knotenreferenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knotenreferenz) steht für jeden Typ, ob er im Browser vorhanden ist; der native Editor besitzt zusätzliche Knoten und Einstellungen.
 
 ## Einen Entwurf bearbeiten
 

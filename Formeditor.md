@@ -8,7 +8,7 @@ Im Formeditor setzt du geometrische Copycat-Quellen zu einer eigenen Form zusamm
 
 Der aufgestellte [Blockdrucker](https://github.com/TeutonStudio/copycat-architect/wiki/Blockdrucker) öffnet den Formgraphen. Auch beim Bearbeiten einer Form aus einem Gebäude oder Modul begegnet dir derselbe Editor.
 
-[**Formgraph im Browser öffnen**](https://teutonstudio.github.io/Copycat-Architecture/?editor=form) · [Browserumfang und Vorschau](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio) · [Alle Formknoten und Anschlüsse](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Formgraph)
+[**Formgraph im Browser öffnen**](https://teutonstudio.github.io/.github/copycat/?editor=form) · [Browserumfang und Vorschau](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio) · [Alle Formknoten und Anschlüsse](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Formgraph)
 
 ![Grundformen, Rotation und symmetrische Differenz im Formgraphen](https://raw.githubusercontent.com/wiki/TeutonStudio/copycat-architect/images/printer-node-previews.png)
 
