@@ -8,9 +8,9 @@ Die Wiki trennt die aktuelle lokale Mod, das veröffentlichte Graphstudio und ge
 
 ## Graphstudio live öffnen
 
-[**Gebäudegraph öffnen**](https://teutonstudio.github.io/.github/copycat/?graph=building) · [**Formgraph öffnen**](https://teutonstudio.github.io/.github/copycat/?editor=form)
+[**Graph öffnen**](https://teutonstudio.github.io/.github/copycat/?editor=graph)
 
-Seit **15. November 2026** liegt der aktuelle Editor im Organisations-Graphstudio: neue Arbeitsfläche, Ordnerreiter und Vorschaukacheln, Versionsbibliothek, Transformationen und JSON-Editor. Die frühere Copycat-Adresse zeigt weiterhin den alten Stand. [Bedienung](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio) · [Veröffentlichungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand)
+Seit **15. November 2026** liegt der aktuelle Editor im Organisations-Graphstudio: ein gemeinsamer Graph mit wählbarem Ergebnistyp, Flächenraster, dynamischen Segmenten, Ordnerreitern und Vorschaukacheln. Die Bibliothek bündelt Versionen und zeigt beim Löschen verwendete und gesperrte Versionen an. Knotengruppen öffnen als eigene Karten; genaue Versionen lassen sich als Referenzknoten einfügen. Die frühere Copycat-Adresse zeigt weiterhin den alten Stand. [Bedienung](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio) · [Veröffentlichungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand)
 
 ## Dein Einstieg
 

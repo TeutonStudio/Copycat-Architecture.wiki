@@ -1,6 +1,10 @@
 # Entwicklungsstand und Kompatibilität
 
-> **Neues Organisations-Graphstudio · 15. November 2026:** [Formgraph öffnen](https://teutonstudio.github.io/.github/copycat/?editor=form) · [Gebäudegraph öffnen](https://teutonstudio.github.io/.github/copycat/?graph=building) · [Startseite](https://teutonstudio.github.io/.github/). Die neue Arbeitsfläche mit Versionsbibliothek, Transformationen und JSON-Editor ist veröffentlicht und geprüft. [Prüfstand und Bedienung](https://github.com/TeutonStudio/.github/tree/main/graphstudio). Ein neues Modrelease wurde dabei nicht erstellt.
+**Aktuelles Organisations-Graphstudio · 15. November 2026:** [Graph öffnen](https://teutonstudio.github.io/.github/copycat/?editor=graph) · [Bedienung](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio) · [Prüfmanifest](https://teutonstudio.github.io/.github/studio.json).
+
+Der aktuelle Browser bietet einen gemeinsamen Graphen mit typisiertem Ergebnis, Flächenraster, dynamischen Segmenten und adaptiven Dachquellen. Bibliothekseinträge bündeln genaue unveränderliche Versionen; verwendete Versionen sind beim Löschen gesperrt. Knotengruppen öffnen als eigene Karten. Fachkern: [`629531f`](https://github.com/TeutonStudio/Copycat-Architecture/commit/629531f65a272476c42ad696405f75ebf06e1e84) auf Basis 0.6.4; Formgraph-Schema 1–5 und Gebäudegraph-Schema 1–8. Ältere Leser benötigen für neue Funktionen einen passenden Fachkernstand.
+
+[PR #3 und Veröffentlichung](https://github.com/TeutonStudio/.github/pull/3) · [Prüfbericht mit Grenzen](https://github.com/TeutonStudio/.github/blob/main/graphstudio/reports/graph-cards-area-2026-11-15.md). Der geprüfte Austausch umfasst 23 JVM–Browser–JVM-Fälle; die Browserprüfung enthält 203 Tests. Ein neues Modrelease oder eine vollständige Minecraft-Clientabnahme ist damit nicht verbunden.
 
 Die nachfolgende Bestandsaufnahme vom 9. November dokumentiert den früheren Stand. Für den aktuellen Browsereditor gelten die oben verlinkte Organisationsadresse und deren Prüfmanifest.
 

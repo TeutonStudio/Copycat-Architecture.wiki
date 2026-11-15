@@ -28,4 +28,4 @@
 - [Lua-API](https://github.com/TeutonStudio/copycat-architect/wiki/Lua-API)
 - [Versionsmatrix](https://github.com/TeutonStudio/copycat-architect/wiki/Versionsmatrix)
 
-Graphstudio **15.11.2026** · [Aktuellen Editor öffnen](https://teutonstudio.github.io/.github/) · [Prüfmanifest](https://teutonstudio.github.io/.github/studio.json)
+Graphstudio **15.11.2026** · [Graph öffnen](https://teutonstudio.github.io/.github/copycat/?editor=graph) · [Prüfmanifest](https://teutonstudio.github.io/.github/studio.json)

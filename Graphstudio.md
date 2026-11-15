@@ -1,22 +1,36 @@
 # Graphstudio
 
-> **Neues Organisations-Graphstudio · 15. November 2026:** [Formgraph öffnen](https://teutonstudio.github.io/.github/copycat/?editor=form) · [Gebäudegraph öffnen](https://teutonstudio.github.io/.github/copycat/?graph=building) · [Startseite](https://teutonstudio.github.io/.github/). Die neue Arbeitsfläche mit Versionsbibliothek, Transformationen und JSON-Editor ist veröffentlicht und geprüft. [Prüfstand und Bedienung](https://github.com/TeutonStudio/.github/tree/main/graphstudio). Ein neues Modrelease wurde dabei nicht erstellt.
+[**Graph öffnen**](https://teutonstudio.github.io/.github/copycat/?editor=graph) · [Startseite](https://teutonstudio.github.io/.github/) · [Öffentliches Prüfmanifest](https://teutonstudio.github.io/.github/studio.json)
 
-> **Hinweis zur Anleitung:** Die folgenden Fachbeschreibungen enthalten noch Bedienbezeichnungen der älteren Oberfläche. Dateiaktionen, Beispiele und JSON-Bearbeitung liegen im aktuellen Editor unter **Bibliothek** in der Graph-Kopfzeile. Der dort angezeigte Quellenstand und das [Prüfmanifest](https://teutonstudio.github.io/.github/studio.json) bestimmen die Browserkompatibilität.
+**Veröffentlicht am 15. November 2026:** Ein gemeinsamer Graph erlaubt alle Knoten. Am **Ergebnis** wird der Ausgabetyp der Karte gewählt, zum Beispiel Copycat, Anzahl, Position, Fläche, Segment, Dach, Gebäude oder Garten. Frühere Form- und Gebäudeadressen öffnen ebenfalls diese Arbeitsfläche. [Prüfbericht und Grenzen](https://github.com/TeutonStudio/.github/blob/main/graphstudio/reports/graph-cards-area-2026-11-15.md) · [Quellenstand und Bedienung](https://github.com/TeutonStudio/.github/tree/main/graphstudio).
 
-[**Gebäudegraph öffnen**](https://teutonstudio.github.io/.github/copycat/?graph=building) · [**Formgraph öffnen**](https://teutonstudio.github.io/.github/copycat/?editor=form)
-
-Das Organisations-Graphstudio ist der aktuelle Browsereditor für Copycat-Formen und Gebäudegraphen. Der Browser verwendet die gemeinsame Berechnungslogik des Mods. Die Links öffnen eine eigene interaktive Webseite. In der [Knotenreferenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knotenreferenz) steht für jeden Typ, ob er im Browser vorhanden ist; der native Editor besitzt zusätzliche Knoten und Einstellungen.
+Der Browser verwendet den veröffentlichten Fachkerncommit `629531f65a272476c42ad696405f75ebf06e1e84` auf Basis 0.6.4. Ein neues Modrelease wurde dabei nicht erstellt; für den Austausch gilt der tatsächlich installierte Modstand. Das Prüfmanifest weist den genauen Quellenstand, Adapterfingerabdruck und die Austauschprüfungen aus.
 
 ## Einen Entwurf bearbeiten
 
-1. Unter **Beispiel öffnen** einen Entwurf auswählen oder über **JSON öffnen** eine unterstützte Form- oder Gebäudedatei laden.
-2. Einen **Knotentyp** auswählen und mit **+ Knoten** einfügen. Knoten verschieben, Anschlüsse verbinden oder die Quelle im Inspektor auswählen. Falsche Porttypen und Zyklen werden abgewiesen.
-3. Im Inspektor einer Copycat-Quelle **Copycat auswählen** öffnen, eine Grundform oder gespeicherte Form in der Vorschau prüfen und mit **Auswahl übernehmen** einsetzen. **Copycat laden** importiert eine einzelne Form-JSON. Bei vorhandenen Referenzpaketen liest **Bibliothek öffnen** deren `forms` und/oder `modules` ein.
-4. Änderungen mit **Rückgängig/Wiederholen** beziehungsweise **Strg+Z / Strg+Umschalt+Z** prüfen. **Entf** entfernt die Auswahl. Die Ergebnis- und Standard-Leerwandknoten bleiben erhalten.
-5. Über **JSON exportieren** eine Datei sichern oder über **Minecraft-JSON kopieren** den vollständigen Text in den passenden Spielimport übernehmen.
+1. **Bibliothek** in der Graph-Kopfzeile öffnen. Dort liegen Neu, Öffnen, Speichern, Speichern unter, Import, Export, Beispiele und die JSON-Arbeitskopie.
+2. Am Ergebnisknoten den **Ausgabetyp** wählen. Alle Knotenfamilien stehen in derselben Karte zur Verfügung; Verbindungen werden nach ihren Porttypen geprüft.
+3. Knoten einfügen, verbinden und im Inspektor bearbeiten. **Copycat auswählen** öffnet Grundformen sowie gespeicherte Formen mit Ordnerreitern, globaler Suche, Vorschaukacheln und genauer Versionswahl.
+4. Der Stift in der Kopfzeile ändert den Namen. **Ungespeichertes** ist der bearbeitbare Entwurf; **Als vX speichern** legt die nächste unveränderliche Version an. Gespeicherte Versionen lassen sich betrachten und ihre Knoten zur Ansicht verschieben; strukturelle Änderungen erfolgen am Entwurf.
+5. **Strg+Z / Strg+Umschalt+Z** führt Änderungen zurück beziehungsweise wieder aus. Mehrfachauswahl zeigt gemeinsame Aktionen im Inspektor. JSON wird in einer getrennten Arbeitskopie geprüft; Abbrechen verändert den Entwurf nicht.
 
-Form- und Gebäudeansicht behalten getrennte Entwürfe und speichern ihren letzten Stand automatisch im Browser. Eine **Sicherung** unter **Meine Bibliotheken** bewahrt auch die geladenen Referenzformen und Vorschau-Materialien auf; der normale Minecraft-JSON-Export enthält bei Gebäuden nur die Referenzen auf diese Formen.
+## Karten, Knotengruppen und Versionen
+
+Die Bibliothek zeigt pro gespeicherter Identität einen Eintrag. Die Auswahl daneben bestimmt die genaue Version. **Als Karte öffnen** öffnet auch eine Knotengruppe als eigene Karte. **Als Referenz einfügen** setzt die gewählte Version als typisierten Knoten in die aktuelle Karte; eine Referenz auf dieselbe Karte ist gesperrt.
+
+**Löschen …** öffnet einen eigenen Dialog. Dort können eine Version oder der gesamte Eintrag gewählt werden. Verwendete Versionen zeigen ihre Abhängigkeiten und sind nicht löschbar; auch der gesamte Eintrag ist gesperrt, sobald eine seiner Versionen verwendet wird. Eigenständige eingebettete Kopien bleiben erhalten.
+
+Vor Browserwechsel oder größeren Umbauten eine **Sicherung** exportieren. Ein einzelner Graph-JSON-Export ersetzt keine vollständige Bibliothekssicherung.
+
+## Fläche im 2D-Raster
+
+**Fläche** bietet **Quadrat**, **Rechteck** und **Anklicken**. Quadrat verwendet einen Anzahl-Eingang für beide Seiten, Rechteck zwei für X und Z, Anklicken keinen. Bei ausgewählter Fläche zeigt die Vorschau ein X/Z-Raster: Zellen anklicken oder überstreichen, um sie zu setzen oder zu entfernen. Pfeiltasten bewegen die aktive Zelle, die Leertaste schaltet sie um. Vergrößern, Verkleinern, Einpassen und Verschieben betreffen nur die Rasteransicht.
+
+## Dynamische Segmente und Dächer
+
+Segmentquellen können einzelne Achsen dynamisch erhalten. Eine dynamische Quelle besitzt nur den Eingang für ihr Inneres. Segmentoperatoren übernehmen die dynamischen Richtungen; erst der verwendende Knoten bestimmt die benötigte Größe. Neue adaptive Dachknoten verwenden Quellen für Dachfläche, First, innere Ecke, äußere Ecke und Wandsegment. Nicht belegte Quellen verwenden die native Dachgeometrie. Ältere gespeicherte Dachknoten behalten ihre bisherige Anschlussbelegung.
+
+> **Zu den folgenden Fachbeschreibungen:** Einige Abschnitte verwenden noch die früheren Begriffe Formgraph und Gebäudegraph sowie ältere Menübezeichnungen. Heute werden beide in derselben Karte bearbeitet. Die aktuellen Dateiaktionen liegen unter **Bibliothek**; das Prüfmanifest bestimmt die unterstützten Schemata.
 
 ## Copycat auswählen: Grundformen und gespeicherte Formen
 
@@ -37,16 +51,11 @@ Im Formgraphen kann dieselbe Quelle zwischen Grundform und gespeicherter Form we
 
 ## Gespeicherte Formen im Gebäude verwenden
 
-1. Im **Formgraphen** die Form fertig verbinden, einen Namen eingeben und **Graph speichern** wählen. Dieser benannte Eintrag erscheint anschließend im Reiter **Gespeicherte Formen**.
-2. Zum **Gebäudegraphen** wechseln, einen **Copycat-Referenz**-Knoten einfügen und auswählen.
-3. Im Inspektor **Copycat auswählen** öffnen, unter **Gespeicherte Formen** den gewünschten persönlichen Eintrag markieren und die Vorschau prüfen. Mit **Auswahl übernehmen** werden Geometrie und Materialbelegung als feste Formversion in die Referenzbibliothek dieses Gebäudeentwurfs übernommen.
-4. Den Ausgang der Referenz mit einem Copycat-Operator oder einem Copycat-Eingang eines Segments verbinden. **Selektiert** zeigt das lokale Ergebnis bereits vor dem Anschluss an ein vollständiges Gebäude.
+1. Eine Karte mit Ausgabetyp **Copycat** verbinden, benennen und als Version speichern.
+2. Die Zielkarte öffnen und über **Bibliothek** die gespeicherte Form und ihre genaue Version auswählen.
+3. **Als Referenz einfügen** setzt einen Copycat-Ausgang in die Zielkarte. Diesen mit einem Copycat-Operator oder dem passenden Segment-Eingang verbinden. **Selektiert** zeigt das lokale Ergebnis.
 
-Eine vorhandene Formdatei lässt sich direkt im Referenzknoten mit **Formdatei laden** oder über **Copycat laden** in der Werkzeugleiste öffnen. Ist eine Copycat-Referenz ausgewählt, wird diese befüllt; andernfalls entsteht ein neuer Quellknoten. Das allgemeine **JSON öffnen** lädt dagegen einen vollständigen Entwurf.
-
-Spätere Änderungen oder das Löschen des gespeicherten Formgraphen verändern bereits geladene Referenzen nicht. Erneutes Laden übernimmt die gewählte Version ausdrücklich. Die übernommenen Materialbelegungen speichern Block-IDs; Vorschau-Blockzustände wie `axis=x` werden dabei nicht Teil des Gebäudeschemas. Ohne eigene Belegung bleiben die Materialrollen der Form maßgeblich.
-
-Für die Wiederaufnahme in einem anderen Browser die **Graphstudio-Sicherung** verwenden. Für den Minecraft-Import müssen die referenzierten Formen und Module unter den gespeicherten Versionsschlüsseln in der Spielbibliothek verfügbar sein; ein Gebäude-JSON ist kein vollständiges Bibliothekspaket.
+Eine Referenz behält ihre genaue Version; spätere Speicherstände ersetzen sie nicht automatisch. Verwendete Versionen sind im Löschdialog gesperrt. Für den Minecraft-Import müssen die benötigten Bibliotheksversionen im installierten Mod verfügbar sein.
 
 ## Alle sechs Operationen für Copycats und Segmente
 
@@ -63,7 +72,7 @@ Im veröffentlichten Gebäudegraphen stehen alle sechs Operationen für beide We
 
 Copycat-Operatoren bearbeiten die Geometrie innerhalb einer Blockzelle und liefern wieder Copycat-Werte. Segmentoperatoren bearbeiten ein vollständiges Bauteil und liefern wieder Segmentwerte. Beide Familien lassen sich jeweils weiter verbinden: etwa **Copycat-Referenz → Copycat rotieren → Copycat-Differenz → Wandsegment → Segment spiegeln**.
 
-Rotation verwendet die Weltachsen **X, Y oder Z** und **0°, 90°, 180° oder 270°**. Spiegelung verwendet eine mittige Ebene mit X, Y oder Z als Normale. Beim Segment wählt **Nur Blockpositionen spiegeln**, ob nur die Blockanordnung oder zusätzlich die Copycat-Geometrie in jeder Zelle gespiegelt wird; standardmäßig wird beides gespiegelt. Die diagonalen Spiegelebenen des nativen Editors sind im Browser nicht freigeschaltet.
+Rotation verwendet die Weltachsen **X, Y oder Z** und **0°, 90°, 180° oder 270°**. Spiegelung verwendet eine mittige Ebene mit X, Y oder Z als Normale. Beim Segment wählt **Nur Blockpositionen spiegeln**, ob nur die Blockanordnung oder zusätzlich die Copycat-Geometrie in jeder Zelle gespiegelt wird; standardmäßig wird beides gespiegelt. Die Spiegelebene wird im Inspektor über eine kleine Vorschau gewählt.
 
 Vereinigung, Schnitt und symmetrische Differenz erlauben **2–16 Eingänge**, die Differenz genau **A und B**. **A / B tauschen** kehrt die Abzugsrichtung um. Symmetrische Differenz verwendet ungerade Überdeckung: Zwei identische Eingänge verschwinden, drei identische Eingänge bleiben erhalten. Leere Zwischenergebnisse können weiterverarbeitet werden. **Separiert** erhält die Materialherkunft; **Gruppiert** verwendet die gewählte gemeinsame Gebäuderolle.
 
@@ -125,7 +134,7 @@ Beide Bereiche sind einzeln einklappbar. Ein offener Bereich übernimmt den frei
 
 ## Kompatibilität
 
-Unterstützt: **Formgraph-Schema 1–2**, **Gebäudegraph-Schema 1** und die ausdrücklich als Browserknoten markierten Typen. Zusätzliche Knoten, neuere Schemata, native exakte Geometriedaten und nicht unterstützte Einstellungen werden ausdrücklich abgewiesen. Die neuen Copycat- und Segment-Mengenoperationen benötigen auch im Spiel einen Mod-Build mit diesen IDs. Referenzbibliotheken und die Grenzen der Texturvorschau sind im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) erläutert.
+Unterstützt: **Formgraph-Schema 1–5**, **Gebäudegraph-Schema 1–8** und die ausdrücklich als Browserknoten markierten Typen. Nicht unterstützte Knotentypen, neuere Schemata und ungültige Einstellungen werden mit einer verständlichen Meldung abgewiesen. Neue Kartenfunktionen verwenden Gebäudegraph-Schema 8; ältere Dokumente bleiben mit ihrem unterstützten Schema lesbar. Die neuen Copycat- und Segment-Mengenoperationen benötigen auch im Spiel einen Mod-Build mit diesen IDs. Referenzbibliotheken und die Grenzen der Texturvorschau sind im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) erläutert.
 
 ## Materialien und eigene Bibliotheken
 
