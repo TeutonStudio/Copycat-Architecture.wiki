@@ -8,7 +8,7 @@ Der Browser verwendet den veröffentlichten Fachkerncommit `557689c3394747c5474e
 
 ## Neue Transformationen und Bedienung
 
-Die lokal geprüfte Erweiterung vom **20. November 2026** ergänzt den Wert **Transformation**, **Transformieren** in den Copycat- und Segment-Operatorfamilien, die sechs wählbaren Reihenfolgen mit **SRP** als Standard, ein responsives Spiegelachsenraster und variable Anschlusslisten für **Kommutativ & Assoziativ**. Die Minimap verwendet Kategoriefarben.
+Die lokal geprüfte Erweiterung vom **20. November 2026** ergänzt den Wert **Transformation**, **Transformieren** in den Copycat- und Segment-Operatorfamilien, die sechs wählbaren Reihenfolgen mit **SRP** als Standard und variable Anschlusslisten für **Kommutativ & Assoziativ**. Die Minimap verwendet Kategoriefarben.
 
 Die [Anleitung mit Bildern und Beispielgraph](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Transformationen) beschreibt Bedienung und Grenzen. Der oben genannte öffentliche Fachkern enthält den neuen Transformation-Wert noch nicht; die Erweiterung benötigt Formgraph-Schema 7 beziehungsweise Gebäudegraph-Schema 10.
 
@@ -30,7 +30,27 @@ Vor Browserwechsel oder größeren Umbauten eine **Sicherung** exportieren. Ein 
 
 ## Fläche im 2D-Raster
 
-**Fläche** bietet **Quadrat**, **Rechteck** und **Anklicken**. Quadrat verwendet einen Anzahl-Eingang für beide Seiten, Rechteck zwei für X und Z, Anklicken keinen. Bei ausgewählter Fläche zeigt die Vorschau ein X/Z-Raster: Zellen anklicken oder überstreichen, um sie zu setzen oder zu entfernen. Pfeiltasten bewegen die aktive Zelle, die Leertaste schaltet sie um. Vergrößern, Verkleinern, Einpassen und Verschieben betreffen nur die Rasteransicht.
+**Fläche** bietet die parametrischen Flächenformen **Quadrat** und **Rechteck** sowie das freie Raster **Anklicken**. Quadrat verwendet einen Anzahl-Eingang für beide Seiten, Rechteck zwei für X und Z, das freie Raster keinen.
+
+**Öffentliche Aktualisierung vom 20. November 2026:** Unter **Bedienung → Zeichenwerkzeug** stehen **Malen**, **Rechteck ziehen** und **Quadrat ziehen** zur Auswahl. Die Wahl eines Werkzeugs übernimmt eine bisher über Anzahlen definierte Fläche ins freie Raster und erhält die belegten Zellen.
+
+| Werkzeug | Bedienung |
+| --- | --- |
+| **Malen** | Zellen anklicken oder übermalen. Auf einer belegten Zelle beginnen, um einen Bereich zu löschen. |
+| **Rechteck ziehen** | Linke Maustaste halten und die gegenüberliegende Ecke ziehen; beim Loslassen die Vorschau übernehmen. |
+| **Quadrat ziehen** | Wie beim Rechteck; beide Seiten bleiben gleich lang. |
+
+**Alt** entfernt den gezogenen Bereich. **Escape** verwirft den aktuellen Strich. Ein kompletter Ziehvorgang ist ein einzelner Rückgängig-Schritt; **Strg+Z** funktioniert auch bei fokussiertem Raster. Die Vorschau hinterlässt beim Verkleinern eines Rechtecks keine Spur. Höchstens 16384 Zellen und X/Z von −128 bis 127 sind zulässig.
+
+Pfeiltasten bewegen die aktive Zelle, die Leertaste schaltet sie um. Die mittlere Maustaste verschiebt das Raster. Vergrößern, Verkleinern und Einpassen betreffen die Ansicht. 1 Zelle entspricht 1 Block.
+
+![Quadrat ziehen im Flächenraster](https://raw.githubusercontent.com/wiki/TeutonStudio/Copycat-Architecture/images/graphstudio-area-tools.jpg)
+
+## Spiegelachsenraster
+
+Die öffentliche Aktualisierung vom 20. November verwendet für Spiegelungen ein Raster nach verfügbarer Inspektorbreite. Die Ebenenauswahl belegt die ganze Zeilenbreite; Reihenfolge- und Entfernenknöpfe liegen darunter. Die Kacheln zeigen Würfelvorschau, Achsenbezeichnung und aktive Auswahl. Pfeiltasten folgen dem Raster, Home/End wählen die erste beziehungsweise letzte Ebene. Auch die Spiegeloperation einer Operatorfamilie verwendet diese Auswahl.
+
+[Prüfbericht mit Bildern](https://github.com/TeutonStudio/.github/blob/main/graphstudio/reports/mirror-grid-area-tools-2026-11-20.md) · [Pages-Deployment](https://github.com/TeutonStudio/.github/actions/runs/44762622329)
 
 ## Dynamische Segmente und Dächer
 

@@ -2,6 +2,8 @@
 
 **Dokumentationsstand: 20. November 2026.** Dieses Kapitel beschreibt die lokal geprüfte Erweiterung des Organisations-Graphstudios. Der öffentliche Browser verwendet laut [Prüfmanifest](https://teutonstudio.github.io/.github/studio.json) am 20. November 2026 den Fachkern `557689c3394747c5474eb492df7da918c687d212`: Formgraph-Schema bis 6, Gebäudegraph-Schema bis 9. Er enthält den neuen Wert **Transformation** noch nicht. Die folgenden Neuerungen benötigen den erweiterten Fachkern. [Veröffentlichungsstand und Kompatibilität](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Entwicklungsstand)
 
+**Öffentlich verfügbar seit 20. November 2026:** Das responsive Spiegelachsenraster und die [Flächenwerkzeuge Malen, Rechteck ziehen und Quadrat ziehen](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio#fläche-im-2d-raster) sind im öffentlichen Editor veröffentlicht. Der Transformation-Wert und seine sechs Reihenfolgen bleiben der hier beschriebene lokale Entwicklungsstand.
+
 ## Ein Wert, zwei Operatorfamilien
 
 **Transformation** bündelt Spiegelung, Rotation und Position in einem gemeinsamen Wert. Verbinde seinen Ausgang mit der Operation **Transformieren** in der Familie **Copycat-Operator** oder **Segment-Operator**.

@@ -6,6 +6,10 @@ Der aktuelle Browser bietet einen gemeinsamen Graphen mit typisiertem Ergebnis, 
 
 [PR #3 und Veröffentlichung](https://github.com/TeutonStudio/.github/pull/3) · [Prüfbericht mit Grenzen](https://github.com/TeutonStudio/.github/blob/main/graphstudio/reports/graph-cards-area-2026-11-15.md). Der geprüfte Austausch umfasst 23 JVM–Browser–JVM-Fälle; die Browserprüfungen sind laut öffentlichem Manifest erfolgreich. Ein neues Modrelease oder eine vollständige Minecraft-Clientabnahme ist damit nicht verbunden.
 
+## Öffentliche Oberflächenaktualisierung vom 20. November 2026
+
+Das Spiegelachsenraster passt sich der Inspektorbreite an. Der Fläche-Knoten bietet unter **Bedienung** die Zeichenwerkzeuge **Malen**, **Rechteck ziehen** und **Quadrat ziehen**, einschließlich Ziehvorschau und Rückgängig. Diese Oberflächenänderungen verwenden weiterhin den oben genannten Fachkern und dessen Dateiformate. [Bedienung](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio#fläche-im-2d-raster) · [Prüfbericht](https://github.com/TeutonStudio/.github/blob/main/graphstudio/reports/mirror-grid-area-tools-2026-11-20.md)
+
 ## Lokal geprüfte Erweiterung vom 20. November 2026
 
 **Transformation** bündelt Spiegelung, Rotation und Position. **Transformieren** wird in der passenden Copycat- oder Segment-Operatorfamilie gewählt. Im Inspektor sind SRP, SPR, RSP, RPS, PRS und PSR verfügbar; SRP ist Standard. Anschlüsse folgen der Auswahl mit ihren Verbindungen. Spiegelachsen werden in einem breitenabhängigen Raster gewählt. Die einzige Eigenschaft **Kommutativ & Assoziativ** steuert die variable Anschlussliste; die Minimap verwendet Kategoriefarben.
