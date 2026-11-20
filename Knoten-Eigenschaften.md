@@ -1,5 +1,7 @@
 # Gemeinsame und verschachtelte Inspektoreigenschaften
 
+> **Ergänzung vom 20. November 2026:** [Transformation-Wert, Transformieren in den Operatorfamilien, SRP-Reihenfolgen und Spiegelachsenraster](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Transformationen) sind als lokal geprüfter Entwicklungsstand dokumentiert. Die folgenden älteren Typ- und Verfügbarkeitstabellen bleiben historisch eingeordnet; der öffentliche Fachkern enthält den neuen Transformation-Wert noch nicht.
+
 > **Neues Organisations-Graphstudio · 15. November 2026:** [Formgraph öffnen](https://teutonstudio.github.io/.github/copycat/?editor=form) · [Gebäudegraph öffnen](https://teutonstudio.github.io/.github/copycat/?graph=building) · [Startseite](https://teutonstudio.github.io/.github/). Die neue Arbeitsfläche mit Versionsbibliothek, Transformationen und JSON-Editor ist veröffentlicht und geprüft. [Prüfstand und Bedienung](https://github.com/TeutonStudio/.github/tree/main/graphstudio). Ein neues Modrelease wurde dabei nicht erstellt.
 
 > Dokumentationsgrundlage: **8. November 2026**, Veröffentlichungsstatus geprüft am **9. November 2026**. Beschreibt den veröffentlichten erweiterten Knotenvertrag; die mit PR #8 veröffentlichten Copycat-Werttypen sind darin enthalten. Die im Browser **Graphstudio 0.4** verfügbaren Knoten und Felder sind in der [Knotenreferenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knotenreferenz) und im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) ausgewiesen.

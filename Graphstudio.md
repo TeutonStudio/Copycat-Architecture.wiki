@@ -2,9 +2,15 @@
 
 [**Graph öffnen**](https://teutonstudio.github.io/.github/copycat/?editor=graph) · [Startseite](https://teutonstudio.github.io/.github/) · [Öffentliches Prüfmanifest](https://teutonstudio.github.io/.github/studio.json)
 
-**Veröffentlicht am 15. November 2026:** Ein gemeinsamer Graph erlaubt alle Knoten. Am **Ergebnis** wird der Ausgabetyp der Karte gewählt, zum Beispiel Copycat, Anzahl, Position, Fläche, Segment, Dach, Gebäude oder Garten. Frühere Form- und Gebäudeadressen öffnen ebenfalls diese Arbeitsfläche. [Prüfbericht und Grenzen](https://github.com/TeutonStudio/.github/blob/main/graphstudio/reports/graph-cards-area-2026-11-15.md) · [Quellenstand und Bedienung](https://github.com/TeutonStudio/.github/tree/main/graphstudio).
+**Veröffentlichter Browserstand · geprüft am 20. November 2026:** Ein gemeinsamer Graph erlaubt alle Knoten. Am **Ergebnis** wird der Ausgabetyp der Karte gewählt, zum Beispiel Copycat, Anzahl, Position, Fläche, Segment, Dach, Gebäude oder Garten. Frühere Form- und Gebäudeadressen öffnen ebenfalls diese Arbeitsfläche. [Prüfbericht und Grenzen](https://github.com/TeutonStudio/.github/blob/main/graphstudio/reports/graph-cards-area-2026-11-15.md) · [Quellenstand und Bedienung](https://github.com/TeutonStudio/.github/tree/main/graphstudio).
 
-Der Browser verwendet den veröffentlichten Fachkerncommit `629531f65a272476c42ad696405f75ebf06e1e84` auf Basis 0.6.4. Ein neues Modrelease wurde dabei nicht erstellt; für den Austausch gilt der tatsächlich installierte Modstand. Das Prüfmanifest weist den genauen Quellenstand, Adapterfingerabdruck und die Austauschprüfungen aus.
+Der Browser verwendet den veröffentlichten Fachkerncommit `557689c3394747c5474eb492df7da918c687d212` auf Basis 0.6.4. Ein neues Modrelease wurde dabei nicht erstellt; für den Austausch gilt der tatsächlich installierte Modstand. Das Prüfmanifest weist den genauen Quellenstand, Adapterfingerabdruck und die Austauschprüfungen aus.
+
+## Neue Transformationen und Bedienung
+
+Die lokal geprüfte Erweiterung vom **20. November 2026** ergänzt den Wert **Transformation**, **Transformieren** in den Copycat- und Segment-Operatorfamilien, die sechs wählbaren Reihenfolgen mit **SRP** als Standard, ein responsives Spiegelachsenraster und variable Anschlusslisten für **Kommutativ & Assoziativ**. Die Minimap verwendet Kategoriefarben.
+
+Die [Anleitung mit Bildern und Beispielgraph](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Transformationen) beschreibt Bedienung und Grenzen. Der oben genannte öffentliche Fachkern enthält den neuen Transformation-Wert noch nicht; die Erweiterung benötigt Formgraph-Schema 7 beziehungsweise Gebäudegraph-Schema 10.
 
 ## Einen Entwurf bearbeiten
 
@@ -134,7 +140,7 @@ Beide Bereiche sind einzeln einklappbar. Ein offener Bereich übernimmt den frei
 
 ## Kompatibilität
 
-Unterstützt: **Formgraph-Schema 1–5**, **Gebäudegraph-Schema 1–8** und die ausdrücklich als Browserknoten markierten Typen. Nicht unterstützte Knotentypen, neuere Schemata und ungültige Einstellungen werden mit einer verständlichen Meldung abgewiesen. Neue Kartenfunktionen verwenden Gebäudegraph-Schema 8; ältere Dokumente bleiben mit ihrem unterstützten Schema lesbar. Die neuen Copycat- und Segment-Mengenoperationen benötigen auch im Spiel einen Mod-Build mit diesen IDs. Referenzbibliotheken und die Grenzen der Texturvorschau sind im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) erläutert.
+Unterstützt: **Formgraph-Schema 1–6**, **Gebäudegraph-Schema 1–9** und die ausdrücklich als Browserknoten markierten Typen. Nicht unterstützte Knotentypen, neuere Schemata und ungültige Einstellungen werden mit einer verständlichen Meldung abgewiesen. Neue Kartenfunktionen verwenden Gebäudegraph-Schema 8; ältere Dokumente bleiben mit ihrem unterstützten Schema lesbar. Die neuen Copycat- und Segment-Mengenoperationen benötigen auch im Spiel einen Mod-Build mit diesen IDs. Referenzbibliotheken und die Grenzen der Texturvorschau sind im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) erläutert.
 
 ## Materialien und eigene Bibliotheken
 

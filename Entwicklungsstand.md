@@ -1,10 +1,18 @@
 # Entwicklungsstand und Kompatibilität
 
-**Aktuelles Organisations-Graphstudio · 15. November 2026:** [Graph öffnen](https://teutonstudio.github.io/.github/copycat/?editor=graph) · [Bedienung](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio) · [Prüfmanifest](https://teutonstudio.github.io/.github/studio.json).
+**Aktuelles Organisations-Graphstudio · geprüft am 20. November 2026:** [Graph öffnen](https://teutonstudio.github.io/.github/copycat/?editor=graph) · [Bedienung](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio) · [Prüfmanifest](https://teutonstudio.github.io/.github/studio.json).
 
-Der aktuelle Browser bietet einen gemeinsamen Graphen mit typisiertem Ergebnis, Flächenraster, dynamischen Segmenten und adaptiven Dachquellen. Bibliothekseinträge bündeln genaue unveränderliche Versionen; verwendete Versionen sind beim Löschen gesperrt. Knotengruppen öffnen als eigene Karten. Fachkern: [`629531f`](https://github.com/TeutonStudio/Copycat-Architecture/commit/629531f65a272476c42ad696405f75ebf06e1e84) auf Basis 0.6.4; Formgraph-Schema 1–5 und Gebäudegraph-Schema 1–8. Ältere Leser benötigen für neue Funktionen einen passenden Fachkernstand.
+Der aktuelle Browser bietet einen gemeinsamen Graphen mit typisiertem Ergebnis, Flächenraster, dynamischen Segmenten und adaptiven Dachquellen. Bibliothekseinträge bündeln genaue unveränderliche Versionen; verwendete Versionen sind beim Löschen gesperrt. Knotengruppen öffnen als eigene Karten. Fachkern: [`557689c`](https://github.com/TeutonStudio/Copycat-Architecture/commit/557689c3394747c5474eb492df7da918c687d212) auf Basis 0.6.4; Formgraph-Schema 1–6 und Gebäudegraph-Schema 1–9. Ältere Leser benötigen für neue Funktionen einen passenden Fachkernstand.
 
-[PR #3 und Veröffentlichung](https://github.com/TeutonStudio/.github/pull/3) · [Prüfbericht mit Grenzen](https://github.com/TeutonStudio/.github/blob/main/graphstudio/reports/graph-cards-area-2026-11-15.md). Der geprüfte Austausch umfasst 23 JVM–Browser–JVM-Fälle; die Browserprüfung enthält 203 Tests. Ein neues Modrelease oder eine vollständige Minecraft-Clientabnahme ist damit nicht verbunden.
+[PR #3 und Veröffentlichung](https://github.com/TeutonStudio/.github/pull/3) · [Prüfbericht mit Grenzen](https://github.com/TeutonStudio/.github/blob/main/graphstudio/reports/graph-cards-area-2026-11-15.md). Der geprüfte Austausch umfasst 23 JVM–Browser–JVM-Fälle; die Browserprüfungen sind laut öffentlichem Manifest erfolgreich. Ein neues Modrelease oder eine vollständige Minecraft-Clientabnahme ist damit nicht verbunden.
+
+## Lokal geprüfte Erweiterung vom 20. November 2026
+
+**Transformation** bündelt Spiegelung, Rotation und Position. **Transformieren** wird in der passenden Copycat- oder Segment-Operatorfamilie gewählt. Im Inspektor sind SRP, SPR, RSP, RPS, PRS und PSR verfügbar; SRP ist Standard. Anschlüsse folgen der Auswahl mit ihren Verbindungen. Spiegelachsen werden in einem breitenabhängigen Raster gewählt. Die einzige Eigenschaft **Kommutativ & Assoziativ** steuert die variable Anschlussliste; die Minimap verwendet Kategoriefarben.
+
+Diese Erweiterung ist lokal implementiert und geprüft. Das öffentliche Manifest vom 20. November führt den neuen Wert noch nicht. Für ihn und die beiden Transformieren-Operationen sind Formgraph-Schema **7** beziehungsweise Gebäudegraph-Schema **10** erforderlich. [Bedienung, Bilder und Beispielgraph](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Transformationen)
+
+## Frühere Bestandsaufnahme
 
 Die nachfolgende Bestandsaufnahme vom 9. November dokumentiert den früheren Stand. Für den aktuellen Browsereditor gelten die oben verlinkte Organisationsadresse und deren Prüfmanifest.
 

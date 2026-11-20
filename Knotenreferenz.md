@@ -1,5 +1,7 @@
 # Knotenreferenz
 
+> **Ergänzung vom 20. November 2026:** [Transformation-Wert, Transformieren in den Operatorfamilien, SRP-Reihenfolgen und Spiegelachsenraster](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Transformationen) sind als lokal geprüfter Entwicklungsstand dokumentiert. Die folgenden älteren Typ- und Verfügbarkeitstabellen bleiben historisch eingeordnet; der öffentliche Fachkern enthält den neuen Transformation-Wert noch nicht.
+
 > **Neues Organisations-Graphstudio · 15. November 2026:** [Formgraph öffnen](https://teutonstudio.github.io/.github/copycat/?editor=form) · [Gebäudegraph öffnen](https://teutonstudio.github.io/.github/copycat/?graph=building) · [Startseite](https://teutonstudio.github.io/.github/). Die neue Arbeitsfläche mit Versionsbibliothek, Transformationen und JSON-Editor ist veröffentlicht und geprüft. [Prüfstand und Bedienung](https://github.com/TeutonStudio/.github/tree/main/graphstudio). Ein neues Modrelease wurde dabei nicht erstellt.
 
 > Dokumentationsgrundlage: **8. November 2026**, Veröffentlichungsstatus geprüft am **9. November 2026**. Diese Referenz beschreibt den veröffentlichten erweiterten Knotenvertrag und **Graphstudio 0.4**. Neue boolesche Gebäudeknoten sind im Modrelease **0.6.0** noch nicht enthalten. [Entwicklungsstand und Kompatibilität](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand)
