@@ -1,8 +1,6 @@
 # Transformationen und Operatorfamilien
 
-**Dokumentationsstand: 20. November 2026.** Dieses Kapitel beschreibt die lokal geprüfte Erweiterung des Organisations-Graphstudios. Der öffentliche Browser verwendet laut [Prüfmanifest](https://teutonstudio.github.io/.github/studio.json) am 20. November 2026 den Fachkern `557689c3394747c5474eb492df7da918c687d212`: Formgraph-Schema bis 6, Gebäudegraph-Schema bis 9. Er enthält den neuen Wert **Transformation** noch nicht. Die folgenden Neuerungen benötigen den erweiterten Fachkern. [Veröffentlichungsstand und Kompatibilität](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Entwicklungsstand)
-
-**Öffentlich verfügbar seit 20. November 2026:** Das responsive Spiegelachsenraster und die [Flächenwerkzeuge Malen, Rechteck ziehen und Quadrat ziehen](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio#fläche-im-2d-raster) sind im öffentlichen Editor veröffentlicht. Der Transformation-Wert und seine sechs Reihenfolgen bleiben der hier beschriebene lokale Entwicklungsstand.
+Stand: **22. November 2026**, öffentlich verfügbar mit **0.6.5**. Der gemeinsame Fachkern unterstützt die Transformation-Werte und die folgenden Operatoren. [Veröffentlichungsstand](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Entwicklungsstand) · [Graph öffnen](https://teutonstudio.github.io/.github/copycat/?editor=graph)
 
 ## Ein Wert, zwei Operatorfamilien
 
@@ -10,19 +8,19 @@
 
 | Auswahl | Eingänge | Ergebnis |
 | --- | --- | --- |
-| **Transformation** | Spiegelung, Rotation und Position; Reihenfolge nach Auswahl im Inspektor | Typisierter Transformation-Wert |
+| **Transformation** | Spiegelung, Rotation und Position; Reihenfolge direkt im Knoten | Typisierter Transformation-Wert |
 | **Copycat-Operator → Transformieren** | Copycat und Transformation | Transformierter Copycat |
 | **Segment-Operator → Transformieren** | Segment und Transformation | Transformiertes Segment |
 
-Im Knotenwähler gibt es eine Vorschaukarte je Operatorfamilie. **Transformieren** wird dort im Operationsdropdown gewählt; dafür gibt es keine zusätzlichen eigenen Auswahlkarten. Auch am eingefügten Operator und im Inspektor lässt sich die Operation wechseln. Passende Geometrie- und Parameterverbindungen bleiben dabei erhalten. Die gespeicherten nativen Operationskennungen bleiben lesbar.
+Im Knotenwähler gibt es eine Vorschaukarte je Operatorfamilie. **Transformieren** wird dort im Operationsdropdown gewählt; dafür gibt es keine zusätzlichen eigenen Auswahlkarten. Auch direkt am eingefügten Operator lässt sich die Operation wechseln. Passende Geometrie- und Parameterverbindungen bleiben dabei erhalten. Die gespeicherten nativen Operationskennungen bleiben lesbar.
 
 Ein Transformation-Wert ist ein strukturierter Wert, kein gewöhnlicher X/Y/Z-Vektor. **Position** bleibt der Vektor für den Versatz. Ein nicht verbundener Transformation-Eingang am Operator reicht seine Geometrie unverändert weiter.
 
 ![Transformieren in beiden Operatorfamilien](https://raw.githubusercontent.com/wiki/TeutonStudio/Copycat-Architecture/images/graphstudio-transform-operator-families.jpg)
 
-## Reihenfolge im Inspektor
+## Reihenfolge direkt im Knoten
 
-Am Wertknoten **Transformation** wählt das Dropdown **Reihenfolge** die Ausführung von links nach rechts. **SRP** ist der Standard. S steht für Spiegeln, R für Rotieren und P für Positionieren; englisch entspricht S dem M in Mirror.
+Direkt auf der Karte des Wertknotens **Transformation** und in dessen Knotenwählervorschau wählt das Dropdown **Reihenfolge** die Ausführung von links nach rechts. **SRP** ist der Standard. S steht für Spiegeln, R für Rotieren und P für Positionieren; englisch entspricht S dem M in Mirror.
 
 | Auswahl | Ausführung |
 | --- | --- |
@@ -39,7 +37,9 @@ Die Reihenfolge beeinflusst das Ergebnis. Beispielsweise wirkt ein Versatz vor e
 
 Jeder offene Bestandteil verwendet seine lokale Einstellung am Transformation-Knoten. Ein verbundener Wert ersetzt diese Einstellung; die zugehörigen lokalen Felder sind dann deaktiviert. Ohne aktive Spiegelung, mit 0° und Position `(0, 0, 0)` entsteht die **Identität**. Alte Transformation-Werte ohne gespeicherte Reihenfolge verwenden ebenfalls SRP. Bereits gespeicherte explizite Schrittlisten behalten ihre eigene Reihenfolge.
 
-![PRS im Inspektor und entsprechend angeordnete Anschlüsse](https://raw.githubusercontent.com/wiki/TeutonStudio/Copycat-Architecture/images/graphstudio-transform-order.jpg)
+Das folgende Bild zeigt die frühere Inspektoranordnung; in 0.6.5 befindet sich die Reihenfolgeauswahl direkt auf der Knotenkarte.
+
+![Frühere PRS-Einstellungen und entsprechend angeordnete Anschlüsse](https://raw.githubusercontent.com/wiki/TeutonStudio/Copycat-Architecture/images/graphstudio-transform-order.jpg)
 
 ## Spiegelachsen als Raster auswählen
 
@@ -65,9 +65,9 @@ Normale Minecraft-Blöcke, explizite Luft und Segmente mit semantischen Öffnung
 
 ## Kommutativ & Assoziativ und variable Anschlüsse
 
-**Kommutativ & Assoziativ** ist eine einzige Eigenschaft der Operation. Sie kennzeichnet, dass die Eingangsanzahl im erlaubten Bereich variabel und die Reihenfolge für die Berechnung unerheblich ist. Nur solche Operationen erhalten im Inspektor die umsortierbare Anschlussliste. Die Eigenschaft wird durch die Operation bestimmt und ist kein frei umschaltbarer Schalter je Instanz.
+**Kommutativ & Assoziativ** ist eine Eigenschaft der Operation und kein frei umschaltbarer Schalter. Die zulässige Eingangsanzahl folgt dem Fachkatalog. Auch gerichtete Operationen können umsortierbare gleichartige Eingänge anbieten; bei einer Differenz verändert A/B-Tauschen das Ergebnis.
 
-Die Liste bietet **+**, **↑**, **↓** und **×**. Ihre Zeilen benötigen keine zusätzlichen Einzelüberschriften oder Rahmen. Beim Umsortieren folgen Leitungen, Eingangszuordnungen, Materialzuordnungen, Segmentversätze und benannte Gruppenanschlüsse dem jeweiligen Eingang. Instanzen einer gemeinsamen Gruppendefinition behalten ihre eigenen externen Quellen. Materialprioritäten können weiterhin von der Eingangsreihenfolge abhängen.
+Die **Eingangsanzahl** steht direkt im Knoten und im Knotenwähler. Zum Umsortieren den rechtsbündigen runden Griff einer Eingangszeile ziehen oder mit **↑/↓** verschieben. Das ersetzt die frühere Inspektorliste. Leitungen, Materialzuordnungen, Segmentversätze und benannte Gruppenanschlüsse folgen dem Eingang. Instanzen einer gemeinsamen Gruppendefinition behalten ihre eigenen externen Quellen. Materialprioritäten können weiterhin von der Eingangsreihenfolge abhängen.
 
 Für Copycat-Vereinigung und Copycat-Schnitt sind **0–16 Eingänge** möglich:
 
@@ -86,10 +86,10 @@ Die Minimap färbt Knoten nach ihrer Kategorie: Quellen und Referenzen, Copycats
 
 ## Speichern, Austausch und Prüfung
 
-Reihenfolge und Verbindungen bleiben beim Speichern, Duplizieren und in gespeicherten oder referenzierten Knotengruppen erhalten. Der Transformation-Wert und die beiden Transformieren-Operationen benötigen **Formgraph-Schema 7** beziehungsweise **Gebäudegraph-Schema 10**. Die äußeren Dokumentformate bleiben unverändert. Der öffentliche Fachkern aus dem oben genannten Prüfmanifest kann diese neuen Graphen noch nicht lesen.
+Reihenfolge und Verbindungen bleiben beim Speichern, Duplizieren und in gespeicherten oder referenzierten Knotengruppen erhalten. Der Transformation-Wert und die beiden Transformieren-Operationen benötigen **Formgraph-Schema 7** beziehungsweise **Gebäudegraph-Schema 10**. Die äußeren Dokumentformate bleiben unverändert. Der öffentliche Fachkern 0.6.5 unterstützt diese Schemata und zusätzlich die neueren gemeinsamen Karten bis Gebäudegraphschema 14.
 
-Ein [Beispielgraph mit gemeinsamem Transformation-Wert](https://raw.githubusercontent.com/wiki/TeutonStudio/Copycat-Architecture/examples/graphstudio-srp-transformations.json) verbindet beide Operatorfamilien und verwendet SRP. Er benötigt den erweiterten Fachkern.
+Ein [Beispielgraph mit gemeinsamem Transformation-Wert](https://raw.githubusercontent.com/wiki/TeutonStudio/Copycat-Architecture/examples/graphstudio-srp-transformations.json) verbindet beide Operatorfamilien und verwendet SRP. Er kann mit dem Fachkern 0.6.5 gelesen werden.
 
-Eine [Momentaufnahme des öffentlichen Prüfmanifests vom 20. November](https://raw.githubusercontent.com/wiki/TeutonStudio/Copycat-Architecture/reference/studio-2026-11-20.json) hält den oben genannten öffentlichen Quellenstand und seine unterstützten Knotentypen fest.
+Eine historische [Momentaufnahme des öffentlichen Prüfmanifests vom 20. November](https://raw.githubusercontent.com/wiki/TeutonStudio/Copycat-Architecture/reference/studio-2026-11-20.json) hält den früheren Quellenstand fest. Für den aktuellen Stand gilt die [Momentaufnahme vom 22. November](https://raw.githubusercontent.com/wiki/TeutonStudio/Copycat-Architecture/reference/studio-2026-11-22.json).
 
-Lokal geprüft wurden alle sechs Reihenfolgen gegen entsprechende Ketten einzelner Operatoren, der Erhalt typisierter Verbindungen, Speichern und erneutes Lesen, Knotengruppen, Segmentpositionen über Blockgrenzen, Operationswechsel sowie Maus- und Tastaturauswahl bei verschiedenen Rasterbreiten. Der Browserbuild und die JVM-/Browser-Austauschprüfungen waren erfolgreich. Das ist kein Nachweis eines neuen Modreleases.
+Lokal geprüft wurden alle sechs Reihenfolgen gegen entsprechende Ketten einzelner Operatoren, der Erhalt typisierter Verbindungen, Speichern und erneutes Lesen, Knotengruppen, Segmentpositionen über Blockgrenzen, Operationswechsel sowie Maus- und Tastaturauswahl bei verschiedenen Rasterbreiten. Der Browserbuild und die JVM-/Browser-Austauschprüfungen waren erfolgreich. Der gemeinsame Stand ist als [v0.6.5](https://github.com/TeutonStudio/Copycat-Architecture/releases/tag/v0.6.5) veröffentlicht. Die Prüfungen ersetzen keine vollständige Minecraft-Clientabnahme.

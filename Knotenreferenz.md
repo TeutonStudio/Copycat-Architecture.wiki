@@ -1,95 +1,152 @@
 # Knotenreferenz
 
-> **Ergänzung vom 20. November 2026:** [Transformation-Wert, Transformieren in den Operatorfamilien, SRP-Reihenfolgen und Spiegelachsenraster](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Transformationen) sind als lokal geprüfter Entwicklungsstand dokumentiert. Die folgenden älteren Typ- und Verfügbarkeitstabellen bleiben historisch eingeordnet; der öffentliche Fachkern enthält den neuen Transformation-Wert noch nicht.
+Stand: **22. November 2026**, Fachkern und Browser **0.6.5**. Der öffentliche Katalog enthält **44 Form- und 78 Gebäudekennungen**. Der Knotenwähler bietet dafür fachliche Familien und konfigurierbare Vorschaukarten; die Zahl nativer Kennungen ist deshalb nicht die Zahl sichtbarer Auswahlkarten.
 
-> **Neues Organisations-Graphstudio · 15. November 2026:** [Formgraph öffnen](https://teutonstudio.github.io/.github/copycat/?editor=form) · [Gebäudegraph öffnen](https://teutonstudio.github.io/.github/copycat/?graph=building) · [Startseite](https://teutonstudio.github.io/.github/). Die neue Arbeitsfläche mit Versionsbibliothek, Transformationen und JSON-Editor ist veröffentlicht und geprüft. [Prüfstand und Bedienung](https://github.com/TeutonStudio/.github/tree/main/graphstudio). Ein neues Modrelease wurde dabei nicht erstellt.
+[Graph öffnen](https://teutonstudio.github.io/.github/copycat/?editor=graph) · [Veröffentlichungsstand](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Entwicklungsstand) · [Katalogsnapshot](https://raw.githubusercontent.com/wiki/TeutonStudio/Copycat-Architecture/reference/graph-models-0.6.5.json)
 
-> Dokumentationsgrundlage: **8. November 2026**, Veröffentlichungsstatus geprüft am **9. November 2026**. Diese Referenz beschreibt den veröffentlichten erweiterten Knotenvertrag und **Graphstudio 0.4**. Neue boolesche Gebäudeknoten sind im Modrelease **0.6.0** noch nicht enthalten. [Entwicklungsstand und Kompatibilität](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand)
+- [Ergebnisse, Gruppeneingänge und Referenzen](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Ergebnisse-und-Gruppen)
+- [Ganzzahl, Anzahl, Bedingungen und Dächer](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Zahlen-und-Daecher)
+- [Transformationen und Anschlussreihenfolge](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Transformationen)
+- [Einheiten und Richtungen](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Einheiten-und-Ausrichtung)
 
-Diese Referenz beschreibt **Anschlüsse**, **Ausgangstypen**, **Inspektoreigenschaften**, **Einheiten** und **Verfügbarkeit**. Sie ist nach Form- und Gebäudegraph getrennt, weil gleichnamige Rotations- oder Spiegelknoten unterschiedliche Porttypen besitzen.
+## Fachliche Bedienung
 
-| Nachschlagen | Inhalt |
-| --- | --- |
-| [Formgraph](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Formgraph) | 10 aktuelle Typen: Quellen, vier Mengenoperationen, Rotation, Spiegelung und Ergebnis |
-| [Gebäudegraph](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph) | 32 Typen im veröffentlichten Fachkern, davon 21 im Live-Browser: Flächen, Copycats, Segmente, Räume, Stockwerke, Dächer, Schächte und Außenanlagen |
-| [Gemeinsame und verschachtelte Eigenschaften](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Eigenschaften) | Raum-/Dachkonfigurationen, Segmentmetadaten, Platzierungen und semantische Referenzen |
-| [Boolesche Segmentoperatoren](https://github.com/TeutonStudio/copycat-architect/wiki/Geplante-Segmentoperatoren) | Vier implementierte boolesche Segmentknoten mit Vertrag und Grenzen |
-| [Einheiten und Ausrichtung](https://github.com/TeutonStudio/copycat-architect/wiki/Einheiten-und-Ausrichtung) | hB, Weltachsen, Himmelsrichtungen, Montage und gespeicherte Werte |
-| [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) | Modrelease, gemeinsamer Quellstand, Browser und Dateiformate |
+Operation, Transformationsreihenfolge, Dachmodus, Flächenmodus, Eingangsanzahl und Ergebnistyp stehen direkt auf der Knotenkarte, auch im Knotenwähler. Der Inspektor enthält weitere Parameter. Rechtsbündige runde Griffe ordnen variable Eingänge mit ihren Verbindungen um.
 
-## Formknoten
-
-| Knoten | ID | Ausgang | Graphstudio 0.4 live |
-| --- | --- | --- | --- |
-| [Standard-Copycat](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Formgraph#input) | `INPUT` | `shape` | Älterer Aufbau vorhanden |
-| [Vereinigung](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Formgraph#union) | `UNION` | `shape` | Älterer Aufbau vorhanden |
-| [Schnitt](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Formgraph#intersection) | `INTERSECTION` | `shape` | Älterer Aufbau vorhanden |
-| [Differenz A − B](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Formgraph#difference) | `DIFFERENCE` | `shape` | Älterer Aufbau vorhanden |
-| [Symmetrische Differenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Formgraph#symmetric_difference) | `SYMMETRIC_DIFFERENCE` | `shape` | Älterer Aufbau vorhanden |
-| [Copycat rotieren](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Formgraph#rotate) | `ROTATE` | `shape` | Älterer Aufbau vorhanden |
-| [Rotation](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Formgraph#rotation) | `ROTATION` | `rotation` | Älterer Aufbau vorhanden |
-| [Ergebnis-Copycat](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Formgraph#output) | `OUTPUT` | Ergebnis | Älterer Aufbau vorhanden |
-| [Copycat spiegeln](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Formgraph#mirror) | `MIRROR` | `shape` | Vorhanden |
-| [Gespeicherter Copycat](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Formgraph#saved) | `SAVED` | `shape` | Vorhanden |
+Neue Ergebnisknoten erzeugen direkt. Gruppeneingänge definieren die öffentliche Schnittstelle; Graphreferenzen liefern den tatsächlichen logischen Ergebnistyp. Zahlentypen werden aus Quellen und Operation abgeleitet. Technische Schlüssel bleiben bei einer reinen Umbenennung stabil.
 
 ## Gebäudeknoten
 
-| Knoten | ID | Ausgang | Graphstudio 0.4 live |
-| --- | --- | --- | --- |
-| [Flächengebiet](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#area) | `AREA` | `AREA` | Noch nicht vorhanden |
-| [Copycat-Referenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#copycat) | `COPYCAT` | `COPYCAT` | Gespeicherte Form laden oder Form-JSON importieren |
-| [Segmentgeometrie](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#segment_layout) | `SEGMENT_LAYOUT` | `SEGMENT_LAYOUT` | Noch nicht vorhanden |
-| [Segment](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#segment) | `SEGMENT` | `SEGMENT` | Älterer Aufbau vorhanden |
-| [Segmente vereinigen](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#pattern) | `PATTERN` | `PATTERN` | Älterer Aufbau vorhanden |
-| [Raumgeometrie](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#room_geometry) | `ROOM_GEOMETRY` | `ROOM_GEOMETRY` | Noch nicht vorhanden |
-| [Boden](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#floor) | `FLOOR` | `FLOOR` | Älterer Aufbau vorhanden |
-| [Decke](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#ceiling) | `CEILING` | `CEILING` | Älterer Aufbau vorhanden |
-| [Raum](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#room) | `ROOM` | `ROOM` | Älterer Aufbau vorhanden |
-| [Stockwerk](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#storey) | `STOREY` | `STOREY` | Älterer Aufbau vorhanden |
-| [Dachebene](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#roof_level) | `ROOF_LEVEL` | `ROOF_LEVEL` | Noch nicht vorhanden |
-| [Dachanordnung](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#roof_layout) | `ROOF_LAYOUT` | `ROOF_LAYOUT` | Noch nicht vorhanden |
-| [Dach](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#roof) | `ROOF` | `ROOF` | Älterer Aufbau vorhanden |
-| [Treppenhaus](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#stairwell) | `STAIRWELL` | `STAIRWELL` | Noch nicht vorhanden |
-| [Aufzugsvorbereitung](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#elevator_shaft) | `ELEVATOR_SHAFT` | `ELEVATOR_SHAFT` | Noch nicht vorhanden |
-| [Versorgungsschacht](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#service_shaft) | `SERVICE_SHAFT` | `SERVICE_SHAFT` | Noch nicht vorhanden |
-| [Gebäude](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#building) | `BUILDING` | Ergebnis | Älterer Aufbau vorhanden |
-| [Garten](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#garden) | `GARDEN` | `GARDEN` | Noch nicht vorhanden |
-| [Weg](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#path) | `PATH` | `PATH` | Noch nicht vorhanden |
-| [Segment spiegeln](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#segment_mirror) | `SEGMENT_MIRROR` | `SEGMENT_MIRROR` | Vorhanden im Live-Graphstudio |
-| [Copycat spiegeln](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#copycat_mirror) | `COPYCAT_MIRROR` | `COPYCAT_MIRROR` | Vorhanden |
-| [Segment rotieren](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#segment_rotate) | `SEGMENT_ROTATE` | `SEGMENT_ROTATE` | Vorhanden im Live-Graphstudio |
-| [Copycat rotieren](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#copycat_rotate) | `COPYCAT_ROTATE` | `COPYCAT_ROTATE` | Vorhanden |
-| [Raumanordnung](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#room_layout) | `ROOM_LAYOUT` | `ROOM_LAYOUT` | Noch nicht vorhanden |
-| [Segment-Vereinigung](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#segment_union) | `SEGMENT_UNION` | Segment | Vorhanden |
-| [Segment-Schnitt](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#segment_intersection) | `SEGMENT_INTERSECTION` | Segment | Vorhanden |
-| [Segment-Differenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#segment_difference) | `SEGMENT_DIFFERENCE` | Segment | Vorhanden |
-| [Symmetrische Segment-Differenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#segment_symmetric_difference) | `SEGMENT_SYMMETRIC_DIFFERENCE` | Segment | Vorhanden |
-| [Copycat-Vereinigung](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#copycat_union) | `COPYCAT_UNION` | Copycat | Vorhanden im Live-Graphstudio |
-| [Copycat-Schnitt](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#copycat_intersection) | `COPYCAT_INTERSECTION` | Copycat | Vorhanden im Live-Graphstudio |
-| [Copycat-Differenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#copycat_difference) | `COPYCAT_DIFFERENCE` | Copycat | Vorhanden im Live-Graphstudio |
-| [Symmetrische Copycat-Differenz](https://github.com/TeutonStudio/copycat-architect/wiki/Knoten-Gebaeudegraph#copycat_symmetric_difference) | `COPYCAT_SYMMETRIC_DIFFERENCE` | Copycat | Vorhanden im Live-Graphstudio |
+| Kennung | Bezeichnung | Ausgang im offenen Standardentwurf |
+| --- | --- | --- |
+| [AREA](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#area) | Fläche | AREA |
+| [COPYCAT](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#copycat) | Copycat | COPYCAT |
+| [SEGMENT_LAYOUT](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#segment_layout) | Segmentanordnung | SEGMENT_LAYOUT |
+| [SEGMENT](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#segment) | Wandsegment | WALL |
+| [PATTERN](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#pattern) | Wandmuster | WALL |
+| [ROOM_GEOMETRY](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#room_geometry) | Raumgrundriss | ROOM_GEOMETRY |
+| [FLOOR](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#floor) | Boden | FLOOR |
+| [CEILING](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#ceiling) | Decke | CEILING |
+| [ROOM](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#room) | Raum | ROOM |
+| [STOREY](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#storey) | Geschoss | STOREY |
+| [ROOF_LEVEL](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#roof_level) | Dachebene | ROOF_LEVEL |
+| [ROOF_LAYOUT](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#roof_layout) | Dachanordnung | ROOF_LAYOUT |
+| [ROOF](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#roof) | Dach | ROOF |
+| [STAIRWELL](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#stairwell) | Treppenhaus | STAIRWELL |
+| [ELEVATOR_SHAFT](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#elevator_shaft) | Aufzugsschacht | ELEVATOR_SHAFT |
+| [SERVICE_SHAFT](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#service_shaft) | Installationsschacht | SERVICE_SHAFT |
+| [BUILDING](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#building) | Gebäude | BUILDING |
+| [GARDEN](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#garden) | Garten | GARDEN |
+| [PATH](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#path) | Weg | PATH |
+| [SEGMENT_MIRROR](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#segment_mirror) | Segment spiegeln | WALL |
+| [COPYCAT_MIRROR](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#copycat_mirror) | Copycat spiegeln | COPYCAT |
+| [SEGMENT_ROTATE](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#segment_rotate) | Segment rotieren | WALL |
+| [COPYCAT_ROTATE](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#copycat_rotate) | Copycat rotieren | COPYCAT |
+| [ROOM_LAYOUT](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#room_layout) | Raumanordnung | ROOM_LAYOUT |
+| [BAY_WINDOW](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#bay_window) | Erker | BAY_WINDOW |
+| [DORMER](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#dormer) | Gaube | DORMER |
+| [SEGMENT_UNION](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#segment_union) | Segment-Vereinigung | WALL |
+| [SEGMENT_INTERSECTION](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#segment_intersection) | Segment-Schnitt | WALL |
+| [SEGMENT_DIFFERENCE](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#segment_difference) | Segment-Differenz | WALL |
+| [SEGMENT_SYMMETRIC_DIFFERENCE](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#segment_symmetric_difference) | Symmetrische Segment-Differenz | WALL |
+| [COPYCAT_UNION](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#copycat_union) | Copycat-Vereinigung | COPYCAT |
+| [COPYCAT_INTERSECTION](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#copycat_intersection) | Copycat-Schnitt | COPYCAT |
+| [COPYCAT_DIFFERENCE](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#copycat_difference) | Copycat-Differenz | COPYCAT |
+| [COPYCAT_SYMMETRIC_DIFFERENCE](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#copycat_symmetric_difference) | Symmetrische Copycat-Differenz | COPYCAT |
+| [ROTATION](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#rotation) | Rotation | ROTATION |
+| [MIRRORING](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#mirroring) | Spiegelungen | MIRRORING |
+| [INT](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#int) | Ganzzahl | INT |
+| [ROTATION_SEGMENT](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#rotation_segment) | Rotationssegment | WALL |
+| [POSITION](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#position) | Position (hB) | POSITION |
+| [COPYCAT_POSITION](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#copycat_position) | Copycat positionieren | COPYCAT |
+| [INT_ADD](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#int_add) | Anzahl addieren | Unbestimmt / abgeleitet |
+| [INT_SUBTRACT](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#int_subtract) | Anzahl subtrahieren | INT |
+| [INT_MULTIPLY](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#int_multiply) | Anzahl multiplizieren | Unbestimmt / abgeleitet |
+| [INT_DIVIDE](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#int_divide) | Anzahl dividieren | Unbestimmt / abgeleitet |
+| [INT_MIN](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#int_min) | Anzahl Minimum | Unbestimmt / abgeleitet |
+| [INT_MAX](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#int_max) | Anzahl Maximum | Unbestimmt / abgeleitet |
+| [POSITION_ADD](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#position_add) | Position addieren | POSITION |
+| [POSITION_SUBTRACT](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#position_subtract) | Position subtrahieren | POSITION |
+| [POSITION_MULTIPLY](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#position_multiply) | Position multiplizieren | POSITION |
+| [POSITION_DIVIDE](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#position_divide) | Position dividieren | POSITION |
+| [POSITION_MIN](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#position_min) | Position Minimum | POSITION |
+| [POSITION_MAX](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#position_max) | Position Maximum | POSITION |
+| [POSITION_X](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#position_x) | Position zerlegen · X | INT |
+| [POSITION_Y](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#position_y) | Position zerlegen · Y | INT |
+| [POSITION_Z](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#position_z) | Position zerlegen · Z | INT |
+| [TRANSFORMATION](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#transformation) | Transformation | TRANSFORMATION |
+| [COPYCAT_TRANSFORM](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#copycat_transform) | Copycat transformieren | COPYCAT |
+| [SEGMENT_TRANSFORM](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#segment_transform) | Segment transformieren | WALL |
+| [COPYCAT_OPERATOR](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#copycat_operator) | Copycat-Operator | COPYCAT |
+| [SEGMENT_OPERATOR](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#segment_operator) | Segment-Operator | WALL |
+| [POSITION_OPERATOR](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#position_operator) | Positionsoperator | POSITION |
+| [NUMBER_OPERATOR](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#number_operator) | Zahlenoperator | INT |
+| [RELATION_OPERATOR](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#relation_operator) | Zahlenvergleich | BOOLEAN |
+| [STATEMENT_OPERATOR](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#statement_operator) | Booleanoperator | BOOLEAN |
+| [BOOLEAN](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#boolean) | Booleanwert | BOOLEAN |
+| [INT_COMPARE](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#int_compare) | Zahlenvergleich | BOOLEAN |
+| [BOOLEAN_LOGIC](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#boolean_logic) | Booleanoperator | BOOLEAN |
+| [CONDITIONAL](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#conditional) | Bedingte Abbildung | Unbestimmt / abgeleitet |
+| [ROOF_TEMPLATE](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#roof_template) | Dachvorlage | ROOF_TEMPLATE |
+| [SERVICE_SHAFT_SEGMENT](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#service_shaft_segment) | Schachtsegment | WALL |
+| [ELEVATOR_SHAFT_SEGMENT](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#elevator_shaft_segment) | Aufzugssegment | WALL |
+| [COUNT](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#count) | Anzahl | COUNT |
+| [INT_ABS](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#int_abs) | Betrag \|x\| | COUNT |
+| [INT_TO_COUNT](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#int_to_count) | Als Anzahl | COUNT |
+| [INT_REMAINDER](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#int_remainder) | Divisionsrest | Unbestimmt / abgeleitet |
+| [RESULT](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#result) | Ergebnis | Gewählter öffentlicher Typ |
+| [GROUP_INPUT](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#group_input) | Gruppeneingang | COUNT |
+| [GRAPH_REFERENCE](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Gebaeudegraph#graph_reference) | Graphreferenz | COPYCAT |
 
-Das Live-Graphstudio bietet **Rotieren, Spiegeln, Vereinigung, Schnitt, Differenz und symmetrische Differenz** im Gebäudegraphen für beide Wertfamilien. Die [Bedienungsanleitung](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio) zeigt die Zuordnung und den Ablauf.
+## Formknoten
 
-## Anschlussregeln
+| Kennung | Bezeichnung | Ausgang im offenen Standardentwurf |
+| --- | --- | --- |
+| [INPUT](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#input) | Grundform | shape |
+| [UNION](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#union) | Vereinigung | shape |
+| [INTERSECTION](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#intersection) | Schnitt | shape |
+| [DIFFERENCE](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#difference) | Differenz | shape |
+| [SYMMETRIC_DIFFERENCE](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#symmetric_difference) | Symmetrische Differenz | shape |
+| [ROTATE](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#rotate) | Copycat rotieren | shape |
+| [ROTATION](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#rotation) | Rotation | rotation |
+| [OUTPUT](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#output) | Ergebnis | Unbestimmt / abgeleitet |
+| [MIRROR](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#mirror) | Copycat spiegeln | shape |
+| [SAVED](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#saved) | Gespeicherter Copycat | shape |
+| [MIRRORING](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#mirroring) | Spiegelungen | mirroring |
+| [POSITION](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#position) | Position (hB) | position |
+| [TRANSLATE](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#translate) | Copycat positionieren | shape |
+| [INT](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#int) | Ganzzahl | INT |
+| [INT_ADD](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#int_add) | Anzahl addieren | Unbestimmt / abgeleitet |
+| [INT_SUBTRACT](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#int_subtract) | Anzahl subtrahieren | INT |
+| [INT_MULTIPLY](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#int_multiply) | Anzahl multiplizieren | Unbestimmt / abgeleitet |
+| [INT_DIVIDE](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#int_divide) | Anzahl dividieren | Unbestimmt / abgeleitet |
+| [INT_MIN](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#int_min) | Anzahl Minimum | Unbestimmt / abgeleitet |
+| [INT_MAX](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#int_max) | Anzahl Maximum | Unbestimmt / abgeleitet |
+| [POSITION_ADD](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#position_add) | Position addieren | position |
+| [POSITION_SUBTRACT](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#position_subtract) | Position subtrahieren | position |
+| [POSITION_MULTIPLY](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#position_multiply) | Position multiplizieren | position |
+| [POSITION_DIVIDE](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#position_divide) | Position dividieren | position |
+| [POSITION_MIN](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#position_min) | Position Minimum | position |
+| [POSITION_MAX](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#position_max) | Position Maximum | position |
+| [POSITION_X](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#position_x) | Position zerlegen · X | INT |
+| [POSITION_Y](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#position_y) | Position zerlegen · Y | INT |
+| [POSITION_Z](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#position_z) | Position zerlegen · Z | INT |
+| [TRANSFORMATION](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#transformation) | Transformation | transformation |
+| [COPYCAT_TRANSFORM](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#copycat_transform) | Copycat transformieren | shape |
+| [COPYCAT_OPERATOR](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#copycat_operator) | Copycat-Operator | shape |
+| [POSITION_OPERATOR](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#position_operator) | Positionsoperator | position |
+| [NUMBER_OPERATOR](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#number_operator) | Zahlenoperator | INT |
+| [RELATION_OPERATOR](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#relation_operator) | Zahlenvergleich | BOOLEAN |
+| [STATEMENT_OPERATOR](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#statement_operator) | Booleanoperator | BOOLEAN |
+| [BOOLEAN](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#boolean) | Booleanwert | BOOLEAN |
+| [INT_COMPARE](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#int_compare) | Zahlenvergleich | BOOLEAN |
+| [BOOLEAN_LOGIC](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#boolean_logic) | Booleanoperator | BOOLEAN |
+| [CONDITIONAL](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#conditional) | Bedingte Abbildung | Unbestimmt / abgeleitet |
+| [COUNT](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#count) | Anzahl | COUNT |
+| [INT_ABS](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#int_abs) | Betrag \|x\| | COUNT |
+| [INT_TO_COUNT](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#int_to_count) | Als Anzahl | COUNT |
+| [INT_REMAINDER](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Formgraph#int_remainder) | Divisionsrest | Unbestimmt / abgeleitet |
 
-Ein Eingang nimmt genau eine Quelle des angegebenen Typs an. Eine Quelle darf mehrere Ziele versorgen. `shape` und `rotation` sind im Formgraph unterschiedliche Werttypen. Im Gebäudegraph sind beispielsweise `COPYCAT`, `SEGMENT`, `ROOM` und `STOREY` ebenfalls verschiedene Ergebnisse. Nur weil zwei Knoten dieselbe sichtbare Geometrie zeigen, sind ihre Anschlüsse nicht austauschbar.
+## Komplexe Einstellungen
 
-Leere Eingänge sind als unfertiger Entwurf zulässig, soweit die Strukturregeln sie erlauben. Die Berechnung meldet fehlende benötigte Quellen. Zyklen und unbekannte Referenzen werden abgewiesen. Ein Formgraph hat genau einen OUTPUT, ein Gebäudegraph genau einen BUILDING-Knoten; `empty_wall` ist eine geschützte Standardquelle.
-
-## Grenzen und allgemeine Eigenschaften
-
-| Bereich | Grenze / Bedeutung |
-| --- | --- |
-| Formgraph | höchstens 64 Knoten und 32 Standard-/gespeicherte Quellen |
-| Gebäudegraph | höchstens 96 Knoten; üblicherweise höchstens 16 Sequenzeingänge je Knoten |
-| Stockwerke | Erdgeschoss 0, höchstens acht Ober- und acht Untergeschosse |
-| Materialgruppen | höchstens acht im Formdokument; Prioritäten lösen Überdeckungen auf |
-| `id` | Eindeutiger technischer Knotenbezeichner; Verbindungen speichern diese ID |
-| `name` | Anzeigename eines Gebäudeknotens |
-| `x`, `y` | Lage auf der Diagrammfläche, kein Weltversatz |
-| Graphgruppen | Gemeinsame Gruppendefinitionen und verknüpfte Instanzen; keine zusätzlichen geometrischen Porttypen |
-
-Die Tabellen listen den Datenvertrag; ein Feld kann im Inspektor nur im zugehörigen Modus sichtbar sein. Werte einer verbundenen Geometriequelle können lokale Maße übersteuern. Gemeinsame Auswahl-, Gruppierungs-, Undo-/Redo- und Kartenaktionen gehören zur Editorbedienung, nicht zu den geometrischen Eingängen eines Knotens.
-
-Die Feldgrenzen stammen aus dem Knotenvertrag. Zusätzliche Zusammenhänge werden erst bei der Auswertung geprüft, etwa passende Wandmaße, geschlossene Raumgrenzen, ausreichend hohe Räume oder vollständige Dachperioden. Ein Wert innerhalb seines Zahlenbereichs garantiert allein noch keinen gültigen Gesamtentwurf.
+[Gemeinsame und verschachtelte Eigenschaften](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Knoten-Eigenschaften) beschreibt die älteren Raum-, Dach- und Segmentstrukturen. Neue Ergebnis- und Referenzfelder sind in der [Anleitung](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Ergebnisse-und-Gruppen) und im aktuellen Katalog dokumentiert. Die Grenzen von Mengenoperationen stehen bei den [Segmentoperatoren](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Geplante-Segmentoperatoren).

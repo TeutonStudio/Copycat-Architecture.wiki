@@ -1,5 +1,24 @@
 # Gepinnte Versionsmatrix
 
+## Aktuelles Graphstudio und Fachkern 0.6.5
+
+Stand: **22. November 2026**. [Release](https://github.com/TeutonStudio/Copycat-Architecture/releases/tag/v0.6.5) · [Prüf- und Veröffentlichungsstand](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Entwicklungsstand)
+
+| Bereich | Unterstützt |
+| --- | --- |
+| Formdokument | Schema 1–5 |
+| Formgraph | Schema 1–9 |
+| Gebäudedokument | Schema 1–2 |
+| Gebäudegraph | Schema 1–14 |
+| Gemeinsamer Fachkern | `8cd97f23b702718fd1c8494bdde6cf52b190ebbd` |
+| Neue Ergebnisse und Referenzen | `RESULT`, `GROUP_INPUT`, `GRAPH_REFERENCE`; Gebäudegraphschema 14 |
+| Neues Zahlenmodell | Formgraphschema 9 / Gebäudegraphschema 13 |
+
+Die folgenden Abhängigkeitsangaben dokumentieren den älteren Spielstand vom 8. November; sie sind keine Aussage über den aktuellen Browserumfang. Die Abhängigkeiten eines konkreten 0.6.5-Mod-Builds stehen in seiner [Builddatei](https://github.com/TeutonStudio/Copycat-Architecture/blob/v0.6.5/build.gradle.kts) und den [Modmetadaten](https://github.com/TeutonStudio/Copycat-Architecture/blob/v0.6.5/src/main/resources/META-INF/neoforge.mods.toml).
+
+## Historische Abhängigkeitsmatrix
+
+
 > Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der Browserumfang von **Graphstudio 0.4** ist im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) getrennt ausgewiesen.
 
 Stand: 08.11.2026, Entwicklungsstand 0.5.1. Java-Ziel: 21; Eclipse Temurin 21.0.7 ist als Java-21-Toolchain vorhanden. Gradle-Wrapper: 9.8.0, ModDevGradle: 2.0.143. Kotlin-Compiler: 2.2.20. Kein Serialization-Plugin, kein geschattetes Kotlin, keine zweite eingebettete Standardbibliothek. Die tatsächlichen Prüfungen stehen in [VALIDATION.md](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand).

@@ -1,8 +1,6 @@
 # Materialbibliothek und persönliche Bibliotheken
 
-> **Neues Organisations-Graphstudio · 15. November 2026:** [Formgraph öffnen](https://teutonstudio.github.io/.github/copycat/?editor=form) · [Gebäudegraph öffnen](https://teutonstudio.github.io/.github/copycat/?graph=building) · [Startseite](https://teutonstudio.github.io/.github/). Die neue Arbeitsfläche mit Versionsbibliothek, Transformationen und JSON-Editor ist veröffentlicht und geprüft. [Prüfstand und Bedienung](https://github.com/TeutonStudio/.github/tree/main/graphstudio). Ein neues Modrelease wurde dabei nicht erstellt.
-
-Graphstudio **0.4** speichert Entwürfe und Bibliotheken lokal in deinem Browser. Die Materialbibliothek ist über **Meine Bibliotheken** erreichbar.
+Stand: **22. November 2026**, **Graphstudio 0.6.5**. Entwürfe und Bibliotheken werden lokal im Browserprofil gespeichert. Die Materialbibliothek ist über **Meine Bibliotheken** erreichbar. [Stand und Kompatibilität](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Entwicklungsstand)
 
 ## Minecraft-Materialien
 
@@ -44,21 +42,17 @@ Die Repository-Verknüpfung benötigt öffentlich lesbare, bereits vorhandene Re
 
 ## Graphen speichern
 
-Die Leiste über dem Graphen besitzt ein Namensfeld, **Graph speichern** und **Gespeicherte Graphen**. Ein gespeicherter Eintrag enthält Graph, geladene Copycat-Bibliothek und Vorschau-Materialbelegungen. Derselbe Name im selben Editor aktualisiert den vorhandenen Eintrag. Form- und Gebäudegraphen werden getrennt angeboten.
+**Bibliothek** und **Als vX speichern** stehen über der Karte. Ein gespeicherter Eintrag erhält eine unveränderliche Version. Weitere Bearbeitung erfolgt am Entwurf; erneutes Speichern legt die nächste Version derselben Identität an. Der Ergebnisknoten bestimmt den öffentlichen Ausgabetyp.
 
-Gespeicherte Formgraphen erscheinen unter **Copycat auswählen → Gespeicherte Formen**. Der Dialog ist im Formgraphen an den Quellen **Grundform** und **Gespeicherter Copycat** sowie im Gebäudegraphen an der **Copycat-Referenz** verfügbar. Neben persönlichen Formgraphen stehen dort auch Formen aus der geladenen Referenzbibliothek; die Vorschaukarten kennzeichnen die Herkunft. Suche, gerenderte Karten und eine größere drehbare Vorschau helfen bei der Auswahl. Erst **Auswahl übernehmen** setzt die gewählte Quelle.
+**Als Referenz einfügen** bindet die ausdrücklich gewählte Version. Das gilt für Copycats, Zahlen, Positionen, Dachvorlagen und alle anderen logischen Ergebnisse. Gruppeneingänge werden zu benannten typisierten Argumentanschlüssen. Ein äußerer Wert überschreibt nur in dieser Instanz die optionale Standardquelle. [Ergebnisse und Referenzen](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Ergebnisse-und-Gruppen)
 
-Im Gebäudegraphen lädt ein persönlicher Eintrag eine feste Formversion einschließlich der Materialbelegung als Block-IDs. Spätere Änderungen des benannten Formgraphen verändern diese Referenz nicht; erneutes Übernehmen lädt die neue Version ausdrücklich. Bibliotheksformen verwenden ihren bestehenden Versionsschlüssel. **Formdatei laden** im Inspektor oder **Copycat laden** in der Werkzeugleiste importiert alternativ eine einzelne Formdatei. [Auswahldialog und Operatoren](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio)
-
-Zusätzlich wird der zuletzt bearbeitete Entwurf beider Editoren automatisch gespeichert. Nach dem Neuladen wird dieser Entwurf wiederhergestellt. Undo/Redo-Verlauf und eine laufende Knotenauswahl werden nicht als dauerhafter Verlauf gespeichert.
+Gespeicherte Copycat-Ergebnisse stehen zusätzlich im Copycat-Auswahldialog zur Verfügung. Eine spätere Version ersetzt vorhandene Referenzen nicht automatisch. Beim ausdrücklichen Versionswechsel bleiben kompatible Argumentverbindungen anhand stabiler Eingangskennungen erhalten.
 
 ## Knotengruppen wiederverwenden
 
-Mit **Umschalt** mehrere Knoten auswählen oder einen einzelnen Knoten anklicken, einen Namen vergeben und **Knotengruppe speichern** wählen. Die gespeicherte Gruppe enthält die Knoten, ihre internen Verbindungen, benötigte Materialgruppen und deren Vorschau-Materialbelegungen. Gebäude-Knotengruppen bewahren außerdem ihre geladene Copycat-Bibliothek auf. Beim Einfügen werden deren Formen und Module ergänzt; derselbe Versionsschlüssel mit anderem Inhalt wird als Konflikt gemeldet.
+Ein Graph mit mindestens einem **Gruppeneingang** ist automatisch eine Gruppe. Name, Datentyp, Standardquelle und öffentliche Reihenfolge werden an der Definition bearbeitet. Neue gespeicherte Auswahlen verwenden dieselbe Graphdefinition mit Ergebnis und öffentlichen Eingängen. Ältere Gruppen bleiben lesbar und behalten ihre benannten Kennungen.
 
-**Knotengruppe einfügen** erzeugt neue Knoten-IDs und setzt die Gruppe neben den bestehenden Graphen. Interne Verbindungen bleiben erhalten; externe Eingänge werden nicht an zufällige vorhandene Knoten angeschlossen. Sie können anschließend verbunden werden. Ergebnis-Knoten und die geschützte Standard-Leerwand werden nicht dupliziert. Bei Namenskonflikten von Materialgruppen werden neue IDs und eindeutige Prioritäten vergeben. Die bisherigen Knotengrenzen und höchstens acht Materialgruppen gelten weiterhin.
-
-Diese Browser-Knotengruppen sind wiederverwendbare Vorlagen. Sie sind keine Implementierung der neueren verknüpften Gruppeninstanzen des lokalen Spiel-Editors.
+Eine Referenz zeigt für jeden Gruppeneingang einen Anschluss und bleibt an die gewählte gespeicherte Version gebunden. Definitionen dürfen unvollständig gespeichert werden; ein tatsächlich benötigter Eingang ohne äußeren Wert und ohne Standardquelle meldet bei der Berechnung einen Fehler. [Anleitung und Beispielgraph](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Ergebnisse-und-Gruppen)
 
 ## Browserspeicher und Sicherungen
 
@@ -66,7 +60,7 @@ Graphstudio verwendet **IndexedDB** statt Cookies: Graphen, Bibliotheken und Res
 
 Unter **Meine Bibliotheken → Gespeicherte Inhalte** können benannte Graphen und Knotengruppen entfernt sowie **Sicherung exportieren** und **Sicherung importieren** verwendet werden. Die Sicherung enthält auch die aktuellen Entwürfe und verlinkten Mods. Beim Import werden benannte Inhalte zusammengeführt; die gesicherten Entwürfe erscheinen als zusätzliche wiederhergestellte Graphen. Aktuell offene Entwürfe werden dabei nicht überschrieben.
 
-Die Sicherung bewahrt auch die in Gebäudeentwürfe geladenen Formversionen auf. Ein normaler Minecraft-Gebäudeexport speichert lediglich deren Referenzschlüssel; er bündelt die Formen nicht. Für den Spielimport müssen die entsprechenden Bibliotheksversionen dort verfügbar sein.
+Die Sicherung bewahrt auch geladene Formversionen und Graphdefinitionen auf. Neue Graphreferenzen exportieren ihre Definitionen samt benötigten Formen, Modulen und weiteren Abhängigkeiten. Ältere reine Form-/Modulreferenzschlüssel benötigen weiterhin die passende Bibliothek im Zielleser. Für den Spielimport muss der Fachkern die verwendeten Schemata unterstützen.
 
 Blockstate- und Modell-JSONs werden nach dem ersten Abruf lokal zwischengespeichert. Bilder nutzen den normalen Browsercache; eine vollständige Offline-Verfügbarkeit aller Texturen wird nicht zugesichert. Das Löschen von Websitedaten, ein privates Browserfenster oder eine Speicherbereinigung des Browsers kann lokale Daten entfernen. Eine exportierte Sicherung bewahrt den eigenen Stand unabhängig davon auf.
 

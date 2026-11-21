@@ -1,16 +1,20 @@
 # Einheiten und Ausrichtung
 
-> Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der Browserumfang von **Graphstudio 0.4** ist im [Entwicklungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand) getrennt ausgewiesen.
+Stand: **22. November 2026**, Fachkern **0.6.5**. [Kompatibilität](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Entwicklungsstand)
 
 ## hB und Minecraft-Achsen
 
 **1 hB (Hexadezimalblock) = 1/16 Minecraft-Block.** Damit sind 8 hB ein halber und 16 hB ein ganzer Block. Die Zahlen werden dezimal geschrieben; `16 hB` bedeutet eine Blocklänge, nicht die Hexadezimalzahl `0x16`.
 
-| Achse | Positiv | Negativ |
+| Achse | Positive Richtung | Negative Richtung |
 | --- | --- | --- |
-| X | Osten | Westen |
-| Y | Oben | Unten |
-| Z | Süden | Norden |
+| Y | +Y · vertikale Achse oben | −Y · vertikale Achse unten |
+| X | +X · erste horizontale Achse rechts · Ost | −X · erste horizontale Achse links · West |
+| Z | +Z · zweite horizontale Achse rechts · Süd | −Z · zweite horizontale Achse links · Nord |
+
+Die Namen bezeichnen die ungedrehte Minecraft-Ausrichtung; eine Kameradrehung ändert sie nicht. Segmentanschlüsse benennen **Flächen** mit einer Richtung, **Kanten** mit zwei und **Ecken** mit drei Richtungen. **Inneres** und zusammenfallende **beide Gegenseiten** werden ausdrücklich benannt. Technische Anschlusskennungen bleiben dabei stabil.
+
+Position und Positionszerlegung verwenden vorzeichenbehaftete Ganzzahlen. Wiederholungen und Rastermaße verwenden Anzahlen. Eine negative Position kann über **Zerlegen → Betrag** als Anzahl weiterverwendet werden. [Zahlenmodell](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Zahlen-und-Daecher#ganzzahl-und-anzahl)
 
 Eine Kopie bleibt innerhalb einer Blockzelle. hB bezeichnet eine Länge; Zink wird in mB beziehungsweise in den Einheiten des jeweiligen Rechenkerns angezeigt. Ein Volumen ist dreidimensional: ein Vollblock umfasst 16³ hB³.
 
@@ -53,4 +57,4 @@ Die Bezeichnung benennt die **Normale** einer Ebene durch die Blockmitte. X bede
 | `BODY_PPP`, `BODY_PPN` | (1,1,1), (1,1,−1) |
 | `BODY_PNP`, `BODY_PNN` | (1,−1,1), (1,−1,−1) |
 
-Die vier BODY-Ebenen können rationale Schnittkoordinaten erzeugen und verwenden deshalb die exakte Auswertung. Sie gehören zur lokalen Mod, nicht zum älteren Browserkatalog.
+Die vier BODY-Ebenen können rationale Schnittkoordinaten erzeugen und verwenden deshalb die exakte Auswertung. Der Fachkern 0.6.5 und der aktuelle Browser unterstützen diese Copycat-Spiegelebenen. Segmentspiegelungen verwenden weiterhin X, Y oder Z.

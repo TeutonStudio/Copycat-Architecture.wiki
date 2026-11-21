@@ -1,20 +1,34 @@
 # Entwicklungsstand und Kompatibilität
 
-**Aktuelles Organisations-Graphstudio · geprüft am 20. November 2026:** [Graph öffnen](https://teutonstudio.github.io/.github/copycat/?editor=graph) · [Bedienung](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio) · [Prüfmanifest](https://teutonstudio.github.io/.github/studio.json).
+Stand: **22. November 2026**. [Graphstudio öffnen](https://teutonstudio.github.io/.github/copycat/?editor=graph) · [Release 0.6.5](https://github.com/TeutonStudio/Copycat-Architecture/releases/tag/v0.6.5) · [Bedienung](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio)
 
-Der aktuelle Browser bietet einen gemeinsamen Graphen mit typisiertem Ergebnis, Flächenraster, dynamischen Segmenten und adaptiven Dachquellen. Bibliothekseinträge bündeln genaue unveränderliche Versionen; verwendete Versionen sind beim Löschen gesperrt. Knotengruppen öffnen als eigene Karten. Fachkern: [`557689c`](https://github.com/TeutonStudio/Copycat-Architecture/commit/557689c3394747c5474eb492df7da918c687d212) auf Basis 0.6.4; Formgraph-Schema 1–6 und Gebäudegraph-Schema 1–9. Ältere Leser benötigen für neue Funktionen einen passenden Fachkernstand.
+## Veröffentlichter Stand 0.6.5
 
-[PR #3 und Veröffentlichung](https://github.com/TeutonStudio/.github/pull/3) · [Prüfbericht mit Grenzen](https://github.com/TeutonStudio/.github/blob/main/graphstudio/reports/graph-cards-area-2026-11-15.md). Der geprüfte Austausch umfasst 23 JVM–Browser–JVM-Fälle; die Browserprüfungen sind laut öffentlichem Manifest erfolgreich. Ein neues Modrelease oder eine vollständige Minecraft-Clientabnahme ist damit nicht verbunden.
+| Bestandteil | Nachweis |
+| --- | --- |
+| Fachkern und Mod-JAR | [v0.6.5](https://github.com/TeutonStudio/Copycat-Architecture/releases/tag/v0.6.5), Commit [`8cd97f2`](https://github.com/TeutonStudio/Copycat-Architecture/commit/8cd97f23b702718fd1c8494bdde6cf52b190ebbd) |
+| Öffentlicher Organisationsadapter | [Commit `0a98997`](https://github.com/TeutonStudio/.github/commit/0a989973fefb197203fe3f7b1bc040aaecd70d32) |
+| Prüfung und Pages-Deployment | [Erfolgreicher Lauf vom 21. November](https://github.com/TeutonStudio/.github/actions/runs/44953027302) |
+| Formate | Formdokument 1–5, Formgraph 1–9; Gebäudedokument 1–2, Gebäudegraph 1–14 |
+| Native Kennungen im Browser | 44 Form- und 78 Gebäudeknoten; der Knotenwähler bündelt mehrere davon in Operatorfamilien |
+| Austausch | 35 JVM–Browser–JVM-Fälle; native Tests, 336 Browserprüfungen und Rückimport erfolgreich |
 
-## Öffentliche Oberflächenaktualisierung vom 20. November 2026
+Die [Momentaufnahme des öffentlichen Manifests](https://raw.githubusercontent.com/wiki/TeutonStudio/Copycat-Architecture/reference/studio-2026-11-22.json) hält Commit, Adapterfingerabdruck und Prüfstatus fest. Das [Kompatibilitätsmanifest](https://raw.githubusercontent.com/wiki/TeutonStudio/Copycat-Architecture/reference/compatibility-0.6.5.json) nennt die unterstützten Kennungen und Schemata. Der [Knotenvertrag 0.6.5](https://raw.githubusercontent.com/wiki/TeutonStudio/Copycat-Architecture/reference/graph-models-0.6.5.json) beschreibt Felder und Standardwerte.
 
-Das Spiegelachsenraster passt sich der Inspektorbreite an. Der Fläche-Knoten bietet unter **Bedienung** die Zeichenwerkzeuge **Malen**, **Rechteck ziehen** und **Quadrat ziehen**, einschließlich Ziehvorschau und Rückgängig. Diese Oberflächenänderungen verwenden weiterhin den oben genannten Fachkern und dessen Dateiformate. [Bedienung](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio#fläche-im-2d-raster) · [Prüfbericht](https://github.com/TeutonStudio/.github/blob/main/graphstudio/reports/mirror-grid-area-tools-2026-11-20.md)
+Der Release enthält Mod-JAR, Browserpaket, Kompatibilitätsmanifest und SHA-256-Prüfsummen. Die Browserabnahme umfasst öffentliche Oberfläche und separat gebaute lokale Alpha. Dies ersetzt keine vollständige Minecraft-Client- oder Multiplayerabnahme.
 
-## Lokal geprüfte Erweiterung vom 20. November 2026
+## Funktionen und Schemaübergänge
 
-**Transformation** bündelt Spiegelung, Rotation und Position. **Transformieren** wird in der passenden Copycat- oder Segment-Operatorfamilie gewählt. Im Inspektor sind SRP, SPR, RSP, RPS, PRS und PSR verfügbar; SRP ist Standard. Anschlüsse folgen der Auswahl mit ihren Verbindungen. Spiegelachsen werden in einem breitenabhängigen Raster gewählt. Die einzige Eigenschaft **Kommutativ & Assoziativ** steuert die variable Anschlussliste; die Minimap verwendet Kategoriefarben.
+- [Universelle Ergebniserzeugung und parametrisierte Graphreferenzen](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Ergebnisse-und-Gruppen): direkte Konstruktoren/Operatoren, Gruppeneingänge mit Standardquellen, stabile Anschlüsse und genaue Referenzversionen. Gebäudegraphschema 14.
+- [Zahlen, Bedingungen, Dachvorlagen und Schächte](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Zahlen-und-Daecher): Ganzzahl/Anzahl, Betrag, Rest und Umwandlung; Booleanwerte, Teilbarkeit und bedingte Abbildung; zwei neue Dachmodi und wiederverwendbare Dachvorlagen.
+- [Transformationen](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Transformationen): sechs Reihenfolgen mit SRP als Standard. Operation und anschlussrelevante Einstellungen stehen direkt auf den Knoten und in der Vorschau des Knotenwählers.
+- Anschlussreihenfolge über die runden Griffe, zweidimensionale Geschossanordnung neben 3D-Vorschau und zentrale Minecraft-Achsennamen.
 
-Diese Erweiterung ist lokal implementiert und geprüft. Das öffentliche Manifest vom 20. November führt den neuen Wert noch nicht. Für ihn und die beiden Transformieren-Operationen sind Formgraph-Schema **7** beziehungsweise Gebäudegraph-Schema **10** erforderlich. [Bedienung, Bilder und Beispielgraph](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Transformationen)
+Ältere Graphen bleiben lesbar und behalten beim Öffnen ihre bisherigen Regeln. Beim Hochstufen auf das neue Zahlenmodell bleiben alte Quellen Ganzzahlen; Anzahl-Eingänge erhalten nötigenfalls **Als Anzahl**. Migration und auslösende Änderung sind gemeinsam rückgängig zu machen. Für den Spielimport muss der tatsächlich installierte Leser die verwendeten Knoten und Schemata unterstützen.
+
+## Lokale Alpha-Nachbesserung vom 22. November
+
+Die separat gebaute lokale Alpha begrenzt **Eingangsname** auf die Knotenbreite und zeigt Vergleichsnamen links mit genau einem Symbol rechts. 17 gezielte Oberflächentests, der Alpha-Build und die Browserprüfung waren erfolgreich. Diese Darstellungskorrekturen sind noch nicht im unveränderten öffentlichen Releasepaket enthalten. [Bilder und Abgrenzung](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Ergebnisse-und-Gruppen#lokale-darstellungskorrekturen-vom-22-november)
 
 ## Frühere Bestandsaufnahme
 

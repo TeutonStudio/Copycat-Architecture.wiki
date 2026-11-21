@@ -10,6 +10,8 @@
 - [Raumaufbau und Fassaden](https://github.com/TeutonStudio/copycat-architect/wiki/Raumaufbau-und-Fassaden)
 - [Materialbibliothek und gespeicherte Inhalte](https://github.com/TeutonStudio/copycat-architect/wiki/Materialbibliothek)
 - [Graphstudio im Browser](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio)
+- [Ergebnisse, Gruppeneingänge und Referenzen](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Ergebnisse-und-Gruppen)
+- [Zahlen, Bedingungen und Dachvorlagen](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Zahlen-und-Daecher)
 - [Transformationen und Operatorfamilien](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Transformationen)
 - [Segmentrotation und -spiegelung](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio#segmente-rotieren-und-spiegeln)
 - [2D-Raster für Anordnungen](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio#2d-raster-für-anordnungen)
@@ -29,6 +31,4 @@
 - [Lua-API](https://github.com/TeutonStudio/copycat-architect/wiki/Lua-API)
 - [Versionsmatrix](https://github.com/TeutonStudio/copycat-architect/wiki/Versionsmatrix)
 
-Graphstudio **15.11.2026** · [Graph öffnen](https://teutonstudio.github.io/.github/copycat/?editor=graph) · [Prüfmanifest](https://teutonstudio.github.io/.github/studio.json)
-
-[Transformationen · Dokumentationsstand 20.11.2026](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Transformationen)
+Graphstudio **0.6.5 · 22.11.2026** · [Graph öffnen](https://teutonstudio.github.io/.github/copycat/?editor=graph) · [Prüfmanifest](https://teutonstudio.github.io/.github/studio.json)

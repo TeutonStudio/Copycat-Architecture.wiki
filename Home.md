@@ -1,6 +1,6 @@
 # Create: Copycat Architect
 
-> Stand: **8. November 2026**. Diese Spielanleitung beschreibt die **lokale Mod 0.5.1**. Der aktuelle Browsereditor ist auf der Seite [Graphstudio](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio) verlinkt.
+> Stand: **22. November 2026**. Graphstudio und Mod-JAR **0.6.5** sind [veröffentlicht](https://github.com/TeutonStudio/Copycat-Architecture/releases/tag/v0.6.5). Ältere Spielanleitungen und Beispiele nennen ihren jeweiligen Prüfstand.
 
 **Copycat-Formen entwerfen, Gebäude aus Bauteilen zusammensetzen und mit einer Turtle bauen.**
 
@@ -10,11 +10,9 @@ Die Wiki trennt die aktuelle lokale Mod, das veröffentlichte Graphstudio und ge
 
 [**Graph öffnen**](https://teutonstudio.github.io/.github/copycat/?editor=graph)
 
-Seit **15. November 2026** liegt der aktuelle Editor im Organisations-Graphstudio: ein gemeinsamer Graph mit wählbarem Ergebnistyp, Flächenraster, dynamischen Segmenten, Ordnerreitern und Vorschaukacheln. Die Bibliothek bündelt Versionen und zeigt beim Löschen verwendete und gesperrte Versionen an. Knotengruppen öffnen als eigene Karten; genaue Versionen lassen sich als Referenzknoten einfügen. Die frühere Copycat-Adresse zeigt weiterhin den alten Stand. [Bedienung](https://github.com/TeutonStudio/copycat-architect/wiki/Graphstudio) · [Veröffentlichungsstand](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand)
+Der öffentliche Editor verwendet **0.6.5**: Ergebnisse können Werte und Geometrie direkt erzeugen. Gruppeneingänge machen Graphen parametrisierbar; Referenzen übernehmen ihre genaue Version samt Standardquellen. Dachvorlagen sind eigenständige Werte. Zahlen unterscheiden Anzahl und Ganzzahl. Anschlussrelevante Einstellungen stehen direkt auf der Knotenkarte und im Knotenwähler.
 
-## Neu dokumentiert: Transformationen
-
-Die [Erweiterung vom 20. November 2026](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Transformationen) erklärt **Transformieren** in den Copycat- und Segment-Operatorfamilien, den gemeinsamen Transformation-Wert, alle sechs Reihenfolgen mit SRP als Standard sowie das responsive Spiegelachsenraster. Bilder und ein Beispielgraph zeigen den lokal geprüften Entwicklungsstand; die Seite nennt die benötigten Fachkern- und Graphschemata.
+[Ergebnisse und Gruppen](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Ergebnisse-und-Gruppen) · [Zahlen und Dächer](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Zahlen-und-Daecher) · [Transformationen](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Transformationen) · [Veröffentlichungsstand](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Entwicklungsstand)
 
 ## Dein Einstieg
 
