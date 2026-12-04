@@ -1,8 +1,10 @@
-# Graphstudio
+# GraphStudio
 
-[**Graph öffnen**](https://teutonstudio.github.io/.github/copycat/?editor=graph) · [Release 0.6.5](https://github.com/TeutonStudio/Copycat-Architecture/releases/tag/v0.6.5) · [Öffentliches Prüfmanifest](https://teutonstudio.github.io/.github/studio.json)
+Copycat-Formen, Gebäude und Lua-Programme für CC:Tweaked verwenden einen gemeinsamen Browsereditor. Der Ergebnisknoten wählt die Ausgabe. Die Lua-Erzeugung ist experimentell.
 
-Stand: **22. November 2026**. Der öffentliche Editor verwendet Fachkern [`8cd97f2`](https://github.com/TeutonStudio/Copycat-Architecture/commit/8cd97f23b702718fd1c8494bdde6cf52b190ebbd) und unterstützt Formgraphschemata **1–9** sowie Gebäudegraphschemata **1–14**. Ergebnis, Gruppeneingänge, Dachvorlagen, Ganzzahlen und Anzahlen gehören zum gemeinsamen Fachkern. [Veröffentlichungs- und Prüfstand](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Entwicklungsstand)
+[GraphStudio öffnen](https://teutonstudio.github.io/.github/copycat/?editor=graph) · [GraphStudio im Organisationsrepo](https://github.com/TeutonStudio/.github/tree/main/graphstudio) · [Kompatibilitätsmanifest](https://teutonstudio.github.io/.github/copycat/compatibility.json)
+
+Die folgenden Abschnitte beschreiben den Copycat-Bereich. Beim Austausch mit Minecraft muss der installierte Modstand die verwendeten Knoten und Schemata lesen können.
 
 ## Einen Entwurf bearbeiten
 

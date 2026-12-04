@@ -6,11 +6,11 @@
 
 Die Wiki trennt die aktuelle lokale Mod, das veröffentlichte Graphstudio und geplante Funktionen. Eine identische Mod-Versionsnummer bedeutet noch keinen identischen Quellstand. Beginne bei [Entwicklungsstand und Kompatibilität](https://github.com/TeutonStudio/copycat-architect/wiki/Entwicklungsstand), wenn Menüs oder Knotentypen bei dir abweichen.
 
-## Graphstudio live öffnen
+## GraphStudio öffnen
 
-[**Graph öffnen**](https://teutonstudio.github.io/.github/copycat/?editor=graph)
+[**GraphStudio öffnen**](https://teutonstudio.github.io/.github/copycat/?editor=graph) · [GraphStudio im Organisationsrepo](https://github.com/TeutonStudio/.github/tree/main/graphstudio)
 
-Der öffentliche Editor verwendet **0.6.5**: Ergebnisse können Werte und Geometrie direkt erzeugen. Gruppeneingänge machen Graphen parametrisierbar; Referenzen übernehmen ihre genaue Version samt Standardquellen. Dachvorlagen sind eigenständige Werte. Zahlen unterscheiden Anzahl und Ganzzahl. Anschlussrelevante Einstellungen stehen direkt auf der Knotenkarte und im Knotenwähler.
+Der gemeinsame Editor unterstützt Copycat- und Lua-Graphen. Im Copycat-Bereich gilt der Fachkern **0.6.5**: Ergebnisse können Werte und Geometrie direkt erzeugen. Gruppeneingänge machen Graphen parametrisierbar; Referenzen übernehmen ihre genaue Version samt Standardquellen. Dachvorlagen sind eigenständige Werte. Zahlen unterscheiden Anzahl und Ganzzahl. Anschlussrelevante Einstellungen stehen direkt auf der Knotenkarte und im Knotenwähler.
 
 [Ergebnisse und Gruppen](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Ergebnisse-und-Gruppen) · [Zahlen und Dächer](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Zahlen-und-Daecher) · [Transformationen](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Graphstudio-Transformationen) · [Veröffentlichungsstand](https://github.com/TeutonStudio/Copycat-Architecture/wiki/Entwicklungsstand)
 
