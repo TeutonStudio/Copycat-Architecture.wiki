@@ -4,7 +4,17 @@ Copycat-Formen, Gebäude und Lua-Programme für CC:Tweaked verwenden einen gemei
 
 [GraphStudio öffnen](https://teutonstudio.github.io/.github/copycat/?editor=graph) · [GraphStudio im Organisationsrepo](https://github.com/TeutonStudio/.github/tree/main/graphstudio) · [Kompatibilitätsmanifest](https://teutonstudio.github.io/.github/copycat/compatibility.json)
 
-Die folgenden Abschnitte beschreiben den Copycat-Bereich. Beim Austausch mit Minecraft muss der installierte Modstand die verwendeten Knoten und Schemata lesen können.
+Beim Austausch mit Minecraft muss der installierte Modstand die verwendeten Knoten und Schemata lesen können.
+
+## CC-Aeroworks und Pult-Demos
+
+Der Entwicklungszweig `graphstudio/declarative-lua-rebuild` enthält den vollständigen öffentlichen Lua-Katalog von **CC-Aeroworks 1.6.0**. Er ergänzt die gemeinsame Palette um Pult-, Display-, Kanal-, Telemetrie- und Ereignisknoten. **CC-Aeroworks → Pult-Demos** öffnet 13 bearbeitbare Lua-Demos und sechs typisierte Beispiele. **42 aufs Pult** gibt es für verkabelte und für im Pult installierte Computer. [Quellstand mit Pult-Demos](https://github.com/TeutonStudio/.github/tree/graphstudio/declarative-lua-rebuild/graphstudio)
+
+1. Ein Beispiel öffnen und den Schaltplan auf das eigene Pult abstimmen. Einen schreibenden Aufruf über eine Sequenz ausführen. Nachfolgende Knoten übernehmen seinen Wert über den passenden Rückgabeknoten.
+2. **Lua exportieren** erzeugt die Datei für CraftOS. **Graphpaket für CCVisual** exportiert Karte, Einstiegspfad und Laufzeitanforderungen. **CCVisual 0.2.1** öffnet Graphpakete der Versionen 1 und 2.
+3. Ein normales Lua-Programm auf dem Zielcomputer starten. Eine als **Display-Handler** gekennzeichnete Datei wie `touch-test.lua` am erweiterten Display binden.
+
+Der Pages-Workflow veröffentlicht den Branch `main`. Beide Exportwege und der gebundene Touch-Handler sind im Minecraft-1.21.1-Client geprüft. [Pult-Anleitung, Screenshots und Prüfsummen](https://github.com/TeutonStudio/CC-Aeroworks/wiki/GraphStudio-und-CCVisual) · [CCVisual-Paketimport](https://github.com/TeutonStudio/CCVisual#graphstudio-pakete-und-lua-transfer)
 
 ## Einen Entwurf bearbeiten
 
